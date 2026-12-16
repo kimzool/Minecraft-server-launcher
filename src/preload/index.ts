@@ -17,6 +17,18 @@ const api = {
   copyReport: () => ipcRenderer.invoke('fix:report'),
   openGameFolder: () => ipcRenderer.invoke('open:game-folder'),
   openExternal: (url: string) => ipcRenderer.invoke('open:external', url),
+  listAccounts: () => ipcRenderer.invoke('accounts:list'),
+  login: (mode: 'browser' | 'device') => ipcRenderer.invoke('accounts:login', mode),
+  copyText: (text: string) => ipcRenderer.invoke('clipboard:write', text),
+  cancelLogin: () => ipcRenderer.invoke('accounts:cancel-login'),
+  switchAccount: (uuid: string) => ipcRenderer.invoke('accounts:switch', uuid),
+  logout: (uuid: string) => ipcRenderer.invoke('accounts:logout', uuid),
+  on: (channel: 'auth:device-code' | 'game:exited' | 'game:crashed', cb: (p: unknown) => void) => {
+    if (!['auth:device-code', 'game:exited', 'game:crashed'].includes(channel)) return () => {};
+    const h = (_e: IpcRendererEvent, p: unknown) => cb(p);
+    ipcRenderer.on(channel, h);
+    return () => ipcRenderer.removeListener(channel, h);
+  },
   onProgress: (cb: (p: unknown) => void) => {
     const h = (_e: IpcRendererEvent, p: unknown) => cb(p);
     ipcRenderer.on('journey:progress', h);

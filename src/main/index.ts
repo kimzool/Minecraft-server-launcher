@@ -11,6 +11,9 @@ import { defaultEnabledGroups, loadManifest, Manifest, validateManifest } from '
 import { loadNews } from './news';
 import { loadSettings, maxRamMB, recommendedRamMB, saveSettings, totalMemoryMB } from './settings';
 import { pingServer } from './status';
+import { activeSession, addAccount, listAccounts, logout, switchAccount } from './auth/accounts';
+import { AuthError, loginWithBrowser, loginWithDeviceCode } from './auth/microsoft';
+import { GameProcess, launchGame } from './launch';
 import { redact, redactHome } from './util/logsafe';
 import { initLogger, log, tailLog } from './util/logger';
 
@@ -19,6 +22,8 @@ const RENDERER = path.join(__dirname, '..', '..', 'renderer');
 const BUNDLED = path.join(__dirname, '..', '..', 'bundled'); // 주소가 정해지기 전까지 쓰는 내장 manifest·공지
 let win: BrowserWindow | null = null;
 let journey: AbortController | null = null;
+let loginAbort: AbortController | null = null;
+let game: GameProcess | null = null;
 
 // 런처는 한 번에 하나만
 if (!app.requestSingleInstanceLock()) app.quit();
@@ -61,6 +66,15 @@ async function devScreenshots(dir: string) {
     await wait(900);
     await fs.writeFile(path.join(dir, `${page}.png`), (await w.webContents.capturePage()).toPNG());
   }
+  if (process.env.CBV_SHOT_LOGIN) {
+    await w.webContents.executeJavaScript(`document.querySelector('.tab[data-page="home"]').click(); document.querySelector('#account-btn').click()`);
+    await wait(1500);
+    await fs.writeFile(path.join(dir, 'login.png'), (await w.webContents.capturePage()).toPNG());
+    await w.webContents.executeJavaScript(`document.querySelector('#login-device').click()`);
+    await wait(4000);
+    await fs.writeFile(path.join(dir, 'login-code.png'), (await w.webContents.capturePage()).toPNG());
+    await w.webContents.executeJavaScript(`document.querySelector('#login-cancel').click()`);
+  }
   if (process.env.CBV_SHOT_JOURNEY) {
     await w.webContents.executeJavaScript(`document.querySelector('.tab[data-page="home"]').click(); document.querySelector('#go').click()`);
     await wait(Number(process.env.CBV_SHOT_JOURNEY));
@@ -97,6 +111,13 @@ async function cachedManifest(): Promise<Manifest | null> {
   catch { return loadManifest(path.join(BUNDLED, 'manifest.json')).catch(() => null); }
 }
 
+function authErrorView(e: unknown): { error: string; helpUrl?: string; code?: string } {
+  if (e instanceof AuthError) return { error: e.message, helpUrl: e.helpUrl, code: e.code };
+  const msg = e instanceof Error ? e.message : String(e);
+  if (/fetch failed|ENOTFOUND|ECONNRESET|ETIMEDOUT|EAI_AGAIN/i.test(msg)) return { error: '인터넷 연결을 확인하고 다시 시도해 주세요.' };
+  return { error: `로그인 중 오류가 났어요: ${msg}` };
+}
+
 function friendlyError(e: unknown): string {
   const msg = e instanceof Error ? e.message : String(e);
   if (/취소/.test(msg)) return '여행 준비를 취소했어요.';
@@ -127,10 +148,10 @@ async function runInstall(fullCheck: boolean) {
     log('INFO', `설치 완료: ${r.version.id}, 모드 새로 받음 ${r.modpack.downloaded}, 삭제 ${r.modpack.removed.length}`);
     if (r.modpack.unknownMods.length) log('WARN', `확인 안 된 모드: ${r.modpack.unknownMods.join(', ')}`);
     send({ phase: '준비 완료', step: 'done' });
-    return { ok: true, packVersion: manifest.packVersion, unknownMods: r.modpack.unknownMods, removed: r.modpack.removed };
+    return { ok: true as const, packVersion: manifest.packVersion, unknownMods: r.modpack.unknownMods, removed: r.modpack.removed, install: r, manifest };
   } catch (e) {
     log('ERROR', `설치 실패: ${(e as Error).stack || e}`);
-    return { ok: false, error: friendlyError(e) };
+    return { ok: false as const, error: friendlyError(e) };
   } finally {
     journey = null;
     setAbortSignal(undefined);
@@ -144,7 +165,7 @@ function registerIpc() {
       name: LAUNCHER.displayName, version: app.getVersion(), serverAddress: m?.server.address || LAUNCHER.serverAddress,
       packVersion: m?.packVersion ?? null, minecraft: LAUNCHER.minecraft, discordUrl: LAUNCHER.discordUrl,
       memory: { totalMB: totalMemoryMB(), recommendedMB: recommendedRamMB(), maxMB: maxRamMB() },
-      loginReady: false, // 5단계(Azure 승인 후)에 연결
+      loginReady: true,
     };
   });
   ipcMain.handle('settings:get', () => loadSettings(paths));
@@ -163,13 +184,66 @@ function registerIpc() {
     return m.optionalGroups.map(g => ({ ...g, enabled: on.has(g.id) }));
   });
   ipcMain.handle('journey:start', async () => {
+    if (game) return { ok: false, error: '게임이 이미 켜져 있어요.' };
+    // 1) 로그인 확인 (필요하면 토큰 자동 갱신)
+    const send = (p: object) => win?.webContents.send('journey:progress', p);
+    send({ phase: '로그인 확인 중', step: 'check' });
+    let session;
+    try { session = await activeSession(paths); }
+    catch (e) { return { ok: false, needLogin: (e as AuthError).code === 'not_logged_in' || (e as AuthError).code === 'relogin', ...authErrorView(e) }; }
+    // 2) 업데이트 확인·설치
     const r = await runInstall(false);
     if (!r.ok) return r;
-    // 로그인 확인과 게임 실행·서버 접속은 5·6단계에서 연결합니다.
-    return { ...r, launched: false, message: '여행 준비가 끝났어요! 로그인과 게임 실행은 다음 업데이트에서 연결돼요.' };
+    // 3) 게임 실행 + 서버 바로 접속
+    send({ phase: '게임 실행 중', step: 'launch' });
+    const settings = await loadSettings(paths);
+    try {
+      game = await launchGame({
+        paths, version: r.install.version, vanillaId: r.manifest.minecraft, java: r.install.java, session, settings,
+        serverAddress: r.manifest.server.address || LAUNCHER.serverAddress, launcherVersion: app.getVersion(),
+      }, m => log('INFO', m));
+    } catch (e) {
+      log('ERROR', `게임 실행 실패: ${(e as Error).message}`);
+      return { ok: false, error: '게임을 실행하지 못했어요. [문제 해결 → 게임 파일 검사]를 해 본 뒤 다시 눌러 주세요.' };
+    }
+    const started = Date.now();
+    if (settings.hideOnLaunch) setTimeout(() => { if (game) win?.hide(); }, 4000);
+    game.exited.then(code => {
+      const quick = Date.now() - started < 60_000;
+      log(code === 0 ? 'INFO' : 'WARN', `게임 종료 (코드 ${code})`);
+      game = null;
+      win?.show();
+      if (code !== 0) win?.webContents.send('game:crashed', { quick });
+      win?.webContents.send('game:exited', { code });
+    });
+    return { ok: true, launched: true, unknownMods: r.unknownMods, message: `${session.name} 님, 좋은 여행 되세요! 게임을 켜는 중이에요.` };
   });
   ipcMain.handle('journey:cancel', () => { journey?.abort(); return true; });
-  ipcMain.handle('fix:repair', () => runInstall(true));
+
+  // ── 계정 ──
+  ipcMain.handle('accounts:list', () => listAccounts(paths));
+  ipcMain.handle('accounts:login', async (_e, mode: 'browser' | 'device') => {
+    loginAbort?.abort();
+    loginAbort = new AbortController();
+    const signal = loginAbort.signal;
+    try {
+      const ms = mode === 'device'
+        ? await loginWithDeviceCode(info => win?.webContents.send('auth:device-code', info), signal)
+        : await loginWithBrowser(url => shell.openExternal(url), signal);
+      const acc = await addAccount(paths, ms);
+      log('INFO', `로그인: ${acc.name}`);
+      win?.show(); win?.focus();
+      return { ok: true, account: acc };
+    } catch (e) {
+      log('WARN', `로그인 실패: ${(e as AuthError).code ?? ''} ${(e as Error).message}`);
+      return { ok: false, ...authErrorView(e) };
+    } finally { if (loginAbort?.signal === signal) loginAbort = null; }
+  });
+  ipcMain.handle('clipboard:write', (_e, text: string) => { if (typeof text === 'string' && text.length < 200) clipboard.writeText(text); });
+  ipcMain.handle('accounts:cancel-login', () => { loginAbort?.abort(); return true; });
+  ipcMain.handle('accounts:switch', (_e, uuid: string) => switchAccount(paths, String(uuid)));
+  ipcMain.handle('accounts:logout', (_e, uuid: string) => logout(paths, String(uuid)));
+  ipcMain.handle('fix:repair', async () => { const r = await runInstall(true); return r.ok ? { ok: true, packVersion: r.packVersion, unknownMods: r.unknownMods } : r; });
   ipcMain.handle('fix:clear-cache', async () => {
     let removed = 0;
     const walk = async (dir: string) => {

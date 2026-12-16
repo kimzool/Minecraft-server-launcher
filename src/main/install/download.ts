@@ -35,7 +35,7 @@ export class DownloadError extends Error {
   constructor(message: string, public readonly task?: FileTask) { super(message); }
 }
 
-const USER_AGENT = 'KimzoolmonLauncher/0.1';
+const USER_AGENT = 'KimzoolmonLauncher/0.2';
 
 /** 화면의 [취소] 버튼용: 진행 중인 모든 다운로드를 멈춤 */
 let globalSignal: AbortSignal | undefined;

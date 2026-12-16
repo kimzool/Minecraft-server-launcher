@@ -16,8 +16,12 @@
       <button class="tab" data-page="settings">설정</button>
       <button class="tab" data-page="fix">문제 해결</button>
     </nav>
-    <div class="account" title="Microsoft 로그인은 다음 업데이트에서 열려요">
-      <span class="avatar">?</span><span class="account-name">로그인 준비 중</span>
+    <div class="account-wrap">
+      <button id="account-btn" class="account"><span id="avatar" class="avatar">?</span><span id="account-name" class="account-name">로그인</span><span class="caret">▾</span></button>
+      <div id="account-menu" class="account-menu hidden">
+        <div id="account-list"></div>
+        <button id="add-account" class="menu-item add">＋ Microsoft 계정으로 로그인</button>
+      </div>
     </div>
   </header>
 
@@ -127,6 +131,32 @@
       </div>
     </section>
   </main>
+
+  <!-- 로그인 창 -->
+  <div id="login-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h3>Microsoft 계정으로 로그인</h3>
+      <div id="login-browser">
+        <p class="hint">기본 브라우저에 Microsoft 공식 로그인 화면을 열었어요. 로그인을 마치면 자동으로 런처로 돌아와요. 런처는 비밀번호를 보지 않아요.</p>
+        <div class="spinner"></div>
+        <button id="login-device" class="link-btn">브라우저가 안 열리나요? 코드로 로그인하기</button>
+      </div>
+      <div id="login-code" class="hidden">
+        <p class="hint">휴대폰이나 다른 기기에서 아래 주소를 열고 코드를 입력하세요.</p>
+        <button id="code-url" class="link-btn big"></button>
+        <div id="code-value" class="code"></div>
+        <button id="code-copy" class="btn small">코드 복사</button>
+      </div>
+      <div id="login-error" class="login-error hidden">
+        <p id="login-error-text"></p>
+        <button id="login-help" class="btn small hidden">해결하러 가기</button>
+      </div>
+      <div class="modal-actions">
+        <button id="login-retry" class="btn hidden">다시 시도</button>
+        <button id="login-cancel" class="btn">닫기</button>
+      </div>
+    </div>
+  </div>
 
   <div id="toast" class="toast"></div>
   <script src="app.js"></script>

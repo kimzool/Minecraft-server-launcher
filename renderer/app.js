@@ -136,7 +136,100 @@ async function runJourney(fn, label) {
     setMsg('알 수 없는 오류가 났어요. [문제 해결 → 오류 보고서 복사]로 알려 주세요.', 'error');
   } finally { setBusy(false); }
 }
-$('#go').addEventListener('click', () => runJourney(api.startJourney, '여행 준비 중…'));
+$('#go').addEventListener('click', startJourney);
+async function startJourney() {
+  if (busy) return;
+  setBusy(true, '여행 준비 중…');
+  setMsg('');
+  let r;
+  try { r = await api.startJourney(); }
+  catch { r = { ok: false, error: '알 수 없는 오류가 났어요. [문제 해결 → 오류 보고서 복사]로 알려 주세요.' }; }
+  setBusy(false);
+  if (r.ok) {
+    setMsg(r.message, 'ok');
+    if (r.launched) { $('#go').disabled = true; $('#go .go-label').textContent = '여행 중…'; }
+    if (r.unknownMods && r.unknownMods.length) toast(`직접 넣은 모드 ${r.unknownMods.length}개가 있어요. 서버 접속이 안 되면 빼 주세요.`);
+    loadInfo();
+  } else if (r.needLogin) {
+    setMsg(r.error, 'error');
+    openLogin('browser', true);
+  } else setMsg(r.error, 'error');
+}
+api.on('game:exited', () => { $('#go').disabled = false; $('#go .go-label').textContent = '여행 떠나기'; });
+api.on('game:crashed', p => setMsg(p.quick
+  ? '게임이 켜지자마자 꺼졌어요. [문제 해결 → 오류 보고서 복사]로 디스코드에 알려 주세요.'
+  : '게임이 예기치 않게 꺼졌어요. 계속되면 [문제 해결 → 오류 보고서 복사]로 알려 주세요.', 'error'));
+
+// ── 계정 ───────────────────────────────────────────
+let accounts = [];
+async function refreshAccounts() {
+  accounts = await api.listAccounts();
+  const active = accounts.find(a => a.active);
+  $('#account-btn').classList.toggle('logged-out', !active);
+  $('#account-name').textContent = active ? active.name : '로그인';
+  $('#avatar').textContent = active ? active.name[0].toUpperCase() : '?';
+  $('#account-list').replaceChildren(...accounts.map(a => {
+    const row = el('div', 'acc-row');
+    const pick = el('button', 'menu-item');
+    pick.append(el('span', 'avatar', a.name[0].toUpperCase()), el('span', '', a.name));
+    if (a.active) pick.append(el('span', 'check', '✓'));
+    pick.addEventListener('click', async () => { await api.switchAccount(a.uuid); closeMenu(); refreshAccounts(); toast(`${a.name} 계정으로 바꿨어요.`); });
+    const out = el('button', 'out', '로그아웃');
+    out.addEventListener('click', async () => { await api.logout(a.uuid); refreshAccounts(); toast(`${a.name} 계정에서 로그아웃했어요.`); });
+    row.append(pick, out);
+    return row;
+  }));
+  $('#add-account').textContent = accounts.length ? '＋ 다른 계정 추가' : '＋ Microsoft 계정으로 로그인';
+}
+const closeMenu = () => $('#account-menu').classList.add('hidden');
+$('#account-btn').addEventListener('click', e => {
+  e.stopPropagation();
+  if (!accounts.length) { openLogin('browser'); return; }
+  $('#account-menu').classList.toggle('hidden');
+});
+document.addEventListener('click', e => { if (!e.target.closest('.account-wrap')) closeMenu(); });
+$('#add-account').addEventListener('click', () => { closeMenu(); openLogin('browser'); });
+
+let continueAfterLogin = false;
+let loginMode = 'browser';
+function showLoginError(r) {
+  $('#login-browser').classList.add('hidden');
+  $('#login-code').classList.add('hidden');
+  $('#login-error').classList.remove('hidden');
+  $('#login-error-text').textContent = r.error;
+  const help = $('#login-help');
+  help.classList.toggle('hidden', !r.helpUrl);
+  help.onclick = () => r.helpUrl && api.openExternal(r.helpUrl);
+  $('#login-retry').classList.remove('hidden');
+}
+async function openLogin(mode, thenContinue = false) {
+  loginMode = mode;
+  continueAfterLogin = thenContinue || continueAfterLogin;
+  $('#login-modal').classList.remove('hidden');
+  $('#login-error').classList.add('hidden');
+  $('#login-retry').classList.add('hidden');
+  $('#login-browser').classList.toggle('hidden', mode !== 'browser');
+  $('#login-code').classList.add('hidden');
+  const r = await api.login(mode);
+  if ($('#login-modal').classList.contains('hidden')) return; // 닫음
+  if (r.ok) {
+    $('#login-modal').classList.add('hidden');
+    await refreshAccounts();
+    toast(`${r.account.name} 님, 환영해요!`);
+    if (continueAfterLogin) { continueAfterLogin = false; setMsg(''); startJourney(); }
+  } else if (r.code !== 'cancelled') showLoginError(r);
+}
+api.on('auth:device-code', info => {
+  $('#login-browser').classList.add('hidden');
+  $('#login-code').classList.remove('hidden');
+  $('#code-url').textContent = info.verificationUri;
+  $('#code-url').onclick = () => api.openExternal(info.verificationUri);
+  $('#code-value').textContent = info.userCode;
+  $('#code-copy').onclick = () => { api.copyText(info.userCode); toast('코드를 복사했어요.'); };
+});
+$('#login-device').addEventListener('click', async () => { await api.cancelLogin(); openLogin('device'); });
+$('#login-retry').addEventListener('click', () => openLogin(loginMode));
+$('#login-cancel').addEventListener('click', () => { api.cancelLogin(); continueAfterLogin = false; $('#login-modal').classList.add('hidden'); });
 $('#cancel').addEventListener('click', () => api.cancelJourney());
 
 // ── 설정 ───────────────────────────────────────────
@@ -194,5 +287,6 @@ $('#copy-report').addEventListener('click', async () => { await api.copyReport()
 
 // ── 시작 ───────────────────────────────────────────
 loadInfo().then(refreshStatus);
+refreshAccounts();
 loadNews();
 setInterval(refreshStatus, 60_000);
