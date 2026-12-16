@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <!-- 외부 스크립트·이미지 로딩을 막는 보안 설정 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>김줄몬</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img src="assets/kimzoolmon-ball.png" alt="" class="brand-logo"><span class="brand-name">김줄몬</span></div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-page="home">홈</button>
+      <button class="tab" data-page="news">여행 소식</button>
+      <button class="tab" data-page="settings">설정</button>
+      <button class="tab" data-page="fix">문제 해결</button>
+    </nav>
+    <div class="account" title="Microsoft 로그인은 다음 업데이트에서 열려요">
+      <span class="avatar">?</span><span class="account-name">로그인 준비 중</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 홈 -->
+    <section id="page-home" class="page active">
+      <div class="hero">
+        <div class="hero-panel">
+          <img src="assets/kimzoolmon-logo.png" alt="김줄몬" class="hero-logo">
+          <h1>여행자님,<br>오늘은 어디로 떠나 볼까요?</h1>
+          <button id="go" class="go-btn"><span class="go-label">여행 떠나기</span><span class="go-arrow">➜</span></button>
+          <div id="progress" class="progress hidden">
+            <div class="progress-top"><span id="progress-phase">준비 중</span><span id="progress-count"></span></div>
+            <div class="bar"><div id="progress-fill" class="bar-fill"></div></div>
+            <div class="progress-bottom"><span id="progress-bytes"></span><button id="cancel" class="link-btn">취소</button></div>
+          </div>
+          <p id="go-msg" class="go-msg"></p>
+          <div class="hero-meta">
+            <span id="server-status" class="status-pill"><i class="dot"></i><span>서버 확인 중…</span></span>
+            <span id="pack-version" class="meta-chip"></span>
+          </div>
+        </div>
+      </div>
+      <div class="home-news">
+        <div class="section-head"><h2>최근 소식</h2><button class="link-btn" data-goto="news">전체 보기 ›</button></div>
+        <div id="home-news" class="card-row"></div>
+      </div>
+    </section>
+
+    <!-- 여행 소식 -->
+    <section id="page-news" class="page">
+      <div class="page-inner">
+        <div class="section-head">
+          <h2>여행 소식</h2>
+          <div class="filters" id="news-filters">
+            <button class="chip active" data-tag="">전체</button>
+            <button class="chip" data-tag="공지">공지</button>
+            <button class="chip" data-tag="새 지방">새 지방</button>
+            <button class="chip" data-tag="이벤트">이벤트</button>
+            <button class="chip" data-tag="업데이트">업데이트</button>
+          </div>
+        </div>
+        <p id="news-offline" class="hint hidden">인터넷에 연결되지 않아 마지막으로 받은 소식을 보여 드려요.</p>
+        <div id="news-list" class="news-list"></div>
+      </div>
+    </section>
+
+    <!-- 설정 -->
+    <section id="page-settings" class="page">
+      <div class="page-inner grid-2">
+        <div class="card">
+          <h3>메모리 (RAM)</h3>
+          <p class="hint" id="ram-hint"></p>
+          <div class="ram-row">
+            <input type="range" id="ram" min="1024" step="512">
+            <output id="ram-out"></output>
+          </div>
+          <div class="ram-scale"><span id="ram-min"></span><span id="ram-rec" class="rec"></span><span id="ram-max"></span></div>
+        </div>
+        <div class="card">
+          <h3>화면</h3>
+          <div class="field-row">
+            <label>가로 <input type="number" id="width" min="640" max="7680"></label>
+            <span class="x">×</span>
+            <label>세로 <input type="number" id="height" min="480" max="4320"></label>
+          </div>
+          <label class="switch-row"><span>전체화면으로 시작</span><input type="checkbox" id="fullscreen" class="switch"></label>
+          <label class="switch-row"><span>게임이 켜지면 런처 숨기기</span><input type="checkbox" id="hideOnLaunch" class="switch"></label>
+        </div>
+        <div class="card">
+          <h3>선택 모드</h3>
+          <p class="hint">켜고 끈 내용은 다음 [여행 떠나기] 때 적용돼요.</p>
+          <div id="groups"></div>
+        </div>
+        <div class="card">
+          <h3>게임 폴더</h3>
+          <p class="hint">스크린샷, 리소스팩, 셰이더를 넣는 곳이에요. 직접 넣은 리소스팩·셰이더는 런처가 건드리지 않아요.</p>
+          <button id="open-folder" class="btn">게임 폴더 열기</button>
+          <details class="advanced">
+            <summary>고급: Java 실행 인자</summary>
+            <p class="hint">잘 모르면 비워 두세요. 메모리(-Xmx)는 위 슬라이더로 정해요.</p>
+            <textarea id="jvmArgs" rows="3" spellcheck="false" placeholder="예: -XX:+UseG1GC"></textarea>
+          </details>
+        </div>
+        <div class="save-bar"><span id="save-msg" class="hint"></span><button id="save" class="btn primary">설정 저장</button></div>
+      </div>
+    </section>
+
+    <!-- 문제 해결 -->
+    <section id="page-fix" class="page">
+      <div class="page-inner grid-2">
+        <div class="card">
+          <h3>게임 파일 검사·복구</h3>
+          <p class="hint">모든 파일의 해시를 확인하고, 망가지거나 빠진 파일만 다시 받아요. 몇 분 걸릴 수 있어요.</p>
+          <button id="repair" class="btn">검사·복구 시작</button>
+        </div>
+        <div class="card">
+          <h3>캐시 삭제</h3>
+          <p class="hint">받다 만 임시 파일과 저장해 둔 소식을 지워요. 게임·월드·설정은 지우지 않아요.</p>
+          <button id="clear-cache" class="btn">캐시 삭제</button>
+        </div>
+        <div class="card wide">
+          <div class="section-head"><h3>최근 로그</h3><div><button id="refresh-log" class="btn small">새로고침</button> <button id="copy-report" class="btn small primary">오류 보고서 복사</button></div></div>
+          <p class="hint">오류 보고서에는 로그인 정보와 이메일, 윈도우 사용자 이름이 자동으로 가려져요. 복사한 뒤 디스코드 문의 채널에 붙여 넣어 주세요.</p>
+          <pre id="log" class="log"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

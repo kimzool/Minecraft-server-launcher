@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "packVersion": "2026.12.16-1",
+  "generatedAt": "2026-12-16T13:23:28.559Z",
+  "minecraft": "1.21.1",
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "java": {
+    "major": 21
+  },
+  "server": {
+    "name": "김줄몬",
+    "address": "kimzool.r-e.kr"
+  },
+  "optionalGroups": [
+    {
+      "id": "pkey",
+      "name": "P키 PC (LumyMon)",
+      "description": "P키로 포켓몬 PC를 엽니다",
+      "default": true
+    }
+  ],
+  "files": [
+    {
+      "path": "mods/Chunky-Fabric-1.4.23.jar",
+      "size": 342979,
+      "hashes": {
+        "sha1": "6c8098fc0f124c7b6492de60db0108747f7f9821",
+        "sha512": "02ca6af1ed31e9ebc51af20948a2afb670fe653c80aaeb990947caf6b655d6ab8eda3f1b64ef478633b67ef5d2fd0d1fe67e2107a4a522ef45fd1f183c9a6c9c"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "fALzjamp",
+        "versionId": "RVFHfo1D"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fALzjamp/versions/RVFHfo1D/Chunky-Fabric-1.4.23.jar"
+      ]
+    },
+    {
+      "path": "mods/CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
+      "size": 500815,
+      "hashes": {
+        "sha1": "a3f33a9d51be927c47fe72e12de6789e8bab98f2",
+        "sha512": "082078d40948bcfd73b7eeaf334d21bee05a6d839c0981d5dd12f592bcd45d1d7bc6b69f74ee28b6aa4c9840f7c189c692695336f6434c03400fcabeeb67e0fc"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "s7N7AsqL",
+        "versionId": "NQdxKsW7"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/s7N7AsqL/versions/NQdxKsW7/CobbleDollars-fabric-2.0.0%2BBeta-6.1%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "size": 139966403,
+      "hashes": {
+        "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
+        "sha512": "8ba3bc7eb0bb6d52309ca339dfc9fb11adcffebe36d183e0a8df7c8e741edbcbc436c60cc877fd2b42aa224670825cf4f55946676b58ecf0e998f9feae2173c2"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "MdwFAVRL",
+        "versionId": "PdOzYHKU"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "size": 633065,
+      "hashes": {
+        "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
+        "sha512": "cd9296e78ba969f7aed6e3692aa25eb61c102c79c55ca5f9592576bacaa26feab5d5d48fa30cf07ca852e0f1d42afc4d4558feff69a67b225183d2bc15898cf9"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "ohNO6lps",
+        "versionId": "N5qzq0XV"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/LuckPerms-Fabric-5.4.140.jar",
+      "size": 1574861,
+      "hashes": {
+        "sha1": "5368c9a12f181eeeae124b70395691780e5cb657",
+        "sha512": "386ff4d18981c830d21ddaa599d70c1c5430c1475e2c5960275bad535cbd572c77e38b3841f0a71e3ea4a795c56d45ff8c4a8dba3799dae26bff5a382c6e0a64"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "Vebnzrzj",
+        "versionId": "l47d4ZWk"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Vebnzrzj/versions/l47d4ZWk/LuckPerms-Fabric-5.4.140.jar"
+      ]
+    },
+    {
+      "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+      "size": 1103673,
+      "hashes": {
+        "sha1": "e1165f3d5b31d4296f932ec1bc428f2a832c5def",
+        "sha512": "4b83f2f00db833ac7dc7cabe2f74c9df7067c35170b9e7aeb794a85038f7b34bc4d40ce92e16e142358c5cf4b6f3ca3866155592c4dc80beb818f6e28bfa9799"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "jtmvUHXj",
+        "versionId": "YZ9RWTNl"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "size": 600949,
+      "hashes": {
+        "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278",
+        "sha512": "e436b24aa54f9401bd0c3bfff95fd8df1fe44ebb7ea6e41aca0b337e09413265fbf96761065b8d7ebf3fabe45bd0fad0dee43d302efbf43e7bb8853dc9c821af"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "lhGA9TYQ",
+        "versionId": "WklfM1A0"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/balm-fabric-1.21.1-21.0.67.jar",
+      "size": 808190,
+      "hashes": {
+        "sha1": "f839c990308271aa85f7d85b710a1d88388295a0",
+        "sha512": "186564af0d4e4d93dae479e5d86648e4adfd4bb46ba7fc5a3d11af38815220e4e558ad62073a7af1e4b63fd3f9636b9081db50a8eb80a1110a234eae0cbe2b63"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "MBAkmtvl",
+        "versionId": "HY6fKMHC"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/MBAkmtvl/versions/HY6fKMHC/balm-fabric-1.21.1-21.0.67.jar"
+      ]
+    },
+    {
+      "path": "mods/customchestmenus-fabric-1.21.1-2.5.0.jar",
+      "size": 183560,
+      "hashes": {
+        "sha1": "c5c16c3c580ef78414a5e321ac21d11389fb64dd",
+        "sha512": "4cb172954277298f28e005e8e873c02161cacf53331fba7231f2d1958c5991a7047cf714778d95ecbeab4ed30efdc82e31f96d44a205da2e7199c88d49797521"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "1rhw3Wyu",
+        "versionId": "x8IJXLuN"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1rhw3Wyu/versions/x8IJXLuN/customchestmenus-fabric-1.21.1-2.5.0.jar"
+      ]
+    },
+    {
+      "path": "mods/essential_commands-0.35.2-mc1.21.jar",
+      "size": 1442941,
+      "hashes": {
+        "sha1": "1dda78e1ecace03b1a622611ef8783bb1259dc91",
+        "sha512": "02fb11a58df14955b87c7e686832922e8e977458bf3c159f25d0ddd423f220610a2b8f6bf140810a56c1660c43340b827accffbeb0fd65ea96f52e587a3f1813"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "6VdDUivB",
+        "versionId": "kev3hDqV"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/6VdDUivB/versions/kev3hDqV/essential_commands-0.35.2-mc1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "size": 2453994,
+      "hashes": {
+        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+        "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "P7dR8mSH",
+        "versionId": "xAFIszFy"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+      "size": 20276173,
+      "hashes": {
+        "sha1": "2ee181051c1a7ac5bbb8d9ffabdf283631669d01",
+        "sha512": "7be02ff10a19af8ab45e238912aa62f497ee29c243f1f07ad36e34694c59bba5c351ff9d991c64b06ce0e95c680a90a3db0813e551e530eb5eaefb3eb66cdf03"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "SszvX85I",
+        "versionId": "ZyP6pGGc"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar"
+      ]
+    },
+    {
+      "path": "mods/open-parties-and-claims-fabric-1.21.1-0.34.1.jar",
+      "size": 2137935,
+      "hashes": {
+        "sha1": "19a1b3ec64b59e7a9902248a03695cea73292cad",
+        "sha512": "62223a696d312ed8f7af401cdb8fefcdb1f122a66c3e48449bed86a5611dee13f676edcfadaede6a2f186198a4275fa529e7e75d897c7e09905d16f4a7348d39"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "gF3BGWvG",
+        "versionId": "FkGpTyjL"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gF3BGWvG/versions/FkGpTyjL/open-parties-and-claims-fabric-1.21.1-0.34.1.jar"
+      ]
+    },
+    {
+      "path": "mods/owo-lib-0.12.15.4+1.21.jar",
+      "size": 1183559,
+      "hashes": {
+        "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d",
+        "sha512": "b9c79035c912ef043722f2a1f0bc0166e0ca047ea5237a86f23198dea487289e0a0f92a96e46bd683ffc39e4190b95450d13456b14f6280587635b51c9393a1b"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "ccKDOlHs",
+        "versionId": "JB1fLQnc"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+      "size": 267864,
+      "hashes": {
+        "sha1": "3514532fea28e2e1160894428302eb1000af8459",
+        "sha512": "e53f223229454f101a5cdc25c0a85a964b680535b4f85b490f7bca0e9481309e4db40c029be0fd2ed6473c9f1b58657c5dc84e01d16f66e85ddce232abbb02b9"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "CBfM2yw7",
+        "versionId": "DoQNDXAU"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/CBfM2yw7/versions/DoQNDXAU/rctapi-fabric-1.21.1-0.16.2-beta.jar"
+      ]
+    },
+    {
+      "path": "mods/rctmod-fabric-1.21.1-0.19.2-beta.jar",
+      "size": 6807725,
+      "hashes": {
+        "sha1": "dba27885e477a583dffe1a46c83b4df6af96fc4c",
+        "sha512": "8cc03101d02752b0091a16b687e0cca3b516935b4e440b9767808a04fcc4c9c2e614aa88ddf900895a47c48e31427664361c26da8a5f4d17d7d1015308b2fa12"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "lRwTUnD7",
+        "versionId": "rgfBfnW9"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lRwTUnD7/versions/rgfBfnW9/rctmod-fabric-1.21.1-0.19.2-beta.jar"
+      ]
+    },
+    {
+      "path": "mods/tbcs-fabric-1.21.1-0.15.0-beta.jar",
+      "size": 80800,
+      "hashes": {
+        "sha1": "8f1c7e2f1b9e7c9d58c9bae7da6857702fc713d5",
+        "sha512": "c551e7896bd041100939e36d247bec2088571f34cf7fd53edb295a8c93a498c3a31ab56c89321188662bde6eec514cca8725a16f0019ed3a34795627c1ffb658"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "NApIzVVy",
+        "versionId": "38O58pij"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/NApIzVVy/versions/38O58pij/tbcs-fabric-1.21.1-0.15.0-beta.jar"
+      ]
+    },
+    {
+      "path": "mods/waystones-fabric-1.21.1-21.1.48.jar",
+      "size": 1284831,
+      "hashes": {
+        "sha1": "4ea6689788d6db2a543fe69a3d68781af2af4e8c",
+        "sha512": "461d691cb2569f0b32d340528b177e47438d66bfcaf8b5289b61ddcd429b9b9b0c8dbe40225cbda5321f90ae8719d92bee5c38c794377936540ae5820fb56716"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "LOpKHB2A",
+        "versionId": "uapItfsF"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
+      ]
+    },
+    {
+      "path": "mods/LumyMon-0.6.6.jar",
+      "size": 2331858,
+      "hashes": {
+        "sha1": "983104ced5cadd78d75a3c512bd68d486e59f82f",
+        "sha512": "06bdfc1c17945bd218b24797b1d91ed6e70308d0c53d5ace5e3bde7f93dd14c8b9b897ea5fe03d379c0a831d419b7998e104cfba7e58ef13606f218be28c78f6"
+      },
+      "type": "mod",
+      "required": false,
+      "optionalGroup": "pkey",
+      "source": {
+        "type": "modrinth",
+        "projectId": "QAX8WiBc",
+        "versionId": "SSS3twZY"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/QAX8WiBc/versions/SSS3twZY/LumyMon-0.6.6.jar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 김줄몬 로고: 여행 나침반 우표 (직접 디자인) -->
+  <rect x="3" y="3" width="58" height="58" rx="12" fill="#2f5d50"/>
+  <rect x="7" y="7" width="50" height="50" rx="9" fill="none" stroke="#f6efe2" stroke-width="2" stroke-dasharray="3 3"/>
+  <circle cx="32" cy="32" r="16" fill="#f6efe2"/>
+  <path d="M32 18 L37 32 L32 46 L27 32z" fill="#2f5d50"/>
+  <path d="M32 18 L37 32 L27 32z" fill="#e07a3f"/>
+  <circle cx="32" cy="32" r="2.5" fill="#f6efe2"/>
+</svg>
