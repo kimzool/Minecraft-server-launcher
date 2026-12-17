@@ -12,7 +12,10 @@
     "interval": 40,
     "near": 30
   },
-  "texts": {},
+  "banner": false,
+  "texts": {
+    "chapter_done": "이야기가 계속 이어져요"
+  },
   "npcs": {
     "hprof": {
       "tag": "cbv.q.hprof",
@@ -87,6 +90,93 @@
     },
     "g2guide": {
       "tag": "cbv.q.g2guide"
+    },
+    "gate24": {
+      "tag": "cbv.q.gate24"
+    },
+    "bgkid": {
+      "tag": "cbv.q.bgkid"
+    },
+    "keeper1": {
+      "tag": "cbv.q.keeper1",
+      "idle": "c3_keeper",
+      "rules": [
+        {
+          "when": {
+            "var": "c3_ara",
+            "is": "won"
+          },
+          "dialogue": "c3_keeper_idle"
+        }
+      ]
+    },
+    "keeper2": {
+      "tag": "cbv.q.keeper2",
+      "rules": [
+        {
+          "when": {
+            "var": "c3_ara",
+            "is": "won"
+          },
+          "dialogue": "c3_keeper2_thanks"
+        }
+      ]
+    },
+    "goyo3a": {
+      "tag": "cbv.q.goyo3a",
+      "idle": "c3_goyo_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c3_a",
+            "is": "won"
+          },
+          "dialogue": "c3_goyo_a_done"
+        }
+      ]
+    },
+    "goyo3b": {
+      "tag": "cbv.q.goyo3b",
+      "idle": "c3_goyo_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c3_choice",
+            "is": "hand"
+          },
+          "dialogue": "c3_goyo_b_hand"
+        },
+        {
+          "when": {
+            "var": "c3_choice",
+            "is": "listen"
+          },
+          "dialogue": "c3_goyo_b_listen"
+        },
+        {
+          "when": {
+            "var": "c3_b",
+            "is": "won"
+          },
+          "dialogue": "c3_goyo_b_done"
+        }
+      ]
+    },
+    "ara3": {
+      "tag": "cbv.q.ara3",
+      "idle": "c3_ara_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c3_ara",
+            "is": "won"
+          },
+          "dialogue": "c3_ara_done"
+        }
+      ]
+    },
+    "g3guide": {
+      "tag": "cbv.q.g3guide"
     }
   },
   "on": {
@@ -119,7 +209,7 @@
   "chapters": [
     {
       "id": "prologue",
-      "name": "프롤로그 · 첫 발자국",
+      "name": "첫 발자국",
       "need_badges": 0,
       "skip_badges": 1,
       "recap": [
@@ -357,7 +447,7 @@
     },
     {
       "id": "c1",
-      "name": "1장 · 뽑힌 표지판",
+      "name": "뽑힌 표지판",
       "need_badges": 0,
       "skip_badges": 2,
       "recap": [
@@ -677,7 +767,7 @@
     },
     {
       "id": "c2",
-      "name": "2장 · 막힌 개울",
+      "name": "막힌 개울",
       "need_badges": 1,
       "skip_badges": 3,
       "recap": [
@@ -946,6 +1036,434 @@
         }
       ],
       "complete": []
+    },
+    {
+      "id": "c3",
+      "name": "꺼진 등대",
+      "need_badges": 2,
+      "skip_badges": 4,
+      "recap": [
+        "밤마다 꺼지던 뱃고동 등대를 올라",
+        "고요단의 아라와 겨뤄 불빛을 되찾았다.",
+        "남은 단원의 일은 스스로 정했고,",
+        "뱃고동 체육관에서 세 번째 배지를 얻었다."
+      ],
+      "skipped": [
+        {
+          "do": "money",
+          "amount": 2500
+        }
+      ],
+      "steps": [
+        {
+          "id": "harbor",
+          "goal": "해안 도로 공사 관리소를 지나 4번 도로로 뱃고동항에 가 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1404.5,
+              71,
+              830.5
+            ]
+          },
+          "auto": {
+            "arrive": 16
+          },
+          "talk": {
+            "gate24": "c3_gate"
+          },
+          "on": {
+            "arrive": [
+              {
+                "do": "sound",
+                "id": "minecraft:block.note_block.bell",
+                "volume": 0.6,
+                "pitch": 1.2
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rumor",
+          "goal": "뱃고동 등대 앞이 웅성거린다. 광장의 꼬마에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1500.5,
+              71,
+              834.5
+            ]
+          },
+          "talk": {
+            "bgkid": "c3_kid",
+            "keeper1": "c3_keeper"
+          },
+          "on": {
+            "heard_kid": [
+              {
+                "do": "next"
+              }
+            ],
+            "keeper_ok": [
+              {
+                "do": "goto",
+                "step": "climb"
+              }
+            ]
+          }
+        },
+        {
+          "id": "keeper",
+          "goal": "등대 1층의 등대지기에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1495.5,
+              71,
+              833.5
+            ]
+          },
+          "talk": {
+            "keeper1": "c3_keeper"
+          },
+          "on": {
+            "keeper_ok": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "climb",
+          "goal": "등대를 오르며 회색 옷 사람들을 막자 (1층, 중간층)",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1488.5,
+              71,
+              830.5
+            ]
+          },
+          "talk": {
+            "goyo3a": [
+              {
+                "when": {
+                  "var": "c3_a",
+                  "is": "won"
+                },
+                "dialogue": "c3_goyo_a_done"
+              },
+              {
+                "dialogue": "c3_goyo_a"
+              }
+            ],
+            "goyo3b": [
+              {
+                "when": {
+                  "var": "c3_b",
+                  "is": "won"
+                },
+                "dialogue": "c3_goyo_b_done"
+              },
+              {
+                "dialogue": "c3_goyo_b"
+              }
+            ],
+            "keeper1": "c3_keeper_wait"
+          },
+          "on": {
+            "fight_a": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.goyo3a",
+                "trainer": "goyo_c3_a",
+                "win": "won_a",
+                "lose": "lost_a",
+                "delay": 10
+              }
+            ],
+            "won_a": [
+              {
+                "do": "set",
+                "key": "c3_a",
+                "value": "won"
+              },
+              {
+                "do": "dialogue",
+                "id": "c3_goyo_a_won",
+                "delay": 60
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c3_b",
+                  "is": "won"
+                }
+              }
+            ],
+            "lost_a": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c3_goyo_lost",
+                "delay": 60
+              }
+            ],
+            "fight_b": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.goyo3b",
+                "trainer": "goyo_c3_b",
+                "win": "won_b",
+                "lose": "lost_b",
+                "delay": 10
+              }
+            ],
+            "won_b": [
+              {
+                "do": "set",
+                "key": "c3_b",
+                "value": "won"
+              },
+              {
+                "do": "dialogue",
+                "id": "c3_goyo_b_won",
+                "delay": 60
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c3_a",
+                  "is": "won"
+                }
+              }
+            ],
+            "lost_b": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c3_goyo_lost",
+                "delay": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "ara",
+          "goal": "등대 꼭대기로 올라가자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1494.5,
+              101,
+              831.5
+            ]
+          },
+          "talk": {
+            "ara3": "c3_ara",
+            "keeper1": "c3_keeper_wait"
+          },
+          "on": {
+            "fight_ara": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.ara3",
+                "trainer": "goyo_ara_c3",
+                "win": "won_ara",
+                "lose": "lost_ara",
+                "delay": 10
+              }
+            ],
+            "won_ara": [
+              {
+                "do": "set",
+                "key": "c3_ara",
+                "value": "won"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c3_light",
+                "text": "등대에 다시 불이 들어왔다. 바다 위의 배들이 길을 찾았다."
+              },
+              {
+                "do": "dialogue",
+                "id": "c3_ara_won",
+                "delay": 60
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:item.goat_horn.sound.0",
+                "volume": 0.9,
+                "pitch": 0.8,
+                "delay": 140
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "lost_ara": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c3_ara_lost",
+                "delay": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "choice",
+          "goal": "중간층에 남은 단원에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1488.5,
+              86,
+              830.5
+            ]
+          },
+          "talk": {
+            "goyo3b": "c3_choice",
+            "keeper1": "c3_keeper_wait"
+          },
+          "on": {
+            "c3_hand": [
+              {
+                "do": "set",
+                "key": "c3_choice",
+                "value": "hand"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c3_choice",
+                "by": "c3_choice",
+                "texts": {
+                  "hand": "등대에서 붙잡은 단원을 경비원에게 맡겼다. 잘못은 잘못이니까.",
+                  "listen": "등대에서 만난 단원의 이야기를 들었다. 조용한 바닷가를 그리워하는 마음은 알 것 같았다."
+                }
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "c3_listen": [
+              {
+                "do": "set",
+                "key": "c3_choice",
+                "value": "listen"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c3_choice",
+                "by": "c3_choice",
+                "texts": {
+                  "hand": "등대에서 붙잡은 단원을 경비원에게 맡겼다. 잘못은 잘못이니까.",
+                  "listen": "등대에서 만난 단원의 이야기를 들었다. 조용한 바닷가를 그리워하는 마음은 알 것 같았다."
+                }
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "report",
+          "goal": "등대지기에게 소식을 전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1495.5,
+              71,
+              833.5
+            ]
+          },
+          "talk": {
+            "keeper1": "c3_keeper_thanks"
+          },
+          "on": {
+            "keeper_thanks": [
+              {
+                "do": "money",
+                "amount": 2500
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:entity.experience_orb.pickup",
+                "volume": 0.7,
+                "pitch": 1.0
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gym3",
+          "goal": "뱃고동 체육관에 도전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1589.5,
+              71,
+              826.5
+            ]
+          },
+          "auto": {
+            "badges": 3
+          },
+          "on": {
+            "badges": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "after_gym3",
+          "goal": "뱃고동 체육관 안내원에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1589.5,
+              71,
+              826.5
+            ]
+          },
+          "talk": {
+            "g3guide": "c3_guide"
+          },
+          "on": {
+            "heard3": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c3_end",
+                "text": "뱃고동 체육관에서 세 번째 배지를 얻었다. 빛나 관장님이 네온시티 야시장의 불이 이상하다고 했다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        }
+      ],
+      "complete": []
     }
   ],
   "dialogues": {
@@ -976,6 +1494,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -1116,6 +1646,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1247,6 +1789,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1301,6 +1855,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -1367,6 +1933,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1420,6 +1998,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -1475,6 +2065,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1520,6 +2122,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1564,6 +2178,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -1642,6 +2268,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1686,6 +2324,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -1735,6 +2385,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -1830,6 +2492,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1874,6 +2548,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -1949,6 +2635,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1993,6 +2691,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -2077,6 +2787,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2130,6 +2852,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2174,6 +2908,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -2258,6 +3004,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2311,6 +3069,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2355,6 +3125,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -2401,6 +3183,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2445,6 +3239,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -2520,6 +3326,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2564,6 +3382,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -2630,6 +3460,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2684,6 +3526,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -2778,6 +3632,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2840,6 +3706,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2884,6 +3762,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -2930,6 +3820,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2974,6 +3876,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -3057,6 +3971,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -3138,6 +4064,18 @@
         },
         "maru": {
           "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
         },
         "player": {
           "name": {
@@ -3221,6 +4159,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -3275,6 +4225,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -3321,6 +4283,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -3366,6 +4340,18 @@
         "maru": {
           "name": "마루"
         },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -3399,6 +4385,1664 @@
           ],
           "input": [
             "q.player.run_command('cbvq heard2');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c3_gate": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "gate",
+          "lines": [
+            "4번 도로를 지나면 뱃고동항이에요.",
+            "그런데 요즘 뱃고동항에서 온 분들이 그러더라고요. 밤마다 등대가 꺼진다고요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_kid": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "kid",
+          "lines": [
+            "큰일이야! 등대가 밤마다 깜깜해져! 뿌우 하는 뱃고동 소리도 안 나!"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "kid",
+          "lines": [
+            "보따리 아저씨가 그랬어. 회색 옷 입은 사람들이 등대 계단으로 올라가는 걸 봤대."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "kid",
+          "lines": [
+            "등대지기 할아버지가 등대 1층에서 발만 동동 구르고 있어. 좀 도와줘!"
+          ],
+          "input": [
+            "q.player.run_command('cbvq heard_kid');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c3_keeper": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "keeper",
+          "lines": [
+            "여행자님, 위로 올라가면 안 돼요! 회색 옷 사람들이 등대를 차지했어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "keeper",
+          "lines": [
+            "밤마다 불빛을 가리고 뱃고동도 막아 버려요. 배들이 항구를 못 찾고 먼바다에서 밤을 새워요."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "keeper",
+          "lines": [
+            "곶의 작은 등대는 제 동생이 지키고 있어서 자리를 못 비우고, 저 혼자서는 어쩔 수가 없네요."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "제가 올라가 볼게요",
+                "value": "go",
+                "action": [
+                  "q.dialogue.set_page('d');"
+                ]
+              },
+              {
+                "text": "(조금 더 준비하고 온다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "d",
+          "speaker": "keeper",
+          "lines": [
+            "정말요? 고마워요. 계단은 가운데 기둥을 감고 올라가요.",
+            "무리하지 말고, 위험하면 바로 내려와요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq keeper_ok');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c3_keeper_wait": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "keeper",
+          "lines": [
+            "계단은 가운데 기둥을 감고 올라가요. 조심해요, 여행자님."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_goyo_a": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쉿. 밤바다는 깜깜해야 제맛이야."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "배들이 길을 잃는다고? 그럼 안 오겠지. 그러면 바다가 조용해져."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "비켜 주세요",
+                "value": "fight",
+                "action": [
+                  "q.dialogue.set_page('c');"
+                ]
+              },
+              {
+                "text": "(조용히 물러난다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "c",
+          "speaker": "goyo",
+          "lines": [
+            "못 비켜. 위에는 아무도 못 올라가!"
+          ],
+          "input": [
+            "q.player.run_command('cbvq fight_a');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c3_goyo_a_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "졌다. 올라가든 말든 마음대로 해.",
+            "나는 못 본 걸로 할게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_goyo_a_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "나는 여기서 파도 소리나 들을래. 너는 볼일 봐."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_goyo_b": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "여기까지 올라왔어? 대단하네."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "위에서 아라 님이 불빛을 가리고 계셔. 방해하면 안 돼."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "등대는 배들의 길이에요",
+                "value": "fight",
+                "action": [
+                  "q.dialogue.set_page('c');"
+                ]
+              },
+              {
+                "text": "(조용히 물러난다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "c",
+          "speaker": "goyo",
+          "lines": [
+            "길, 길, 길. 다들 그 소리야. 좋아, 실력으로 말해!"
+          ],
+          "input": [
+            "q.player.run_command('cbvq fight_b');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c3_goyo_b_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "졌어. 다리에 힘이 풀리네.",
+            "아라 님은 나랑은 달라. 조심해."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_goyo_b_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "아라 님은 꼭대기에 계셔. 나는 여기 좀 앉아 있을게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_goyo_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "거봐. 조용히 내려가."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_goyo_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쉿. 파도 소리 듣는 중이야."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_ara": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "올라왔네."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "ara",
+          "lines": [
+            "불빛은 배를 부르고, 배는 사람을 부르고, 사람은 소리를 불러.",
+            "나는 그 처음을 끄는 것뿐이야."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "ara",
+          "lines": [
+            "나는 고요단의 아라. 말로 물러날 생각은 없어."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "불을 다시 켜 주세요",
+                "value": "fight",
+                "action": [
+                  "q.player.run_command('cbvq fight_ara');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "(준비하고 다시 온다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c3_ara_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "졌어. 불은 네 마음대로 해."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "ara",
+          "lines": [
+            "하지만 기억해. 밤이 깜깜했던 때를 바다는 아직 기억하고 있어."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "lines": [
+            "불빛을 가리던 천을 걷자 등대 불빛이 바다 위로 길게 뻗었다.",
+            "멀리서 뱃고동 소리가 길게 울렸다."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_ara_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "내려가. 밤바다는 조용한 편이 좋아."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_ara_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "조용히 해 줘. 바다를 보는 중이야."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_ara_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "불빛은 네가 이겼어. 오늘은 그냥 바다만 보다 갈게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_choice": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "아라 님이 가 버렸네. 나는 다리가 풀려서 못 따라갔어."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "나를 입구 경비원한테 넘길 거야?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "경비원에게 데려간다",
+                "value": "hand",
+                "action": [
+                  "q.dialogue.set_page('hand');"
+                ]
+              },
+              {
+                "text": "왜 고요단에 들어갔는지 묻는다",
+                "value": "listen",
+                "action": [
+                  "q.dialogue.set_page('l1');"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "hand",
+          "speaker": "goyo",
+          "lines": [
+            "그래. 잘못한 건 맞으니까. 순순히 갈게."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c3_hand');",
+            "q.dialogue.close();"
+          ]
+        },
+        {
+          "id": "l1",
+          "speaker": "goyo",
+          "lines": [
+            "내 고향 바닷가에 큰 부두가 생겼어. 밤새 불이 켜지고 배가 드나들었지.",
+            "어릴 때 듣던 파도 소리가 어느 날부터 안 들리더라. 그때 고요단을 만났어."
+          ],
+          "input": "q.dialogue.set_page('l2');"
+        },
+        {
+          "id": "l2",
+          "speaker": "goyo",
+          "lines": [
+            "그래도 배들이 길을 잃고 밤을 새우는 건 생각 못 했어.",
+            "등대지기 할아버지한테 사과하러 갈게. 들어 줘서 고마워."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c3_listen');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c3_goyo_b_hand": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "경비원 아저씨가 벌로 등대 계단 청소를 시켰어. 할 말이 없지, 뭐."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_goyo_b_listen": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "등대지기 할아버지한테 사과했어. 계단 청소부터 하래. 열심히 할게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_keeper_thanks": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "keeper",
+          "lines": [
+            "불빛이 돌아왔어요! 뱃고동 소리 들었어요? 고마워요, 정말 고마워요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "keeper",
+          "lines": [
+            "이건 등대지기들이 조금씩 모아 둔 거예요. 받아 주세요.",
+            "뱃고동 체육관의 빛나 관장님도 소식을 들으면 기뻐하실 거예요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq keeper_thanks');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c3_keeper_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "keeper",
+          "lines": [
+            "오늘 밤도 불빛이 멀리까지 닿겠어요. 여행자님 덕분이에요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_keeper2_thanks": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "keeper2",
+          "lines": [
+            "형님한테 들었어요! 큰 등대 불빛이 여기 곶에서도 보여요.",
+            "바다에 나간 배들을 대신해서 고맙다는 말을 전할게요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c3_guide": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "guide",
+          "lines": [
+            "세 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "guide",
+          "lines": [
+            "'등대 일은 고마워. 그런데 네온시티 야시장 불도 이상하대.'",
+            "'전기 일이라 내가 가 보고 싶지만 체육관을 비울 수가 없어. 광장 정류장에서 네온행 버스를 타 봐.'"
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "guide",
+          "lines": [
+            "네온시티는 배지 3개가 있으면 들어갈 수 있어요. 이제 가실 수 있겠네요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq heard3');",
             "q.dialogue.close();"
           ]
         }
