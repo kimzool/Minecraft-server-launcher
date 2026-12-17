@@ -499,7 +499,7 @@ CH4 = {
          "auto": {"arrive": 16}, "talk": {"toll35": "c4_toll"}, "on": {"arrive": [{"do": "next"}]}},
         {"id": "market", "goal": "야시장이 어둡다. 상인 단비에게 말을 걸어 보자", "at": MARKET,
          "talk": {"danbi": "c4_danbi"}, "on": {"c4_accept": [{"do": "journal", "type": "story", "key": "c4_market", "text": "네온 야시장의 등불이 밤마다 사라진다고 한다. 단비 씨 대신 세 곳을 살펴보기로 했다."}, {"do": "next"}]}},
-        {"id": "lamps", "goal": "검은 겉옷을 입은 세 사람을 찾자 (서쪽 골목, 북쪽 네거리, 동쪽 건물 앞)", "at": {"dim": "cbv:hanul", "pos": [1535.5, 72, 427.5]},
+        {"id": "lamps", "goal": "검은 겉옷을 입은 세 사람을 찾자 (야시장 간판에서 서쪽 50칸 골목 · 북쪽 네거리 · 거리 동쪽 끝에서 35칸 더)", "at": {"dim": "cbv:hanul", "pos": [1535.5, 72, 427.5]},
          "talk": {"danbi": "c4_danbi_wait",
                   "goyo4a": [{"when": {"var": "c4_a", "is": "won"}, "dialogue": "c4_goyo_done"}, {"dialogue": "c4_goyo_a"}],
                   "goyo4b": [{"when": {"var": "c4_b", "is": "won"}, "dialogue": "c4_goyo_done"}, {"dialogue": "c4_goyo_b"}],
