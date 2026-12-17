@@ -1,0 +1,717 @@
+import json, sys
+NAME = {"expression": "q.player.username", "type": "expression"}
+def sp(name): return {"name": name}
+def page(id, speaker, lines, nxt=None, inp=None):
+    p = {"id": id, "speaker": speaker, "lines": lines}
+    if inp is not None: p["input"] = inp
+    elif nxt: p["input"] = "q.dialogue.set_page('%s');" % nxt
+    return p
+def ev(e, then="q.dialogue.close();"): return ["q.player.run_command('cbvq %s');" % e, then]
+def expr(s): return {"type": "expression", "expression": s}
+speakers = {"prof": sp("다솜 박사"), "saerom": sp("새롬"), "police": sp("솔숲 경찰관"), "naru": sp("레인저 나루"), "goyo": sp("고요단 단원"), "guide": sp("체육관 안내원"), "gate": sp("관리소 직원"), "maru": sp("마루"), "kid": sp("광장의 꼬마"), "scare": sp("허수아비 지기"), "grandpa": sp("약방 할아버지"), "farmer": sp("들녘 농부"), "toll": sp("요금소 직원"), "danbi": sp("야시장 상인 단비"), "hangyeol": sp("한결"), "police4": sp("네온 경찰관"), "keeper": sp("등대지기"), "keeper2": sp("곶 등대지기"), "ara": sp("아라"), "player": {"name": NAME}}
+ESC = "q.dialogue.close();"
+
+def intro(has):
+    pages = [
+        page("hello", "prof", [expr("'어서 와, ' + q.player.username + '! 한울지방에 온 걸 환영해.'"),
+                               "나는 다솜이야. 이 새벽마을 연구소에서 포켓몬과 사람이 함께 걷는 길을 연구하고 있단다."], "road"),
+        page("road", "prof", ["한울은 길로 이어진 땅이야. 마을과 마을이, 사람과 포켓몬이 길 위에서 만나지.",
+                              "그래서 만든 게 여행 수첩이야. 네가 걸은 길을 수첩이 대신 기억해 줄 거야."], "ask"),
+        page("ask", "prof", ["출발하기 전에 하나만 물어볼게. 여행에서 뭐가 제일 기대되니?"], inp={
+            "type": "option", "vertical": True, "options": [
+                {"text": "포켓몬을 만나는 것", "value": "pokemon", "action": ev("hope_pokemon", "q.dialogue.set_page('a_pokemon');")},
+                {"text": "처음 보는 풍경", "value": "scenery", "action": ev("hope_scenery", "q.dialogue.set_page('a_scenery');")},
+                {"text": "길에서 만날 사람들", "value": "people", "action": ev("hope_people", "q.dialogue.set_page('a_people');")}]}),
+        page("a_pokemon", "prof", ["좋아하는 마음이 제일 큰 힘이지. 풀숲이 살랑이면 꼭 멈춰 서 보렴."], "partner"),
+        page("a_scenery", "prof", ["그럼 눈을 크게 뜨고 다니렴. 한울에는 걸음을 멈추게 하는 풍경이 많단다."], "partner"),
+        page("a_people", "prof", ["좋은 마음이야. 길 위에서 만난 사람은 오래 기억에 남거든."], "partner"),
+    ]
+    if has:
+        pages += [page("partner", "prof", ["네 곁에는 벌써 든든한 길동무가 있구나.", "그 아이와 함께라면 어떤 길도 걱정 없겠어. 자, 여행 준비물을 챙겨 주마."], inp=ev("meet"))]
+    else:
+        pages += [page("partner", "prof", ["자, 이제 너와 함께 걸을 길동무를 만날 차례야.",
+                                           "이 몬스터볼 안에서 어떤 아이가 너를 기다리고 있을지는 나도 몰라. 그래서 더 설레지 않니?"], "open"),
+                  page("open", "prof", ["열어 보렴. 너희 둘의 첫 만남이야."], inp=ev("meet"))]
+    return {"escapeAction": ESC, "speakers": speakers, "pages": pages}
+
+dialogues = {
+    "_설명": "코블몬 대화창 형식 그대로예요. 선택이나 끝맺음에서 q.player.run_command('cbvq 사건이름') 을 부르면 그 단계의 on.사건이름 동작이 실행돼요.",
+    "pro_prof_intro": intro(False),
+    "pro_prof_intro_has": intro(True),
+    "pro_saerom_enter": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("in", "saerom", ["박사님! 저도 오늘 출발해요!", "어, 너도 오늘 길동무를 만났구나? 나는 새롬이야. 반가워!"], "dare"),
+        page("dare", "saerom", ["나도 방금 내 길동무를 만났거든. 우리, 누가 더 호흡이 잘 맞는지 겨뤄 보지 않을래?", "준비되면 나한테 말을 걸어 줘!"], inp=ESC)]},
+    "pro_saerom_battle": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("ask", "saerom", ["준비됐어? 져도 괜찮아. 처음은 누구나 서툴잖아."], inp={
+            "type": "option", "vertical": True, "options": [
+                {"text": "좋아, 해 보자!", "value": "yes", "action": ev("battle")},
+                {"text": "잠깐만, 준비할게", "value": "no", "action": [ESC]}]})]},
+    "pro_saerom_won": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("a", "saerom", ["우와, 졌다! 너희는 벌써 호흡이 잘 맞는구나."], "b"),
+        page("b", "saerom", ["나도 더 강해질 거야. 길에서 다시 만나면 또 겨루자!", "아, 박사님이 너를 찾으시는 것 같아."], inp=ESC)]},
+    "pro_saerom_lost": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("a", "saerom", ["이겼다! 그래도 너희, 처음인데 정말 잘 싸웠어."], "b"),
+        page("b", "saerom", ["길에서 다시 만나면 또 겨루자. 그때는 서로 더 강해져 있겠지?", "아, 박사님이 너를 찾으시는 것 같아."], inp=ESC)]},
+    "pro_saerom_idle": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("a", "saerom", ["나도 곧 출발할 거야. 길에서 만나면 꼭 아는 척해 줘!"], inp=ESC)]},
+    "pro_prof_wait": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("a", "prof", ["새롬이가 너와 겨뤄 보고 싶어 하는구나. 첫 승부는 이기고 지는 것보다 함께 해 보는 게 중요하단다."], inp=ESC)]},
+    "pro_prof_request": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("heal", "prof", ["둘 다 멋진 첫 승부였어. 자, 포켓몬들은 내가 쉬게 해 주마."], "ask"),
+        page("ask", "prof", ["그리고 부탁이 하나 있단다. 이 여행 수첩 견본을 은솔숲 관리소의 나루에게 전해 주겠니?",
+                             "1번 도로를 지나 솔숲시티 동쪽으로 나가면 은솔숲이 나온단다."], "rumor"),
+        page("rumor", "prof", ["요즘 숲 쪽 길에서 표지판이 자꾸 사라진다는 이야기가 들려.", "가는 길에 이상한 점이 보이면 나루에게 알려 주렴."], "bye"),
+        page("bye", "prof", [expr("'길은 걷는 사람이 있어야 이어진단다. 잘 다녀오렴, ' + q.player.username + '!'")], inp=ev("depart"))]},
+    "prof_idle": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("a", "prof", ["길은 걷는 사람이 있어야 이어진단다. 수첩에 좋은 기록이 많이 쌓이길 바랄게."], inp=ESC)]},
+    "prof_late_starter": {"escapeAction": ESC, "speakers": speakers, "pages": [
+        page("a", "prof", ["어라, 아직 길동무가 없구나. 이 몬스터볼을 받으렴.", "어떤 아이가 너를 기다리고 있을지는 나도 모른단다."], inp=ev("late_meet"))]},
+}
+
+HOPE = {"texts": {
+    "pokemon": "두근거리며 연 몬스터볼에서 {pokemon}이(가) 나왔다. 오늘부터 우리는 길동무다.",
+    "scenery": "{pokemon}와(과) 함께 연구소 문을 나섰다. 처음 보는 풍경이 우리를 기다리고 있다.",
+    "people": "다솜 박사님이 {pokemon}을(를) 소개해 주셨다. 이 길에서 또 누구를 만나게 될까."}}
+GIFT = [{"do": "give", "item": "cobblemon:poke_ball", "count": 10, "when": {"not_tag": "cbv.h_prof"}},
+        {"do": "give", "item": "cobblemon:potion", "count": 3, "when": {"not_tag": "cbv.h_prof"}},
+        {"do": "tag", "add": "cbv.h_prof"}]
+LAB = {"dim": "cbv:hanul", "pos": [179.5, 71, 1110.5]}
+def dlg(*pages): return {"escapeAction": ESC, "speakers": speakers, "pages": list(pages)}
+def opts(*o): return {"type": "option", "vertical": True, "options": [{"text": t, "value": v, "action": a} for (t, v, a) in o]}
+def goto(pg): return ["q.dialogue.set_page('%s');" % pg]
+
+dialogues.update({
+    "c1_police": dlg(
+        page("a", "police", ["아, 여행자구나! 마침 잘 왔다.", "혹시 오는 길에 2번 도로 표지판을 못 봤니?"], "b"),
+        page("b", "police", ["밤사이에 표지판이 뽑혀서 사라졌단다. 길을 잃고 되돌아온 여행자가 벌써 셋이야."], inp=opts(
+            ("누가 그런 걸까요?", "who", goto("who")),
+            ("제가 찾아볼게요", "help", goto("ask")))),
+        page("who", "police", ["그걸 모르겠단다. 표지판은 무겁기만 하고 팔 데도 없는데 말이야.", "그래서 더 이상한 일이지."], "ask"),
+        page("ask", "police", ["은솔숲 관리소의 나루가 숲길을 살피고 있을 거야.", "동쪽 2번 도로 들머리에 관리소가 있으니, 가는 길에 이 이야기를 전해 주겠니?"], inp=ev("accept"))),
+    "c1_police_wait": dlg(
+        page("a", "police", ["관리소는 시티 동쪽이야. 나루에게 안부도 전해 주렴."], inp=ESC)),
+    "c1_naru_meet": dlg(
+        page("a", "naru", ["어서 오세요, 은솔숲 관리소예요. 저는 레인저 나루예요."], "b"),
+        page("b", "naru", ["어, 그건 다솜 박사님의 여행 수첩 견본이네요! 기다리고 있었어요. 여기까지 가져다줘서 고마워요."], "c"),
+        page("c", "naru", ["표지판 이야기도 들었군요. 네, 오늘 아침에도 두 개가 없어졌어요.", "뽑힌 자리 근처에서 회색 옷을 입은 사람들을 봤다는 여행자가 있었어요."], "d"),
+        page("d", "naru", ["저는 관리소를 비울 수가 없어서요. 2번 도로 풀숲 쪽을 살펴봐 줄래요?", "위험해 보이면 바로 돌아와요. 약속이에요."], inp=ev("go"))),
+    "c1_naru_wait": dlg(
+        page("a", "naru", ["2번 도로는 관리소 동쪽으로 쭉 이어져요. 길에서 조금 벗어난 풀숲을 잘 살펴봐요."], inp=ESC)),
+    "c1_goyo_a": dlg(
+        page("a", "goyo", ["쉿. 조용히 해. 풀이 자라는 소리 안 들려?"], "b"),
+        page("b", "goyo", ["표지판? 그런 게 서 있으니까 사람들이 몰려와서 숲이 시끄러워지는 거야."], inp=opts(
+            ("표지판을 돌려주세요", "fight", goto("c")),
+            ("(조용히 물러난다)", "leave", [ESC]))),
+        page("c", "goyo", ["싫다면? 우리 고요단은 길을 지운다. 방해하지 마!"], inp=ev("fight_a"))),
+    "c1_goyo_a_won": dlg(
+        page("a", "goyo", ["졌다. 알았어, 표지판은 저쪽 풀숲에 있어. 가져가."], "b"),
+        page("b", "goyo", ["하지만 기억해 둬. 길을 지우면 숲이 돌아와."], inp=ESC)),
+    "c1_goyo_a_done": dlg(
+        page("a", "goyo", ["표지판은 돌려줬잖아. 이제 좀 조용히 있게 해 줘."], inp=ESC)),
+    "c1_goyo_b": dlg(
+        page("a", "goyo", ["누구야? 아, 꼬마 여행자네."], "b"),
+        page("b", "goyo", ["이 표지판? 주운 거야. 길 같은 건 없는 편이 숲한테 좋거든."], inp=opts(
+            ("그건 모두의 표지판이에요", "fight", goto("c")),
+            ("(조용히 물러난다)", "leave", [ESC]))),
+        page("c", "goyo", ["모두의 것이라. 그럼 숲은 누구 거지? 말로는 안 되겠네!"], inp=ev("fight_b"))),
+    "c1_goyo_b_won": dlg(
+        page("a", "goyo", ["쳇, 꼬마인 줄 알고 얕봤네."], "b"),
+        page("b", "goyo", ["표지판은 두고 갈게. 대장이 들으면 실망하겠지만."], inp=ESC)),
+    "c1_goyo_b_done": dlg(
+        page("a", "goyo", ["또 너야? 오늘은 그냥 풀 구경만 하는 거야. 정말이야."], inp=ESC)),
+    "c1_goyo_lost": dlg(
+        page("a", "goyo", ["거봐. 다치기 전에 조용히 돌아가."], inp=ESC)),
+    "c1_goyo_idle": dlg(
+        page("a", "goyo", ["조용히 좀 해 줄래? 풀이 자라는 소리를 듣는 중이야."], inp=ESC)),
+    "c1_naru_return": dlg(
+        page("a", "naru", ["표지판을 둘 다 찾았어요? 정말 고마워요! 이제 여행자들이 길을 잃지 않겠어요."], "b"),
+        page("b", "naru", ["'길을 지우면 숲이 돌아온다.' 그 사람들이 정말 그렇게 말했어요?", "그 말, 어디선가 들어 본 것 같은데. 아니에요, 제가 더 알아볼게요."], "c"),
+        page("c", "naru", ["표지판은 제가 다시 세울게요. 솔숲 버스 정류장 노선표에도 은솔숲 방면을 다시 붙여 둘 거예요."], "d"),
+        page("d", "naru", ["이건 고마움의 표시예요. 숲을 지나면 돌담시티가 나와요.", "관장 석담 씨는 무뚝뚝해도 길을 아끼는 분이니, 꼭 도전해 봐요."], inp=ev("thanks"))),
+    "c1_naru_gym": dlg(
+        page("a", "naru", ["돌담시티는 은솔숲을 지나 동쪽 끝이에요. 숲에서는 표지판을 따라가요. 이제 제자리에 있으니까요."], inp=ESC)),
+    "c1_guide": dlg(
+        page("a", "guide", ["첫 배지를 땄군요, 축하해요! 아, 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'3번 도로 개울 다리가 물에 잠겼다더라. 길을 아끼는 여행자라면 가서 봐 주면 좋겠다.'", "관장님 말투 그대로예요."], "c"),
+        page("c", "guide", ["3번 도로는 물보라시티로 가는 길이에요. 조심해서 다녀오세요."], inp=ev("heard"))),
+})
+
+RANGER = {"dim": "cbv:hanul", "pos": [277.5, 71, 797.5]}
+C1_REWARD = [{"do": "money", "amount": 1000}, {"do": "give", "item": "cobblemon:super_potion", "count": 3}]
+def grunt_talk(k): return [{"when": {"var": "c1_" + k, "is": "won"}, "dialogue": "c1_goyo_%s_done" % k}, {"dialogue": "c1_goyo_" + k}]
+def grunt_on(k, other):
+    return {
+        "fight_" + k: [{"do": "battle", "tag": "cbv.q.goyo1" + k, "trainer": "goyo_c1_" + k, "win": "won_" + k, "lose": "lost_" + k, "delay": 10}],
+        "won_" + k: [{"do": "set", "key": "c1_" + k, "value": "won"},
+                     {"do": "dialogue", "id": "c1_goyo_%s_won" % k, "delay": 60},
+                     {"do": "next", "when": {"var": "c1_" + other, "is": "won"}}],
+        "lost_" + k: [{"do": "heal"}, {"do": "dialogue", "id": "c1_goyo_lost", "delay": 60}]}
+g_on = {}
+g_on.update(grunt_on("a", "b")); g_on.update(grunt_on("b", "a"))
+CH1 = {
+    "id": "c1", "name": "뽑힌 표지판", "need_badges": 0, "skip_badges": 2,
+    "recap": ["솔숲시티에서 표지판이 사라졌다는 이야기를 듣고", "은솔숲 관리소의 나루에게 수첩 견본을 전했다.", "2번 도로에서 고요단 단원들과 겨뤄 표지판을 되찾고,", "돌담 체육관에서 첫 배지를 얻었다."],
+    "skipped": C1_REWARD,
+    "steps": [
+        {"id": "to_solsup", "goal": "1번 도로를 지나 솔숲시티로 가 보자", "at": {"dim": "cbv:hanul", "pos": [192.5, 71, 865.5]},
+         "auto": {"arrive": 45}, "on": {"arrive": [{"do": "sound", "id": "minecraft:block.note_block.bell", "volume": 0.6, "pitch": 1.2}, {"do": "next"}]}},
+        {"id": "police", "goal": "솔숲 파출소가 소란스럽다. 경찰관에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [192.5, 71, 865.5]},
+         "talk": {"police": "c1_police"}, "on": {"accept": [{"do": "next"}]}},
+        {"id": "naru", "goal": "은솔숲 관리소의 나루를 찾아가자", "at": RANGER,
+         "talk": {"naru": "c1_naru_meet", "police": "c1_police_wait"},
+         "on": {"go": [{"do": "journal", "type": "story", "key": "c1_naru", "text": "은솔숲 관리소의 나루 씨에게 수첩 견본을 전했다. 표지판을 뽑아 가는 사람들이 있다고 한다."}, {"do": "next"}]}},
+        {"id": "grunts", "goal": "2번 도로에서 표지판을 숨기는 두 사람을 찾아보자 (들머리 남쪽 풀숲, 가운데 북쪽 풀밭)", "at": {"dim": "cbv:hanul", "pos": [362.5, 71, 800.5]},
+         "talk": {"goyo1a": grunt_talk("a"), "goyo1b": grunt_talk("b"), "naru": "c1_naru_wait"}, "on": g_on},
+        {"id": "return", "goal": "되찾은 표지판을 나루에게 가져가자", "at": RANGER,
+         "talk": {"naru": "c1_naru_return"},
+         "on": {"thanks": C1_REWARD + [
+             {"do": "journal", "type": "story", "key": "c1_signs", "text": "2번 도로에서 뽑힌 표지판을 되찾았다. 길은 누군가 돌봐야 길이었다."},
+             {"do": "sound", "id": "minecraft:entity.experience_orb.pickup", "volume": 0.7, "pitch": 1.0}, {"do": "next"}]}},
+        {"id": "gym", "goal": "은솔숲을 지나 돌담시티 체육관에 도전하자", "at": {"dim": "cbv:hanul", "pos": [604.5, 71, 797.5]},
+         "auto": {"badges": 1}, "talk": {"naru": "c1_naru_gym"}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym", "goal": "돌담 체육관 안내원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [604.5, 71, 797.5]},
+         "talk": {"g1guide": "c1_guide"},
+         "on": {"heard": [{"do": "journal", "type": "story", "key": "c1_end", "text": "돌담 체육관에서 첫 배지를 얻었다. 석담 관장님이 3번 도로의 개울 다리를 걱정하고 있었다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C1_NPCS = {
+    "police": {"tag": "cbv.q.police"},
+    "naru": {"tag": "cbv.q.naru"},
+    "goyo1a": {"tag": "cbv.q.goyo1a", "idle": "c1_goyo_idle", "rules": [{"when": {"var": "c1_a", "is": "won"}, "dialogue": "c1_goyo_a_done"}]},
+    "goyo1b": {"tag": "cbv.q.goyo1b", "idle": "c1_goyo_idle", "rules": [{"when": {"var": "c1_b", "is": "won"}, "dialogue": "c1_goyo_b_done"}]},
+    "g1guide": {"tag": "cbv.q.g1guide"}
+}
+
+def narr(id, lines, nxt=None, inp=None):
+    p = {"id": id, "lines": lines}
+    if inp is not None: p["input"] = inp
+    elif nxt: p["input"] = "q.dialogue.set_page('%s');" % nxt
+    return p
+def saerom2(first):
+    return dlg(
+        page("a", "saerom", ["어! 너도 물보라시티에 왔구나! 나야, 새롬!"], "b"),
+        page("b", "saerom", ["3번 도로 개울, 네가 다시 흐르게 했다며? 오는 길에 다들 그 이야기야.", first], "c"),
+        page("c", "saerom", ["우리 길동무들이 그동안 얼마나 컸는지 겨뤄 보자!"], inp=opts(
+            ("좋아, 해 보자!", "yes", ev("fight_saerom")),
+            ("잠깐만, 준비할게", "no", [ESC]))))
+dialogues.update({
+    "c2_gate": dlg(
+        page("a", "gate", ["3번 도로로 가세요? 조심하세요.", "어젯밤에는 개울물이 다리 위까지 찼다가 아침에야 조금 빠졌어요."], "b"),
+        page("b", "gate", ["비도 안 왔는데 이상하죠. 은솔숲의 나루 씨도 전화로 걱정하더라고요.", "'표지판 다음은 물길일지도 모른다'고요. 다리 근처를 살펴봐 주시면 고맙겠어요."], inp=ESC)),
+    "c2_maru": dlg(
+        page("a", "maru", ["어이쿠, 손님이네! 다리 구경 왔어? 튼튼하지? 하하!"], "b"),
+        page("b", "maru", ["저기 북쪽 개울목 보여? 내가 돌을 좀 쌓아 뒀지.", "물이 길 말고 습지로 넓게 퍼지라고 말이야."], "c"),
+        page("c", "maru", ["길이 잠기면 사람 발길이 끊기고, 그러면 숲도 물도 조용해져. 좋은 일 아니야?"], inp=opts(
+            ("돌을 치워 주세요", "fight", goto("d")),
+            ("(준비하고 다시 온다)", "leave", [ESC]))),
+        page("d", "maru", ["하하, 그건 안 되지. 나는 고요단의 마루.", "웃는 얼굴이라고 물렁하진 않아. 자, 와 봐!"], inp=ev("fight_maru"))),
+    "c2_maru_won": dlg(
+        page("a", "maru", ["하하하! 졌네, 졌어. 좋아, 오늘은 내가 물러날게."], "b"),
+        page("b", "maru", ["돌은 네가 치워. 무겁지? 그게 길을 돌보는 무게야.", "또 보자고, 꼬마 여행자!"], "c"),
+        narr("c", ["포켓몬들과 함께 개울목의 돌을 하나씩 치웠다.", "막혔던 물이 다시 아래로 흐르기 시작했다."], inp=ESC)),
+    "c2_maru_lost": dlg(
+        page("a", "maru", ["하하, 기운은 좋네! 좀 쉬었다가 또 와. 나는 어디 안 가."], inp=ESC)),
+    "c2_maru_idle": dlg(
+        page("a", "maru", ["물소리 좋지? 조용하면 더 잘 들려. 하하!"], inp=ESC)),
+    "c2_maru_done": dlg(
+        page("a", "maru", ["약속은 지켜. 오늘은 돌 안 쌓아. 오늘은 말이야, 하하!"], inp=ESC)),
+    "c2_saerom": saerom2("첫 승부가 벌써 옛날 일 같아."),
+    "c2_saerom_w": saerom2("첫 승부에서는 내가 졌지. 이번에는 다를걸?"),
+    "c2_saerom_l": saerom2("첫 승부에서는 내가 이겼지만, 너라면 그새 훨씬 강해졌을 거야."),
+    "c2_saerom_won": dlg(
+        page("a", "saerom", ["역시! 너희, 정말 강해졌구나."], "b"),
+        page("b", "saerom", ["나는 시티를 조금 더 둘러보고 체육관에 갈 거야. 관장 해라 님은 물 타입을 쓴대.", "다음에 만나면 또 겨루자!"], inp=ESC)),
+    "c2_saerom_lost": dlg(
+        page("a", "saerom", ["이번에는 내가 이겼다! 그래도 아슬아슬했어.", "포켓몬들을 쉬게 하고 다시 말 걸어 줘. 몇 번이든 좋아!"], inp=ESC)),
+    "c2_saerom_idle": dlg(
+        page("a", "saerom", ["물보라시티는 물소리가 좋아. 나는 조금 더 구경하다 갈게!"], inp=ESC)),
+    "c2_guide": dlg(
+        page("a", "guide", ["두 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'뱃고동항 등대가 요즘 밤마다 꺼진대. 바닷길을 다니는 사람들이 걱정이야.'", "'시간이 되면 들러 봐 주렴.' 하고요."], "c"),
+        page("c", "guide", ["뱃고동항은 해안 도로를 따라가면 나와요. 바닷바람이 세니 조심하세요."], inp=ev("heard2"))),
+})
+SAEROM_TALK = [{"when": {"var": "first_battle", "is": "won"}, "dialogue": "c2_saerom_w"},
+               {"when": {"var": "first_battle", "is": "lost"}, "dialogue": "c2_saerom_l"}, {"dialogue": "c2_saerom"}]
+C2_REWARD = [{"do": "money", "amount": 1500}, {"do": "give", "item": "cobblemon:great_ball", "count": 3}, {"do": "give", "item": "cobblemon:poke_ball", "count": 5}]
+BRIDGE = {"dim": "cbv:hanul", "pos": [818.5, 71, 830.5]}
+MB_GATE = {"dim": "cbv:hanul", "pos": [914.5, 71, 822.5]}
+G2 = {"dim": "cbv:hanul", "pos": [1024.5, 71, 830.5]}
+CH2 = {
+    "id": "c2", "name": "막힌 개울", "need_badges": 1, "skip_badges": 3,
+    "recap": ["3번 도로 개울목을 돌로 막고 있던", "고요단의 마루와 겨뤄 물길을 다시 열었다.", "물보라시티 입구에서 새롬과 다시 승부하고,", "물보라 체육관에서 두 번째 배지를 얻었다."],
+    "skipped": C2_REWARD,
+    "steps": [
+        {"id": "bridge", "goal": "돌담 동쪽 관리소를 지나 3번 도로 개울 다리를 살펴보자", "at": BRIDGE,
+         "talk": {"gate13": "c2_gate", "maru2": "c2_maru"},
+         "on": {"fight_maru": [{"do": "battle", "tag": "cbv.q.maru2", "trainer": "goyo_maru_c2", "win": "won_maru", "lose": "lost_maru", "delay": 10}],
+                "won_maru": [{"do": "set", "key": "c2_maru", "value": "won"}] + C2_REWARD + [
+                    {"do": "journal", "type": "story", "key": "c2_stream", "text": "막혔던 개울이 다시 흘렀다. 마루라는 사람은 웃으면서도 물러서지 않았다."},
+                    {"do": "dialogue", "id": "c2_maru_won", "delay": 60},
+                    {"do": "sound", "id": "minecraft:ambient.underwater.exit", "volume": 0.8, "pitch": 1.0, "delay": 60},
+                    {"do": "next"}],
+                "lost_maru": [{"do": "heal"}, {"do": "dialogue", "id": "c2_maru_lost", "delay": 60}]}},
+        {"id": "city", "goal": "다리를 건너 물보라시티로 가 보자", "at": MB_GATE,
+         "auto": {"arrive": 14}, "on": {"arrive": [{"do": "sound", "id": "minecraft:block.note_block.bell", "volume": 0.6, "pitch": 1.2}, {"do": "next"}]}},
+        {"id": "saerom", "goal": "물보라시티 입구에서 새롬이 손을 흔들고 있다. 말을 걸어 보자", "at": MB_GATE,
+         "talk": {"saerom1": SAEROM_TALK},
+         "on": {"fight_saerom": [{"do": "starter", "when": {"var": "rival", "is": ""}},
+                                 {"do": "battle", "tag": "cbv.q.saerom1", "trainer": "saerom1_{rival}", "win": "won_saerom", "lose": "lost_saerom", "delay": 10}],
+                "won_saerom": [{"do": "set", "key": "c2_saerom", "value": "won"},
+                               {"do": "journal", "type": "story", "key": "c2_saerom", "text": "물보라시티 입구에서 새롬과 다시 겨뤘다. 우리도, 새롬도 그새 많이 자랐다."},
+                               {"do": "dialogue", "id": "c2_saerom_won", "delay": 60}, {"do": "next"}],
+                "lost_saerom": [{"do": "heal"}, {"do": "dialogue", "id": "c2_saerom_lost", "delay": 60}]}},
+        {"id": "gym2", "goal": "물보라 체육관에 도전하자", "at": G2, "auto": {"badges": 2}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym2", "goal": "물보라 체육관 안내원에게 말을 걸어 보자", "at": G2,
+         "talk": {"g2guide": "c2_guide"},
+         "on": {"heard2": [{"do": "journal", "type": "story", "key": "c2_end", "text": "물보라 체육관에서 두 번째 배지를 얻었다. 해라 관장님이 뱃고동항의 등대가 밤마다 꺼진다고 걱정했다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C2_NPCS = {
+    "gate13": {"tag": "cbv.q.gate13"},
+    "maru2": {"tag": "cbv.q.maru2", "idle": "c2_maru_idle", "rules": [{"when": {"var": "c2_maru", "is": "won"}, "dialogue": "c2_maru_done"}]},
+    "saerom1": {"tag": "cbv.q.saerom1", "idle": "c2_saerom_idle"},
+    "g2guide": {"tag": "cbv.q.g2guide"}
+}
+
+dialogues.update({
+    "c3_gate": dlg(
+        page("a", "gate", ["4번 도로를 지나면 뱃고동항이에요.", "그런데 요즘 뱃고동항에서 온 분들이 그러더라고요. 밤마다 등대가 꺼진다고요."], inp=ESC)),
+    "c3_kid": dlg(
+        page("a", "kid", ["큰일이야! 등대가 밤마다 깜깜해져! 뿌우 하는 뱃고동 소리도 안 나!"], "b"),
+        page("b", "kid", ["보따리 아저씨가 그랬어. 회색 옷 입은 사람들이 등대 계단으로 올라가는 걸 봤대."], "c"),
+        page("c", "kid", ["등대지기 할아버지가 등대 1층에서 발만 동동 구르고 있어. 좀 도와줘!"], inp=ev("heard_kid"))),
+    "c3_keeper": dlg(
+        page("a", "keeper", ["여행자님, 위로 올라가면 안 돼요! 회색 옷 사람들이 등대를 차지했어요."], "b"),
+        page("b", "keeper", ["밤마다 불빛을 가리고 뱃고동도 막아 버려요. 배들이 항구를 못 찾고 먼바다에서 밤을 새워요."], "c"),
+        page("c", "keeper", ["곶의 작은 등대는 제 동생이 지키고 있어서 자리를 못 비우고, 저 혼자서는 어쩔 수가 없네요."], inp=opts(
+            ("제가 올라가 볼게요", "go", goto("d")),
+            ("(조금 더 준비하고 온다)", "leave", [ESC]))),
+        page("d", "keeper", ["정말요? 고마워요. 계단은 가운데 기둥을 감고 올라가요.", "무리하지 말고, 위험하면 바로 내려와요."], inp=ev("keeper_ok"))),
+    "c3_keeper_wait": dlg(
+        page("a", "keeper", ["계단은 가운데 기둥을 감고 올라가요. 조심해요, 여행자님."], inp=ESC)),
+    "c3_goyo_a": dlg(
+        page("a", "goyo", ["쉿. 밤바다는 깜깜해야 제맛이야."], "b"),
+        page("b", "goyo", ["배들이 길을 잃는다고? 그럼 안 오겠지. 그러면 바다가 조용해져."], inp=opts(
+            ("비켜 주세요", "fight", goto("c")),
+            ("(조용히 물러난다)", "leave", [ESC]))),
+        page("c", "goyo", ["못 비켜. 위에는 아무도 못 올라가!"], inp=ev("fight_a"))),
+    "c3_goyo_a_won": dlg(
+        page("a", "goyo", ["졌다. 올라가든 말든 마음대로 해.", "나는 못 본 걸로 할게."], inp=ESC)),
+    "c3_goyo_a_done": dlg(
+        page("a", "goyo", ["나는 여기서 파도 소리나 들을래. 너는 볼일 봐."], inp=ESC)),
+    "c3_goyo_b": dlg(
+        page("a", "goyo", ["여기까지 올라왔어? 대단하네."], "b"),
+        page("b", "goyo", ["위에서 아라 님이 불빛을 가리고 계셔. 방해하면 안 돼."], inp=opts(
+            ("등대는 배들의 길이에요", "fight", goto("c")),
+            ("(조용히 물러난다)", "leave", [ESC]))),
+        page("c", "goyo", ["길, 길, 길. 다들 그 소리야. 좋아, 실력으로 말해!"], inp=ev("fight_b"))),
+    "c3_goyo_b_won": dlg(
+        page("a", "goyo", ["졌어. 다리에 힘이 풀리네.", "아라 님은 나랑은 달라. 조심해."], inp=ESC)),
+    "c3_goyo_b_done": dlg(
+        page("a", "goyo", ["아라 님은 꼭대기에 계셔. 나는 여기 좀 앉아 있을게."], inp=ESC)),
+    "c3_goyo_lost": dlg(
+        page("a", "goyo", ["거봐. 조용히 내려가."], inp=ESC)),
+    "c3_goyo_idle": dlg(
+        page("a", "goyo", ["쉿. 파도 소리 듣는 중이야."], inp=ESC)),
+    "c3_ara": dlg(
+        page("a", "ara", ["올라왔네."], "b"),
+        page("b", "ara", ["불빛은 배를 부르고, 배는 사람을 부르고, 사람은 소리를 불러.", "나는 그 처음을 끄는 것뿐이야."], "c"),
+        page("c", "ara", ["나는 고요단의 아라. 말로 물러날 생각은 없어."], inp=opts(
+            ("불을 다시 켜 주세요", "fight", ev("fight_ara")),
+            ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c3_ara_won": dlg(
+        page("a", "ara", ["졌어. 불은 네 마음대로 해."], "b"),
+        page("b", "ara", ["하지만 기억해. 밤이 깜깜했던 때를 바다는 아직 기억하고 있어."], "c"),
+        narr("c", ["불빛을 가리던 천을 걷자 등대 불빛이 바다 위로 길게 뻗었다.", "멀리서 뱃고동 소리가 길게 울렸다."], inp=ESC)),
+    "c3_ara_lost": dlg(
+        page("a", "ara", ["내려가. 밤바다는 조용한 편이 좋아."], inp=ESC)),
+    "c3_ara_idle": dlg(
+        page("a", "ara", ["조용히 해 줘. 바다를 보는 중이야."], inp=ESC)),
+    "c3_ara_done": dlg(
+        page("a", "ara", ["불빛은 네가 이겼어. 오늘은 그냥 바다만 보다 갈게."], inp=ESC)),
+    "c3_choice": dlg(
+        page("a", "goyo", ["아라 님이 가 버렸네. 나는 다리가 풀려서 못 따라갔어."], "b"),
+        page("b", "goyo", ["나를 입구 경비원한테 넘길 거야?"], inp=opts(
+            ("경비원에게 데려간다", "hand", goto("hand")),
+            ("왜 고요단에 들어갔는지 묻는다", "listen", goto("l1")))),
+        page("hand", "goyo", ["그래. 잘못한 건 맞으니까. 순순히 갈게."], inp=ev("c3_hand")),
+        page("l1", "goyo", ["내 고향 바닷가에 큰 부두가 생겼어. 밤새 불이 켜지고 배가 드나들었지.", "어릴 때 듣던 파도 소리가 어느 날부터 안 들리더라. 그때 고요단을 만났어."], "l2"),
+        page("l2", "goyo", ["그래도 배들이 길을 잃고 밤을 새우는 건 생각 못 했어.", "등대지기 할아버지한테 사과하러 갈게. 들어 줘서 고마워."], inp=ev("c3_listen"))),
+    "c3_goyo_b_hand": dlg(
+        page("a", "goyo", ["경비원 아저씨가 벌로 등대 계단 청소를 시켰어. 할 말이 없지, 뭐."], inp=ESC)),
+    "c3_goyo_b_listen": dlg(
+        page("a", "goyo", ["등대지기 할아버지한테 사과했어. 계단 청소부터 하래. 열심히 할게."], inp=ESC)),
+    "c3_keeper_thanks": dlg(
+        page("a", "keeper", ["불빛이 돌아왔어요! 뱃고동 소리 들었어요? 고마워요, 정말 고마워요."], "b"),
+        page("b", "keeper", ["이건 등대지기들이 조금씩 모아 둔 거예요. 받아 주세요.", "뱃고동 체육관의 빛나 관장님도 소식을 들으면 기뻐하실 거예요."], inp=ev("keeper_thanks"))),
+    "c3_keeper_idle": dlg(
+        page("a", "keeper", ["오늘 밤도 불빛이 멀리까지 닿겠어요. 여행자님 덕분이에요."], inp=ESC)),
+    "c3_keeper2_thanks": dlg(
+        page("a", "keeper2", ["형님한테 들었어요! 큰 등대 불빛이 여기 곶에서도 보여요.", "바다에 나간 배들을 대신해서 고맙다는 말을 전할게요."], inp=ESC)),
+    "c3_guide": dlg(
+        page("a", "guide", ["세 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'등대 일은 고마워. 그런데 네온시티 야시장 불도 이상하대.'", "'전기 일이라 내가 가 보고 싶지만 체육관을 비울 수가 없어. 광장 정류장에서 네온행 버스를 타 봐.'"], "c"),
+        page("c", "guide", ["네온시티는 배지 3개가 있으면 들어갈 수 있어요. 이제 가실 수 있겠네요."], inp=ev("heard3"))),
+})
+def g3_talk(k, done): return [{"when": {"var": "c3_" + k, "is": "won"}, "dialogue": done}, {"dialogue": "c3_goyo_" + k}]
+def g3_on(k, other):
+    return {
+        "fight_" + k: [{"do": "battle", "tag": "cbv.q.goyo3" + k, "trainer": "goyo_c3_" + k, "win": "won_" + k, "lose": "lost_" + k, "delay": 10}],
+        "won_" + k: [{"do": "set", "key": "c3_" + k, "value": "won"},
+                     {"do": "dialogue", "id": "c3_goyo_%s_won" % k, "delay": 60},
+                     {"do": "next", "when": {"var": "c3_" + other, "is": "won"}}],
+        "lost_" + k: [{"do": "heal"}, {"do": "dialogue", "id": "c3_goyo_lost", "delay": 60}]}
+g3 = {}
+g3.update(g3_on("a", "b")); g3.update(g3_on("b", "a"))
+CHOICE_TEXTS = {"hand": "등대에서 붙잡은 단원을 경비원에게 맡겼다. 잘못은 잘못이니까.",
+                "listen": "등대에서 만난 단원의 이야기를 들었다. 조용한 바닷가를 그리워하는 마음은 알 것 같았다."}
+def choice_on(v):
+    return [{"do": "set", "key": "c3_choice", "value": v},
+            {"do": "journal", "type": "story", "key": "c3_choice", "by": "c3_choice", "texts": CHOICE_TEXTS}, {"do": "next"}]
+LH1 = {"dim": "cbv:hanul", "pos": [1495.5, 71, 833.5]}
+C3_REWARD = [{"do": "money", "amount": 2500}]
+B_AFTER = [{"when": {"var": "c3_choice", "is": "hand"}, "dialogue": "c3_goyo_b_hand"},
+           {"when": {"var": "c3_choice", "is": "listen"}, "dialogue": "c3_goyo_b_listen"},
+           {"when": {"var": "c3_b", "is": "won"}, "dialogue": "c3_goyo_b_done"}]
+CH3 = {
+    "id": "c3", "name": "꺼진 등대", "need_badges": 2, "skip_badges": 4,
+    "recap": ["밤마다 꺼지던 뱃고동 등대를 올라", "고요단의 아라와 겨뤄 불빛을 되찾았다.", "남은 단원의 일은 스스로 정했고,", "뱃고동 체육관에서 세 번째 배지를 얻었다."],
+    "skipped": C3_REWARD,
+    "steps": [
+        {"id": "harbor", "goal": "해안 도로 공사 관리소를 지나 4번 도로로 뱃고동항에 가 보자", "at": {"dim": "cbv:hanul", "pos": [1404.5, 71, 830.5]},
+         "auto": {"arrive": 16}, "talk": {"gate24": "c3_gate"},
+         "on": {"arrive": [{"do": "sound", "id": "minecraft:block.note_block.bell", "volume": 0.6, "pitch": 1.2}, {"do": "next"}]}},
+        {"id": "rumor", "goal": "뱃고동 등대 앞이 웅성거린다. 광장의 꼬마에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1500.5, 71, 834.5]},
+         "talk": {"bgkid": "c3_kid", "keeper1": "c3_keeper"},
+         "on": {"heard_kid": [{"do": "next"}], "keeper_ok": [{"do": "goto", "step": "climb"}]}},
+        {"id": "keeper", "goal": "등대 1층의 등대지기에게 말을 걸어 보자", "at": LH1,
+         "talk": {"keeper1": "c3_keeper"}, "on": {"keeper_ok": [{"do": "next"}]}},
+        {"id": "climb", "goal": "등대를 오르며 회색 옷 사람들을 막자 (1층, 중간층)", "at": {"dim": "cbv:hanul", "pos": [1488.5, 71, 830.5]},
+         "talk": {"goyo3a": g3_talk("a", "c3_goyo_a_done"), "goyo3b": g3_talk("b", "c3_goyo_b_done"), "keeper1": "c3_keeper_wait"}, "on": g3},
+        {"id": "ara", "goal": "등대 꼭대기로 올라가자", "at": {"dim": "cbv:hanul", "pos": [1494.5, 101, 831.5]},
+         "talk": {"ara3": "c3_ara", "keeper1": "c3_keeper_wait"},
+         "on": {"fight_ara": [{"do": "battle", "tag": "cbv.q.ara3", "trainer": "goyo_ara_c3", "win": "won_ara", "lose": "lost_ara", "delay": 10}],
+                "won_ara": [{"do": "set", "key": "c3_ara", "value": "won"},
+                            {"do": "journal", "type": "story", "key": "c3_light", "text": "등대에 다시 불이 들어왔다. 바다 위의 배들이 길을 찾았다."},
+                            {"do": "dialogue", "id": "c3_ara_won", "delay": 60},
+                            {"do": "sound", "id": "minecraft:item.goat_horn.sound.0", "volume": 0.9, "pitch": 0.8, "delay": 140},
+                            {"do": "next"}],
+                "lost_ara": [{"do": "heal"}, {"do": "dialogue", "id": "c3_ara_lost", "delay": 60}]}},
+        {"id": "choice", "goal": "중간층에 남은 단원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1488.5, 86, 830.5]},
+         "talk": {"goyo3b": "c3_choice", "keeper1": "c3_keeper_wait"},
+         "on": {"c3_hand": choice_on("hand"), "c3_listen": choice_on("listen")}},
+        {"id": "report", "goal": "등대지기에게 소식을 전하자", "at": LH1,
+         "talk": {"keeper1": "c3_keeper_thanks"},
+         "on": {"keeper_thanks": C3_REWARD + [{"do": "sound", "id": "minecraft:entity.experience_orb.pickup", "volume": 0.7, "pitch": 1.0}, {"do": "next"}]}},
+        {"id": "gym3", "goal": "뱃고동 체육관에 도전하자", "at": {"dim": "cbv:hanul", "pos": [1589.5, 71, 826.5]}, "auto": {"badges": 3}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym3", "goal": "뱃고동 체육관 안내원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1589.5, 71, 826.5]},
+         "talk": {"g3guide": "c3_guide"},
+         "on": {"heard3": [{"do": "journal", "type": "story", "key": "c3_end", "text": "뱃고동 체육관에서 세 번째 배지를 얻었다. 빛나 관장님이 네온시티 야시장의 불이 이상하다고 했다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C3_NPCS = {
+    "gate24": {"tag": "cbv.q.gate24"},
+    "bgkid": {"tag": "cbv.q.bgkid"},
+    "keeper1": {"tag": "cbv.q.keeper1", "idle": "c3_keeper", "rules": [{"when": {"var": "c3_ara", "is": "won"}, "dialogue": "c3_keeper_idle"}]},
+    "keeper2": {"tag": "cbv.q.keeper2", "rules": [{"when": {"var": "c3_ara", "is": "won"}, "dialogue": "c3_keeper2_thanks"}]},
+    "goyo3a": {"tag": "cbv.q.goyo3a", "idle": "c3_goyo_idle", "rules": [{"when": {"var": "c3_a", "is": "won"}, "dialogue": "c3_goyo_a_done"}]},
+    "goyo3b": {"tag": "cbv.q.goyo3b", "idle": "c3_goyo_idle", "rules": B_AFTER},
+    "ara3": {"tag": "cbv.q.ara3", "idle": "c3_ara_idle", "rules": [{"when": {"var": "c3_ara", "is": "won"}, "dialogue": "c3_ara_done"}]},
+    "g3guide": {"tag": "cbv.q.g3guide"}
+}
+
+dialogues.update({
+    "c4_toll": dlg(page("a", "toll", ["다리를 건너 5번 도로를 따라가면 네온시티예요.", "요즘은 야시장이 어둡다고들 하던데, 밤길 조심하세요."], inp=ESC)),
+    "c4_danbi": dlg(
+        page("a", "danbi", ["어서 와요, 라고 하고 싶은데 보다시피 이 모양이에요.", "가판대 등불이 밤마다 하나씩 사라져요. 등불 없는 야시장에 누가 오겠어요."], "b"),
+        page("b", "danbi", ["발자국 옆에는 늘 초승달 무늬 천 조각이 떨어져 있었어요.", "검은 겉옷을 입은 사람들이 서쪽 골목, 북쪽 네거리, 동쪽 건물 앞에서 서성이는 걸 봤다는 손님도 있고요."], "c"),
+        page("c", "danbi", ["경찰관님은 혼자라 세 곳을 다 볼 수가 없대요. 여행자님, 혹시 좀 봐 줄 수 있어요?"], inp=opts(
+            ("제가 찾아볼게요", "yes", goto("d")), ("(조금 뒤에 다시 온다)", "no", [ESC]))),
+        page("d", "danbi", ["고마워요! 등불을 찾으면 야시장에서 제일 맛있는 걸로 대접할게요."], inp=ev("c4_accept"))),
+    "c4_danbi_wait": dlg(page("a", "danbi", ["서쪽 골목, 북쪽 네거리, 동쪽 건물 앞이에요. 조심해요."], inp=ESC)),
+    "c4_danbi_thanks": dlg(
+        page("a", "danbi", ["등불이 돌아왔어요! 봐요, 벌써 손님들 발소리가 들려요."], "b"),
+        page("b", "danbi", ["이건 야시장 상인들이 모은 거예요. 그리고 약속한 대로, 다음에 오면 제일 맛있는 걸로 대접할게요.", "네온 체육관의 송이 관장님도 야시장 단골이에요. 인사해 봐요."], inp=ev("c4_thanks"))),
+    "c4_danbi_done": dlg(page("a", "danbi", ["어서 와요! 등불 켜진 네온 야시장이에요. 천천히 구경해요."], inp=ESC)),
+    "c4_police_done": dlg(page("a", "police4", ["초승달 무늬 사람들은 타일러서 돌려보냈어요. 등불도 다 돌려받았고요.", "도와줘서 고마워요. 야시장이 다시 환해졌네요."], inp=ESC)),
+    "c4_goyo": dlg(
+        page("a", "goyo", ["쉿. 여기 온 건 못 본 걸로 해 줘."], "b"),
+        page("b", "goyo", ["등불이 꺼지면 사람들은 일찍 집에 가. 그러면 밤이 밤다워지지."], inp=opts(
+            ("등불을 돌려주세요", "fight", ev("c4_fight")), ("(조용히 물러난다)", "leave", [ESC])))),
+    "c4_goyo_won": dlg(page("a", "goyo", ["졌어. 등불은 저 상자에 있어. 가져가.", "시끄러운 밤이 그렇게 좋은가."], inp=ESC)),
+    "c4_goyo_done": dlg(page("a", "goyo", ["등불은 돌려줬잖아. 나는 조용히 별이나 볼래."], inp=ESC)),
+    "c4_goyo_lost": dlg(page("a", "goyo", ["거봐. 어두운 데서는 우리가 더 잘 보여."], inp=ESC)),
+    "c4_goyo_idle": dlg(page("a", "goyo", ["쉿. 지나가던 길 가."], inp=ESC)),
+    "c4_hangyeol": dlg(
+        page("a", "hangyeol", ["등불을 되찾은 게 너구나. 수고했다."], "b"),
+        page("b", "hangyeol", ["나는 한결. 예전에는 레인저였지. 지금은 그냥 길을 걷는 사람이고."], "c"),
+        page("c", "hangyeol", ["초승달 무늬는 고요단의 표시야. 그 사람들은 나쁜 마음으로 시작한 게 아니란다.", "길이 닿기 전의 조용한 한울을 그리워할 뿐이지. 다만 방법이 틀렸어."], "d"),
+        page("d", "hangyeol", ["길을 잇는다는 건 불을 켜는 일이기도 하고, 조용한 자리를 남겨 두는 일이기도 해.", "네 길 위에서 그 답을 찾아보렴. 저기, 네 친구가 기다리는구나."], inp=ev("c4_heard_h"))),
+    "c4_hangyeol_idle": dlg(page("a", "hangyeol", ["네온의 밤은 밝구나. 예전에는 별이 더 잘 보였는데."], inp=ESC)),
+    "c4_hangyeol_done": dlg(page("a", "hangyeol", ["서쪽 들녘 쪽 길이 요즘 어수선하다더구나. 조심해서 가렴."], inp=ESC)),
+    "c4_saerom": dlg(
+        page("a", "saerom", ["야시장 등불, 네가 찾아 줬다며! 나는 등대 소식 듣고 뱃고동항에서 막 건너왔는데 또 한발 늦었네."], "b"),
+        page("b", "saerom", ["좋아. 등불도 켜졌으니 여기서 세 번째 승부 어때? 이번에는 내 파트너도 다 컸거든!"], inp=opts(
+            ("좋아, 승부하자", "yes", ev("c4_fight_s")), ("잠깐만, 준비하고 올게", "no", [ESC])))),
+    "c4_saerom_won": dlg(
+        page("a", "saerom", ["또 졌다! 그래도 이번에는 진짜 아슬아슬했지?"], "b"),
+        page("b", "saerom", ["나는 야시장 구경 좀 하고 체육관에 갈래. 송이 관장님, 풀 타입이래.", "다음에는 들녘에서 보자!"], inp=ESC)),
+    "c4_saerom_lost": dlg(page("a", "saerom", ["이겼다! 그래도 다시 하면 모르지. 준비되면 또 말 걸어 줘!"], inp=ESC)),
+    "c4_saerom_idle": dlg(page("a", "saerom", ["네온 야시장은 밤이 진짜래. 나는 여기서 구경 좀 할게!"], inp=ESC)),
+    "c4_saerom_done": dlg(page("a", "saerom", ["꼬치가 진짜 맛있어. 너도 먹어 봐! 나는 조금 더 있다 갈게."], inp=ESC)),
+    "c4_guide": dlg(
+        page("a", "guide", ["네 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'야시장 등불 고마워요. 그런데 들녘 농부님들이 그러는데, 6번 도로 허수아비가 하나씩 사라진대요.'", "'서문 관리소를 지나 들녘시티에 가면 한번 살펴봐 줄래요?'"], inp=ev("c4_heard"))),
+})
+def c4_on(k):
+    o = [x for x in "abc" if x != k]
+    pair = lambda x, y: "c4_" + "".join(sorted([x, y]))
+    return {"c4_fight": [{"do": "battle", "tag": "cbv.q.goyo4" + k, "trainer": "goyo_c4_" + k, "win": "c4_won_" + k, "lose": "c4_lost", "delay": 10}],
+            "c4_won_" + k: None}
+C4_REWARD = [{"do": "money", "amount": 3500}, {"do": "give", "item": "cobblemon:ultra_ball", "count": 3}]
+def c4_won(k):
+    y, z = [x for x in "abc" if x != k]
+    pr = lambda p, q: "c4_" + "".join(sorted([p, q]))
+    return [{"do": "set", "key": "c4_" + k, "value": "won"},
+            {"do": "set", "key": pr(k, y), "value": "won", "when": {"var": "c4_" + y, "is": "won"}},
+            {"do": "set", "key": pr(k, z), "value": "won", "when": {"var": "c4_" + z, "is": "won"}},
+            {"do": "dialogue", "id": "c4_goyo_won", "delay": 60},
+            {"do": "set", "key": "c4_lamps", "value": "won", "when": {"var": pr(y, z), "is": "won"}},
+            {"do": "journal", "type": "story", "key": "c4_lamps", "text": "야시장의 등불을 모두 되찾았다. 초승달 무늬는 고요단의 표시였다.", "when": {"var": pr(y, z), "is": "won"}},
+            {"do": "next", "when": {"var": pr(y, z), "is": "won"}}]
+c4_lamp_on = {"c4_lost": [{"do": "heal"}, {"do": "dialogue", "id": "c4_goyo_lost", "delay": 60}]}
+for k in "abc":
+    c4_lamp_on["c4_fight_" + k] = [{"do": "battle", "tag": "cbv.q.goyo4" + k, "trainer": "goyo_c4_" + k, "win": "c4_won_" + k, "lose": "c4_lost", "delay": 10}]
+    c4_lamp_on["c4_won_" + k] = c4_won(k)
+    d = json.loads(json.dumps(dialogues["c4_goyo"]).replace("cbvq c4_fight", "cbvq c4_fight_" + k))
+    dialogues["c4_goyo_" + k] = d
+dialogues.pop("c4_goyo")
+MARKET = {"dim": "cbv:hanul", "pos": [1520.5, 72, 447.5]}
+CH4 = {
+    "id": "c4", "name": "불 꺼진 야시장", "need_badges": 3, "skip_badges": 5,
+    "recap": ["등불이 사라진 네온 야시장에서", "초승달 무늬를 단 고요단 단원 셋을 찾아 등불을 되찾았다.", "옛 레인저 한결을 만났고, 새롬과 세 번째로 겨뤘다.", "네온 체육관에서 네 번째 배지를 얻었다."],
+    "skipped": C4_REWARD,
+    "steps": [
+        {"id": "neon", "goal": "다리 요금소를 지나 5번 도로나 버스로 네온시티에 가 보자", "at": {"dim": "cbv:hanul", "pos": [1497.5, 72, 512.5]},
+         "auto": {"arrive": 16}, "talk": {"toll35": "c4_toll"}, "on": {"arrive": [{"do": "next"}]}},
+        {"id": "market", "goal": "야시장이 어둡다. 상인 단비에게 말을 걸어 보자", "at": MARKET,
+         "talk": {"danbi": "c4_danbi"}, "on": {"c4_accept": [{"do": "journal", "type": "story", "key": "c4_market", "text": "네온 야시장의 등불이 밤마다 사라진다고 한다. 단비 씨 대신 세 곳을 살펴보기로 했다."}, {"do": "next"}]}},
+        {"id": "lamps", "goal": "검은 겉옷을 입은 세 사람을 찾자 (서쪽 골목, 북쪽 네거리, 동쪽 건물 앞)", "at": {"dim": "cbv:hanul", "pos": [1535.5, 72, 427.5]},
+         "talk": {"danbi": "c4_danbi_wait",
+                  "goyo4a": [{"when": {"var": "c4_a", "is": "won"}, "dialogue": "c4_goyo_done"}, {"dialogue": "c4_goyo_a"}],
+                  "goyo4b": [{"when": {"var": "c4_b", "is": "won"}, "dialogue": "c4_goyo_done"}, {"dialogue": "c4_goyo_b"}],
+                  "goyo4c": [{"when": {"var": "c4_c", "is": "won"}, "dialogue": "c4_goyo_done"}, {"dialogue": "c4_goyo_c"}]},
+         "on": c4_lamp_on},
+        {"id": "hangyeol", "goal": "야시장 간판 아래에서 누군가 기다리고 있다", "at": {"dim": "cbv:hanul", "pos": [1502.5, 72, 452.5]},
+         "talk": {"hangyeol": "c4_hangyeol", "danbi": "c4_danbi_wait"},
+         "on": {"c4_heard_h": [{"do": "set", "key": "c4_hangyeol", "value": "met"}, {"do": "journal", "type": "story", "key": "c4_hangyeol", "text": "옛 레인저 한결 씨를 만났다. 고요단은 길이 닿기 전의 조용한 한울을 그리워한다고 했다."}, {"do": "next"}]}},
+        {"id": "saerom", "goal": "야시장 가운데에서 새롬이 기다린다", "at": {"dim": "cbv:hanul", "pos": [1515.5, 72, 450.5]},
+         "talk": {"saerom4": "c4_saerom"},
+         "on": {"c4_fight_s": [{"do": "starter", "when": {"var": "rival", "is": ""}},
+                               {"do": "battle", "tag": "cbv.q.saerom4", "trainer": "saerom4_{rival}", "win": "c4_won_s", "lose": "c4_lost_s", "delay": 10}],
+                "c4_won_s": [{"do": "set", "key": "c4_saerom", "value": "won"}, {"do": "journal", "type": "story", "key": "c4_saerom", "text": "등불이 켜진 야시장에서 새롬과 세 번째로 겨뤘다. 새롬의 파트너도 다 자라 있었다."},
+                             {"do": "dialogue", "id": "c4_saerom_won", "delay": 60}, {"do": "next"}],
+                "c4_lost_s": [{"do": "heal"}, {"do": "dialogue", "id": "c4_saerom_lost", "delay": 60}]}},
+        {"id": "thanks", "goal": "단비에게 소식을 전하자", "at": MARKET, "talk": {"danbi": "c4_danbi_thanks"},
+         "on": {"c4_thanks": C4_REWARD + [{"do": "set", "key": "c4_done", "value": "yes"}, {"do": "sound", "id": "minecraft:entity.experience_orb.pickup", "volume": 0.7, "pitch": 1.0}, {"do": "next"}]}},
+        {"id": "gym4", "goal": "네온 체육관에 도전하자", "at": {"dim": "cbv:hanul", "pos": [1581.5, 72, 273.5]}, "auto": {"badges": 4}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym4", "goal": "네온 체육관 안내원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1581.5, 72, 273.5]},
+         "talk": {"g4guide": "c4_guide"},
+         "on": {"c4_heard": [{"do": "journal", "type": "story", "key": "c4_end", "text": "네온 체육관에서 네 번째 배지를 얻었다. 송이 관장님이 6번 도로의 허수아비가 사라진다고 했다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C4_NPCS = {
+    "toll35": {"tag": "cbv.q.toll35"},
+    "danbi": {"tag": "cbv.q.danbi", "rules": [{"when": {"var": "c4_done", "is": "yes"}, "dialogue": "c4_danbi_done"}]},
+    "police4": {"tag": "cbv.q.police4", "rules": [{"when": {"var": "c4_lamps", "is": "won"}, "dialogue": "c4_police_done"}]},
+    "hangyeol": {"tag": "cbv.q.hangyeol", "idle": "c4_hangyeol_idle", "rules": [{"when": {"var": "c4_hangyeol", "is": "met"}, "dialogue": "c4_hangyeol_done"}]},
+    "saerom4": {"tag": "cbv.q.saerom4", "idle": "c4_saerom_idle", "rules": [{"when": {"var": "c4_saerom", "is": "won"}, "dialogue": "c4_saerom_done"}]},
+    "g4guide": {"tag": "cbv.q.g4guide"},
+}
+for k in "abc":
+    C4_NPCS["goyo4" + k] = {"tag": "cbv.q.goyo4" + k, "idle": "c4_goyo_idle", "rules": [{"when": {"var": "c4_" + k, "is": "won"}, "dialogue": "c4_goyo_done"}]}
+
+dialogues.update({
+    "c5_gate": dlg(page("a", "gate", ["6번 도로를 지나면 들녘시티예요.", "도로 가운데 허수아비 지기님이 요즘 울상이던데, 지나는 길에 들러 봐 주세요."], inp=ESC)),
+    "c5_scare": dlg(
+        page("a", "scare", ["여행자님, 혹시 오는 길에 허수아비 못 봤어? 내가 여기 세워 둔 게 밤사이 사라졌어!"], "b"),
+        page("b", "scare", ["짚 한 올 안 남기고 통째로 없어졌어. 발자국은 들녘 쪽으로 나 있고, 옆에는 초승달 무늬 천 조각이 떨어져 있었지."], "c"),
+        page("c", "scare", ["들녘 논밭에는 허수아비가 다섯이나 더 있어. 그것들까지 없어지면 농부님들이 큰일이야.", "들녘에 가거든 좀 살펴봐 줄래?"], inp=opts(
+            ("살펴볼게요", "yes", goto("d")), ("(조금 뒤에 다시 온다)", "no", [ESC]))),
+        page("d", "scare", ["고마워! 들녘 동문 앞에 늘 서 있는 아이가 있어. 그 애가 뭘 봤을지도 몰라."], inp=ev("c5_accept"))),
+    "c5_scare_done": dlg(page("a", "scare", ["들녘 허수아비를 지켜 줬다며? 고마워! 나는 여기 새 허수아비를 다시 만들 거야. 이번에는 더 멋지게."], inp=ESC)),
+    "c5_saerom": dlg(
+        page("a", "saerom", ["어, 왔구나! 나 여기 관장 가시님한테 어제 졌어. 독에 걸리면 생각보다 빨리 지치더라."], "b"),
+        page("b", "saerom", ["허수아비? 아, 그러고 보니 어젯밤에 검은 겉옷 입은 두 사람이 남쪽 논 쪽으로 가는 걸 봤어.", "한 명은 덩치가 크고, 한 명은 조용한 언니였어."], "c"),
+        page("c", "saerom", ["그 전에 언덕 위 약방 할아버지한테 들러 봐. 들녘 일은 그분이 제일 잘 아셔. 해독제도 챙기고!", "나는 여기서 특훈 좀 더 하고 다시 도전할 거야."], inp=ev("c5_heard_s"))),
+    "c5_saerom_idle": dlg(page("a", "saerom", ["나는 새롬! 들녘 체육관은 독 타입이래. 해독제를 넉넉히 챙겨 가!"], inp=ESC)),
+    "c5_saerom_after": dlg(page("a", "saerom", ["해독제는 넉넉히 챙겼지? 나도 곧 다시 도전할 거야. 먼저 가서 기다려!"], inp=ESC)),
+    "c5_grandpa": dlg(
+        page("a", "grandpa", ["허수아비라. 그건 새를 쫓는 물건이 아니란다. 밤길에 논둑을 알려 주는 길잡이지."], "b"),
+        page("b", "grandpa", ["길잡이를 치우는 사람들이라면 초승달 무늬겠구나. 조용한 밤을 되찾겠다는 사람들이지.", "그 마음을 나는 조금 안단다. 내 밑에서 약초를 배우던 아이도 늘 그런 말을 했거든."], "c"),
+        page("c", "grandpa", ["독도 잘 쓰면 약이고, 고요도 지나치면 독이 되는 법이야.", "남쪽 논 허수아비가 제일 크단다. 노린다면 거기일 게다."], inp=ev("c5_heard_g"))),
+    "c5_maru": dlg(
+        page("a", "maru", ["또 너냐. 개울에서는 신세를 졌지."], "b"),
+        page("b", "maru", ["이번에는 못 비킨다. 허수아비가 없어지면 밤 논둑에 사람 발길이 끊겨. 그게 대장의 뜻이야."], inp=opts(
+            ("허수아비는 길잡이예요", "fight", ev("c5_fight_m")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c5_maru_won": dlg(page("a", "maru", ["또 졌군. 힘으로는 안 되는 건가.", "아라, 뒤를 부탁한다."], inp=ESC)),
+    "c5_maru_done": dlg(page("a", "maru", ["허수아비는 안 건드릴 테니 그만 봐라. 나는 좀 쉬어야겠다."], inp=ESC)),
+    "c5_ara_wait": dlg(page("a", "ara", ["마루가 먼저야. 나는 그다음."], inp=ESC)),
+    "c5_ara": dlg(
+        page("a", "ara", ["등대에서 봤지. 너는 불을 켜는 쪽이고, 나는 끄는 쪽이야."], "b"),
+        page("b", "ara", ["한 번 더 묻자. 밤이 깜깜하면 안 되는 이유가 뭐야?"], inp=opts(
+            ("길을 잃는 사람이 생겨요", "fight", ev("c5_fight_a")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c5_ara_won": dlg(
+        page("a", "ara", ["졌어. 두 번이나."], "b"),
+        page("b", "ara", ["북동쪽 밭 허수아비 밑에 낡은 수첩을 두고 왔어. 대장이 아끼던 건데, 대장 것은 아니야.", "원래 주인에게 가는 편이 낫겠지. 네가 가져가."], "c"),
+        narr("c", ["마루와 아라는 허수아비를 그대로 두고 논둑 너머로 물러났다."], inp=ESC)),
+    "c5_ara_done": dlg(page("a", "ara", ["오늘은 별이 잘 보이네. 허수아비 그림자도 나쁘지 않아."], inp=ESC)),
+    "c5_lost": dlg(page("a", "goyo", ["물러나. 밤은 조용한 편이 좋아."], inp=ESC)),
+    "c5_idle_m": dlg(page("a", "maru", ["볼일 없으면 지나가라."], inp=ESC)),
+    "c5_idle_a": dlg(page("a", "ara", ["조용히 해 줘. 논에 바람 지나가는 소리를 듣는 중이야."], inp=ESC)),
+    "c5_note": dlg(
+        narr("a", ["허수아비 발치에 낡은 수첩이 놓여 있다. 표지에 '한울 레인저 · 한결'이라고 적혀 있다."], "b"),
+        narr("b", ["안에는 길이 놓이기 전 한울의 숲길과 밤하늘이 빼곡히 그려져 있다.", "마지막 장에는 두 사람의 이름이 나란히 적혀 있는데, 한 이름은 번져서 읽을 수 없다."], inp=opts(
+            ("한결 씨에게 편지로 부친다", "hangyeol", ev("c5_note_h")),
+            ("다솜 박사님께 보내 기록으로 남긴다", "prof", ev("c5_note_p"))))),
+    "c5_farmer": dlg(
+        page("a", "farmer", ["남쪽 논 허수아비를 지켜 준 게 자네라며! 밤에 논둑 걷다가 빠질 뻔한 게 한두 번이 아니거든."], "b"),
+        page("b", "farmer", ["이건 들녘 농부들이 모은 걸세. 체육관의 가시 관장한테도 가 보게. 무뚝뚝해도 들녘 일이라면 귀를 기울이는 사람이야."], inp=ev("c5_thanks"))),
+    "c5_guide": dlg(
+        page("a", "guide", ["다섯 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'허수아비 일은 들었다. 길을 잇는 쪽이 꼭 옳은지는, 더 걸어 보고 답해라.'", "'다음 길은 아직 닦는 중이다. 길이 열리면 그때 다시 보자.'"], "c"),
+        page("c", "guide", ["관장님이 저렇게 길게 말씀하신 건 처음이에요. 마음에 드셨나 봐요."], inp=ev("c5_heard"))),
+})
+NOTE_TEXTS = {"hangyeol": "허수아비 밑에서 찾은 낡은 레인저 수첩을 한결 씨에게 부쳤다. 주인에게 돌아가는 게 맞다고 생각했다.",
+              "prof": "허수아비 밑에서 찾은 낡은 레인저 수첩을 다솜 박사님께 보냈다. 길이 놓이기 전의 한울이 기록으로 남을 것이다."}
+def note_on(v):
+    return [{"do": "set", "key": "c5_choice", "value": v},
+            {"do": "journal", "type": "story", "key": "c5_choice", "by": "c5_choice", "texts": NOTE_TEXTS},
+            {"do": "sound", "id": "minecraft:item.book.page_turn", "volume": 1.0, "pitch": 0.9}, {"do": "next"}]
+C5_REWARD = [{"do": "money", "amount": 4500}, {"do": "give", "item": "cobblemon:hyper_potion", "count": 3}]
+PADDY = {"dim": "cbv:hanul", "pos": [1082.5, 72, 465.5]}
+CH5 = {
+    "id": "c5", "name": "사라진 허수아비", "need_badges": 4, "skip_badges": 6,
+    "recap": ["6번 도로의 허수아비가 사라진 일을 따라 들녘에 가서", "남쪽 논에서 고요단의 마루와 아라를 차례로 이겼다.", "허수아비 밑의 낡은 레인저 수첩은 스스로 갈 곳을 정했고,", "들녘 체육관에서 다섯 번째 배지를 얻었다."],
+    "skipped": C5_REWARD,
+    "steps": [
+        {"id": "road6", "goal": "네온 서문 관리소를 지나 6번 도로의 허수아비 지기를 찾아가자", "at": {"dim": "cbv:hanul", "pos": [1269.5, 72, 383.5]},
+         "talk": {"gate46": "c5_gate", "scare": "c5_scare"},
+         "on": {"c5_accept": [{"do": "journal", "type": "story", "key": "c5_road", "text": "6번 도로의 허수아비가 밤사이 사라졌다. 발자국은 들녘 쪽으로 나 있었다."}, {"do": "next"}]}},
+        {"id": "gatekid", "goal": "들녘 동문 앞에 서 있는 아이에게 물어보자", "at": {"dim": "cbv:hanul", "pos": [1158.5, 72, 392.5]},
+         "talk": {"saerom5": "c5_saerom"}, "on": {"c5_heard_s": [{"do": "next"}]}},
+        {"id": "grandpa", "goal": "언덕 위 약방 천독당의 할아버지를 찾아가자", "at": {"dim": "cbv:hanul", "pos": [1045.5, 81, 325.5]},
+         "talk": {"grandpa5": "c5_grandpa", "saerom5": "c5_saerom_after"}, "on": {"c5_heard_g": [{"do": "next"}]}},
+        {"id": "paddy", "goal": "남쪽 논의 큰 허수아비로 가 보자", "at": PADDY,
+         "talk": {"maru5": [{"when": {"var": "c5_maru", "is": "won"}, "dialogue": "c5_maru_done"}, {"dialogue": "c5_maru"}],
+                  "ara5": [{"when": {"var": "c5_maru", "is": "won"}, "dialogue": "c5_ara"}, {"dialogue": "c5_ara_wait"}],
+                  "saerom5": "c5_saerom_after"},
+         "on": {"c5_fight_m": [{"do": "battle", "tag": "cbv.q.maru5", "trainer": "goyo_maru_c5", "win": "c5_won_m", "lose": "c5_lost", "delay": 10}],
+                "c5_won_m": [{"do": "set", "key": "c5_maru", "value": "won"}, {"do": "heal"}, {"do": "dialogue", "id": "c5_maru_won", "delay": 60}],
+                "c5_fight_a": [{"do": "battle", "tag": "cbv.q.ara5", "trainer": "goyo_ara_c5", "win": "c5_won_a", "lose": "c5_lost", "delay": 10, "when": {"var": "c5_maru", "is": "won"}}],
+                "c5_won_a": [{"do": "set", "key": "c5_ara", "value": "won", "when": {"var": "c5_maru", "is": "won"}},
+                             {"do": "journal", "type": "story", "key": "c5_scarecrow", "text": "들녘 남쪽 논의 허수아비를 지켰다. 마루와 아라는 '대장의 뜻'이라고 했다.", "when": {"var": "c5_maru", "is": "won"}},
+                             {"do": "dialogue", "id": "c5_ara_won", "delay": 60, "when": {"var": "c5_maru", "is": "won"}},
+                             {"do": "next", "when": {"var": "c5_maru", "is": "won"}}],
+                "c5_lost": [{"do": "heal"}, {"do": "dialogue", "id": "c5_lost", "delay": 60}]}},
+        {"id": "notebook", "goal": "북동쪽 밭 허수아비 밑을 살펴보자", "at": {"dim": "cbv:hanul", "pos": [1096.5, 72, 322.5]},
+         "talk": {"note5": "c5_note", "saerom5": "c5_saerom_after"},
+         "on": {"c5_note_h": note_on("hangyeol"), "c5_note_p": note_on("prof")}},
+        {"id": "farmer", "goal": "체육관 북쪽의 들녘 농부에게 소식을 전하자", "at": {"dim": "cbv:hanul", "pos": [1030.5, 72, 434.5]},
+         "talk": {"farmer5": "c5_farmer", "saerom5": "c5_saerom_after"},
+         "on": {"c5_thanks": C5_REWARD + [{"do": "set", "key": "c5_done", "value": "yes"}, {"do": "sound", "id": "minecraft:entity.experience_orb.pickup", "volume": 0.7, "pitch": 1.0}, {"do": "next"}]}},
+        {"id": "gym5", "goal": "들녘 체육관에 도전하자", "at": {"dim": "cbv:hanul", "pos": [1044.5, 72, 458.5]}, "auto": {"badges": 5}, "talk": {"saerom5": "c5_saerom_after"}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym5", "goal": "들녘 체육관 안내원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1044.5, 72, 458.5]},
+         "talk": {"g5guide": "c5_guide"},
+         "on": {"c5_heard": [{"do": "journal", "type": "story", "key": "c5_end", "text": "들녘 체육관에서 다섯 번째 배지를 얻었다. 가시 관장님은 더 걸어 보고 답하라고 했다. 다음 길은 아직 닦는 중이다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C5_NPCS = {
+    "gate46": {"tag": "cbv.q.gate46"},
+    "scare": {"tag": "cbv.q.scare", "rules": [{"when": {"var": "c5_ara", "is": "won"}, "dialogue": "c5_scare_done"}]},
+    "saerom5": {"tag": "cbv.q.saerom5", "idle": "c5_saerom_idle", "rules": [{"when": {"var": "c5_done", "is": "yes"}, "dialogue": "c5_saerom_after"}]},
+    "grandpa5": {"tag": "cbv.q.grandpa5"},
+    "maru5": {"tag": "cbv.q.maru5", "idle": "c5_idle_m", "rules": [{"when": {"var": "c5_maru", "is": "won"}, "dialogue": "c5_maru_done"}]},
+    "ara5": {"tag": "cbv.q.ara5", "idle": "c5_idle_a", "rules": [{"when": {"var": "c5_ara", "is": "won"}, "dialogue": "c5_ara_done"}]},
+    "note5": {"tag": "cbv.q.note5"},
+    "farmer5": {"tag": "cbv.q.farmer5"},
+    "g5guide": {"tag": "cbv.q.g5guide"},
+}
+
+quest = {
+    "_설명": "메인 퀘스트. 플레이어마다 따로 진행돼요. chapters 의 단계(steps)를 위에서부터 차례로 밟아요. 단계의 talk 는 '인물 → 대화'(조건별로 나누려면 [{when,dialogue}] 목록), on 은 '사건 → 동작 목록'. 동작(do): next(다음 단계), goto(step), set(key,value), starter(by,texts), give(item,count), money(amount), journal(key,text 또는 by+texts), run(command), dialogue(id), battle(tag,trainer,win,lose), title, sound, tag(add/remove), heal. 모든 동작에 when{var,is,not,has_starter,tag,not_tag} 과 delay(틱)를 붙일 수 있어요. 인물은 개체에 붙인 태그로 알아봐요. 관리자: /cbvquest status|event|advance|set|reset|dialogue. 고친 뒤 /cbvcore reload",
+    "enabled": False,
+    "region": "hanul",
+    "dims": ["cbv:hanul"],
+    "badge_objective": "cbv.badges",
+    "menu_slot": 31,
+    "bar": {"enabled": True, "interval": 40, "near": 30},
+    "banner": False,
+    "texts": {"chapter_done": "이야기가 계속 이어져요"},
+    "npcs": {
+        "hprof": {"tag": "cbv.q.hprof", "idle": "prof_idle", "rules": [{"when": {"has_starter": False}, "dialogue": "prof_late_starter"}]},
+        "saerom0": {"tag": "cbv.q.saerom0", "idle": "pro_saerom_idle"}
+    },
+    "on": {"late_meet": [{"do": "starter"}] + GIFT},
+    "chapters": [{
+        "id": "prologue", "name": "첫 발자국", "need_badges": 0, "skip_badges": 1,
+        "recap": ["새벽마을 연구소에서 다솜 박사님을 만나", "여행 수첩과 첫 길동무를 얻었다.", "새롬과 첫 승부를 겨루고,", "수첩 견본을 들고 은솔숲으로 향했다."],
+        "skipped": GIFT,
+        "steps": [
+            {"id": "meet_prof", "goal": "새벽마을 연구소에서 다솜 박사님을 만나 보자", "at": LAB,
+             "talk": {"hprof": [{"when": {"has_starter": True}, "dialogue": "pro_prof_intro_has"}, {"dialogue": "pro_prof_intro"}]},
+             "on": {"hope_pokemon": [{"do": "set", "key": "hope", "value": "pokemon"}],
+                    "hope_scenery": [{"do": "set", "key": "hope", "value": "scenery"}],
+                    "hope_people": [{"do": "set", "key": "hope", "value": "people"}],
+                    "meet": [dict({"do": "starter", "by": "hope"}, **HOPE)] + GIFT + [
+                        {"do": "journal", "type": "story", "key": "pro_meet", "when": {"var": "starter_new", "is": "no"},
+                         "text": "다솜 박사님께 여행 수첩 이야기를 들었다. 길동무와 함께 한울의 길을 걷기 시작했다."},
+                        {"do": "dialogue", "id": "pro_saerom_enter", "delay": 100},
+                        {"do": "next"}]}},
+            {"id": "first_battle", "goal": "새롬에게 말을 걸어 첫 승부를 해 보자", "at": {"dim": "cbv:hanul", "pos": [182.5, 71, 1112.5]},
+             "talk": {"saerom0": "pro_saerom_battle", "hprof": "pro_prof_wait"},
+             "on": {"battle": [{"do": "battle", "tag": "cbv.q.saerom0", "trainer": "saerom0_{rival}", "win": "won", "lose": "lost", "delay": 10}],
+                    "won": [{"do": "set", "key": "first_battle", "value": "won"},
+                            {"do": "journal", "type": "story", "key": "pro_battle", "text": "새롬과 첫 승부를 겨뤄 이겼다. 길동무와 호흡이 척척 맞았다."},
+                            {"do": "dialogue", "id": "pro_saerom_won", "delay": 60}, {"do": "next"}],
+                    "lost": [{"do": "set", "key": "first_battle", "value": "lost"}, {"do": "heal"},
+                             {"do": "journal", "type": "story", "key": "pro_battle", "text": "새롬과 첫 승부를 겨뤘다. 졌지만 길동무와 끝까지 함께 싸웠다."},
+                             {"do": "dialogue", "id": "pro_saerom_lost", "delay": 60}, {"do": "next"}]}},
+            {"id": "request", "goal": "다솜 박사님께 돌아가 보자", "at": LAB,
+             "talk": {"hprof": "pro_prof_request"},
+             "on": {"depart": [{"do": "heal"},
+                               {"do": "journal", "type": "story", "key": "pro_depart", "text": "박사님께 여행 수첩 견본을 받았다. 은솔숲 관리소의 나루 씨에게 전해 드려야 한다."},
+                               {"do": "next"}]}}
+        ],
+        "complete": []
+    }],
+    "dialogues": dialogues
+}
+quest["chapters"].append(CH1)
+quest["npcs"].update(C1_NPCS)
+if "--c2" in sys.argv:
+    quest["chapters"].append(CH2)
+    quest["npcs"].update(C2_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c2_")]
+if "--c3" in sys.argv:
+    quest["chapters"].append(CH3)
+    quest["npcs"].update(C3_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c3_")]
+if "--c4" in sys.argv:
+    quest["chapters"].append(CH4)
+    quest["npcs"].update(C4_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c4_")]
+if "--c5" in sys.argv:
+    quest["chapters"].append(CH5)
+    quest["npcs"].update(C5_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c5_")]
+json.dump(quest, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=2)
