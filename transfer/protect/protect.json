@@ -1,0 +1,94 @@
+{
+  "_설명": "월드 보호와 상호작용 설정. 고친 뒤 /cbvcore reload. 새 지방은 worlds 에 한 줄만 추가하면 같은 규칙이 적용돼요.",
+  "enabled": true,
+  "message": "여기서는 이 블록을 사용할 수 없어요.",
+  "message_challenger_only": "체육관 장치는 지금 도전 중인 사람만 조작할 수 있어요.",
+  "message_cooldown_ticks": 60,
+  "build_default_op_level": 2,
+  "take_over_player_checks_from_opac": true,
+  "buildmode_actionbar": "§6§l건축 모드 §r§7· 블록을 바꾸면 기록돼요 · /buildmode off",
+
+  "worlds": [
+    { "dim": "cbv:hanul",     "profile": "region", "build_permission": "cbv.build.hanul" },
+    { "dim": "cbv:hanul_gym", "profile": "gym",    "build_permission": "cbv.build.gym",
+      "world_effects": {
+        "_설명": "체육관 월드 전체: 폭발로 블록이 부서지지 않고, 불이 번지지 않고, 덩굴·잔디·균사체 등이 저절로 자라거나 번지지 않아요.",
+        "no_explosion_damage": true,
+        "no_fire_spread": true,
+        "no_growth": ["minecraft:vine", "minecraft:grass_block", "minecraft:mycelium", "#minecraft:nylium",
+                      "minecraft:cave_vines", "minecraft:cave_vines_plant", "minecraft:weeping_vines", "minecraft:twisting_vines",
+                      "minecraft:glow_lichen", "minecraft:sculk_vein", "minecraft:moss_block", "#minecraft:leaves",
+                      "minecraft:sugar_cane", "minecraft:bamboo", "minecraft:kelp", "minecraft:cactus", "minecraft:sweet_berry_bush",
+                      "#minecraft:saplings", "#minecraft:crops", "minecraft:ice", "minecraft:snow", "minecraft:farmland"]
+      }
+    }
+  ],
+
+  "boxes": [
+    { "_이름": "뱃고동 체육관 (한울지방 안)", "dim": "cbv:hanul", "min": [1586, 55, 790], "max": [1641, 100, 871], "profile": "gym_in_region" }
+  ],
+
+  "profiles": {
+    "region": {
+      "_설명": "지방 월드. 허용 목록에 있는 블록만 쓸 수 있고 나머지 상호작용은 모두 막혀요.",
+      "allow_blocks": [
+        "#minecraft:doors", "#minecraft:trapdoors", "#minecraft:fence_gates",
+        "#minecraft:buttons", "minecraft:lever",
+        "minecraft:chest", "minecraft:trapped_chest", "minecraft:barrel", "minecraft:ender_chest",
+        "minecraft:crafting_table", "minecraft:stonecutter", "minecraft:grindstone", "minecraft:loom",
+        "minecraft:cartography_table", "minecraft:smithing_table", "minecraft:enchanting_table",
+        "#minecraft:anvil", "minecraft:lectern", "minecraft:bell",
+        "cobblemon:pc", "cobblemon:healing_machine",
+        "cobblemon:*_apricorn", "cobblemon:*_berry",
+        "waystones:*"
+      ],
+      "gimmick_blocks": [],
+      "gimmick_require_tags": [],
+      "container_blocks": ["minecraft:chest", "minecraft:trapped_chest", "minecraft:barrel"],
+      "container_default": "view",
+      "allow_use_on_block_items": [],
+      "deny_use_items": [
+        "minecraft:ender_pearl",
+        "minecraft:bucket", "minecraft:water_bucket", "minecraft:lava_bucket", "minecraft:powder_snow_bucket",
+        "minecraft:*_bucket!minecraft:milk_bucket",
+        "minecraft:*_spawn_egg",
+        "minecraft:lily_pad", "minecraft:frogspawn",
+        "minecraft:fire_charge", "minecraft:flint_and_steel", "minecraft:bone_meal"
+      ],
+      "protected_entities": [
+        "minecraft:item_frame", "minecraft:glow_item_frame", "minecraft:armor_stand", "minecraft:painting",
+        "minecraft:leash_knot"
+      ],
+      "no_attack_entities": [
+        "minecraft:villager", "minecraft:wandering_trader", "cobbledollars:*"
+      ],
+      "no_trample": true
+    },
+    "gym": {
+      "_설명": "체육관 월드. 지방 규칙에 더해, 버튼·레버는 도전 중인 사람(태그)만 조작할 수 있어요.",
+      "extends": "region",
+      "allow_blocks": [
+        "#minecraft:doors", "#minecraft:trapdoors", "#minecraft:fence_gates",
+        "#minecraft:buttons", "minecraft:lever",
+        "cobblemon:pc", "cobblemon:healing_machine"
+      ],
+      "gimmick_blocks": ["#minecraft:buttons", "minecraft:lever"],
+      "gimmick_require_tags": ["cbv.gch1", "cbv.gch2", "cbv.gch3", "cbv.gch4", "cbv.gch5", "cbv.gch6", "cbv.gch7", "cbv.gch8"]
+    },
+    "gym_in_region": {
+      "_설명": "지방 월드 안에 있는 체육관(뱃고동). 대기열이 없어 도전자 태그는 따지지 않아요.",
+      "extends": "region",
+      "allow_blocks": [
+        "#minecraft:doors", "#minecraft:trapdoors", "#minecraft:fence_gates",
+        "#minecraft:buttons", "minecraft:lever",
+        "cobblemon:pc", "cobblemon:healing_machine"
+      ]
+    }
+  },
+
+  "containers": {
+    "_설명": "상자 처리. view = 열어 보기만(A), treasure = 플레이어별 보물(B), public = 공용 보관함(C). 목록에 없는 상자는 profile 의 container_default 를 따라요.",
+    "public": [],
+    "treasure": []
+  }
+}
