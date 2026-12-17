@@ -64,6 +64,29 @@
     },
     "g1guide": {
       "tag": "cbv.q.g1guide"
+    },
+    "gate13": {
+      "tag": "cbv.q.gate13"
+    },
+    "maru2": {
+      "tag": "cbv.q.maru2",
+      "idle": "c2_maru_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c2_maru",
+            "is": "won"
+          },
+          "dialogue": "c2_maru_done"
+        }
+      ]
+    },
+    "saerom1": {
+      "tag": "cbv.q.saerom1",
+      "idle": "c2_saerom_idle"
+    },
+    "g2guide": {
+      "tag": "cbv.q.g2guide"
     }
   },
   "on": {
@@ -651,6 +674,278 @@
         }
       ],
       "complete": []
+    },
+    {
+      "id": "c2",
+      "name": "2장 · 막힌 개울",
+      "need_badges": 1,
+      "skip_badges": 3,
+      "recap": [
+        "3번 도로 개울목을 돌로 막고 있던",
+        "고요단의 마루와 겨뤄 물길을 다시 열었다.",
+        "물보라시티 입구에서 새롬과 다시 승부하고,",
+        "물보라 체육관에서 두 번째 배지를 얻었다."
+      ],
+      "skipped": [
+        {
+          "do": "money",
+          "amount": 1500
+        },
+        {
+          "do": "give",
+          "item": "cobblemon:great_ball",
+          "count": 3
+        },
+        {
+          "do": "give",
+          "item": "cobblemon:poke_ball",
+          "count": 5
+        }
+      ],
+      "steps": [
+        {
+          "id": "bridge",
+          "goal": "돌담 동쪽 관리소를 지나 3번 도로 개울 다리를 살펴보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              818.5,
+              71,
+              830.5
+            ]
+          },
+          "talk": {
+            "gate13": "c2_gate",
+            "maru2": "c2_maru"
+          },
+          "on": {
+            "fight_maru": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.maru2",
+                "trainer": "goyo_maru_c2",
+                "win": "won_maru",
+                "lose": "lost_maru",
+                "delay": 10
+              }
+            ],
+            "won_maru": [
+              {
+                "do": "set",
+                "key": "c2_maru",
+                "value": "won"
+              },
+              {
+                "do": "money",
+                "amount": 1500
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:great_ball",
+                "count": 3
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:poke_ball",
+                "count": 5
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c2_stream",
+                "text": "막혔던 개울이 다시 흘렀다. 마루라는 사람은 웃으면서도 물러서지 않았다."
+              },
+              {
+                "do": "dialogue",
+                "id": "c2_maru_won",
+                "delay": 60
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:ambient.underwater.exit",
+                "volume": 0.8,
+                "pitch": 1.0,
+                "delay": 60
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "lost_maru": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c2_maru_lost",
+                "delay": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "city",
+          "goal": "다리를 건너 물보라시티로 가 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              914.5,
+              71,
+              822.5
+            ]
+          },
+          "auto": {
+            "arrive": 14
+          },
+          "on": {
+            "arrive": [
+              {
+                "do": "sound",
+                "id": "minecraft:block.note_block.bell",
+                "volume": 0.6,
+                "pitch": 1.2
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "saerom",
+          "goal": "물보라시티 입구에서 새롬이 손을 흔들고 있다. 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              914.5,
+              71,
+              822.5
+            ]
+          },
+          "talk": {
+            "saerom1": [
+              {
+                "when": {
+                  "var": "first_battle",
+                  "is": "won"
+                },
+                "dialogue": "c2_saerom_w"
+              },
+              {
+                "when": {
+                  "var": "first_battle",
+                  "is": "lost"
+                },
+                "dialogue": "c2_saerom_l"
+              },
+              {
+                "dialogue": "c2_saerom"
+              }
+            ]
+          },
+          "on": {
+            "fight_saerom": [
+              {
+                "do": "starter",
+                "when": {
+                  "var": "rival",
+                  "is": ""
+                }
+              },
+              {
+                "do": "battle",
+                "tag": "cbv.q.saerom1",
+                "trainer": "saerom1_{rival}",
+                "win": "won_saerom",
+                "lose": "lost_saerom",
+                "delay": 10
+              }
+            ],
+            "won_saerom": [
+              {
+                "do": "set",
+                "key": "c2_saerom",
+                "value": "won"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c2_saerom",
+                "text": "물보라시티 입구에서 새롬과 다시 겨뤘다. 우리도, 새롬도 그새 많이 자랐다."
+              },
+              {
+                "do": "dialogue",
+                "id": "c2_saerom_won",
+                "delay": 60
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "lost_saerom": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c2_saerom_lost",
+                "delay": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "gym2",
+          "goal": "물보라 체육관에 도전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1024.5,
+              71,
+              830.5
+            ]
+          },
+          "auto": {
+            "badges": 2
+          },
+          "on": {
+            "badges": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "after_gym2",
+          "goal": "물보라 체육관 안내원에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1024.5,
+              71,
+              830.5
+            ]
+          },
+          "talk": {
+            "g2guide": "c2_guide"
+          },
+          "on": {
+            "heard2": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c2_end",
+                "text": "물보라 체육관에서 두 번째 배지를 얻었다. 해라 관장님이 뱃고동항의 등대가 밤마다 꺼진다고 걱정했다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        }
+      ],
+      "complete": []
     }
   ],
   "dialogues": {
@@ -675,6 +970,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -809,6 +1110,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -934,6 +1241,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -982,6 +1295,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1042,6 +1361,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1089,6 +1414,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1138,6 +1469,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1177,6 +1514,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1215,6 +1558,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1287,6 +1636,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1325,6 +1680,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1368,6 +1729,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1457,6 +1824,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1495,6 +1868,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1564,6 +1943,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1602,6 +1987,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1680,6 +2071,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1727,6 +2124,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1765,6 +2168,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1843,6 +2252,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1890,6 +2305,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -1928,6 +2349,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -1968,6 +2395,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2006,6 +2439,12 @@
         },
         "guide": {
           "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
         },
         "player": {
           "name": {
@@ -2075,6 +2514,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2114,6 +2559,12 @@
         "guide": {
           "name": "체육관 안내원"
         },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
         "player": {
           "name": {
             "expression": "q.player.username",
@@ -2147,6 +2598,807 @@
           ],
           "input": [
             "q.player.run_command('cbvq heard');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c2_gate": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "gate",
+          "lines": [
+            "3번 도로로 가세요? 조심하세요.",
+            "어젯밤에는 개울물이 다리 위까지 찼다가 아침에야 조금 빠졌어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "gate",
+          "lines": [
+            "비도 안 왔는데 이상하죠. 은솔숲의 나루 씨도 전화로 걱정하더라고요.",
+            "'표지판 다음은 물길일지도 모른다'고요. 다리 근처를 살펴봐 주시면 고맙겠어요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_maru": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "어이쿠, 손님이네! 다리 구경 왔어? 튼튼하지? 하하!"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "maru",
+          "lines": [
+            "저기 북쪽 개울목 보여? 내가 돌을 좀 쌓아 뒀지.",
+            "물이 길 말고 습지로 넓게 퍼지라고 말이야."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "maru",
+          "lines": [
+            "길이 잠기면 사람 발길이 끊기고, 그러면 숲도 물도 조용해져. 좋은 일 아니야?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "돌을 치워 주세요",
+                "value": "fight",
+                "action": [
+                  "q.dialogue.set_page('d');"
+                ]
+              },
+              {
+                "text": "(준비하고 다시 온다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "d",
+          "speaker": "maru",
+          "lines": [
+            "하하, 그건 안 되지. 나는 고요단의 마루.",
+            "웃는 얼굴이라고 물렁하진 않아. 자, 와 봐!"
+          ],
+          "input": [
+            "q.player.run_command('cbvq fight_maru');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c2_maru_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "하하하! 졌네, 졌어. 좋아, 오늘은 내가 물러날게."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "maru",
+          "lines": [
+            "돌은 네가 치워. 무겁지? 그게 길을 돌보는 무게야.",
+            "또 보자고, 꼬마 여행자!"
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "lines": [
+            "포켓몬들과 함께 개울목의 돌을 하나씩 치웠다.",
+            "막혔던 물이 다시 아래로 흐르기 시작했다."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_maru_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "하하, 기운은 좋네! 좀 쉬었다가 또 와. 나는 어디 안 가."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_maru_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "물소리 좋지? 조용하면 더 잘 들려. 하하!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_maru_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "약속은 지켜. 오늘은 돌 안 쌓아. 오늘은 말이야, 하하!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_saerom": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "어! 너도 물보라시티에 왔구나! 나야, 새롬!"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "3번 도로 개울, 네가 다시 흐르게 했다며? 오는 길에 다들 그 이야기야.",
+            "첫 승부가 벌써 옛날 일 같아."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "saerom",
+          "lines": [
+            "우리 길동무들이 그동안 얼마나 컸는지 겨뤄 보자!"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "좋아, 해 보자!",
+                "value": "yes",
+                "action": [
+                  "q.player.run_command('cbvq fight_saerom');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "잠깐만, 준비할게",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c2_saerom_w": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "어! 너도 물보라시티에 왔구나! 나야, 새롬!"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "3번 도로 개울, 네가 다시 흐르게 했다며? 오는 길에 다들 그 이야기야.",
+            "첫 승부에서는 내가 졌지. 이번에는 다를걸?"
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "saerom",
+          "lines": [
+            "우리 길동무들이 그동안 얼마나 컸는지 겨뤄 보자!"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "좋아, 해 보자!",
+                "value": "yes",
+                "action": [
+                  "q.player.run_command('cbvq fight_saerom');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "잠깐만, 준비할게",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c2_saerom_l": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "어! 너도 물보라시티에 왔구나! 나야, 새롬!"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "3번 도로 개울, 네가 다시 흐르게 했다며? 오는 길에 다들 그 이야기야.",
+            "첫 승부에서는 내가 이겼지만, 너라면 그새 훨씬 강해졌을 거야."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "saerom",
+          "lines": [
+            "우리 길동무들이 그동안 얼마나 컸는지 겨뤄 보자!"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "좋아, 해 보자!",
+                "value": "yes",
+                "action": [
+                  "q.player.run_command('cbvq fight_saerom');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "잠깐만, 준비할게",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c2_saerom_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "역시! 너희, 정말 강해졌구나."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "나는 시티를 조금 더 둘러보고 체육관에 갈 거야. 관장 해라 님은 물 타입을 쓴대.",
+            "다음에 만나면 또 겨루자!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_saerom_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "이번에는 내가 이겼다! 그래도 아슬아슬했어.",
+            "포켓몬들을 쉬게 하고 다시 말 걸어 줘. 몇 번이든 좋아!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_saerom_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "물보라시티는 물소리가 좋아. 나는 조금 더 구경하다 갈게!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c2_guide": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "guide",
+          "lines": [
+            "두 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "guide",
+          "lines": [
+            "'뱃고동항 등대가 요즘 밤마다 꺼진대. 바닷길을 다니는 사람들이 걱정이야.'",
+            "'시간이 되면 들러 봐 주렴.' 하고요."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "guide",
+          "lines": [
+            "뱃고동항은 해안 도로를 따라가면 나와요. 바닷바람이 세니 조심하세요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq heard2');",
             "q.dialogue.close();"
           ]
         }
