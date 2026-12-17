@@ -14,6 +14,7 @@ import { pingServer } from './status';
 import { activeSession, addAccount, listAccounts, logout, switchAccount } from './auth/accounts';
 import { AuthError, loginWithBrowser, loginWithDeviceCode } from './auth/microsoft';
 import { GameProcess, launchGame } from './launch';
+import { ensureServerListed } from './servers';
 import { redact, redactHome } from './util/logsafe';
 import { initLogger, log, tailLog } from './util/logger';
 
@@ -145,6 +146,7 @@ async function runInstall(fullCheck: boolean) {
       manifest, enabledGroups: groups, fullCheck,
       onProgress: p => { const now = Date.now(); if (now - last > 120 || p.done === p.total) { last = now; send({ ...p, step: 'download' }); } },
     });
+    await ensureServerListed(paths.game, manifest.server.name || LAUNCHER.displayName, manifest.server.address || LAUNCHER.serverAddress).catch(() => {});
     log('INFO', `설치 완료: ${r.version.id}, 모드 새로 받음 ${r.modpack.downloaded}, 삭제 ${r.modpack.removed.length}`);
     if (r.modpack.unknownMods.length) log('WARN', `확인 안 된 모드: ${r.modpack.unknownMods.join(', ')}`);
     send({ phase: '준비 완료', step: 'done' });
@@ -197,10 +199,15 @@ function registerIpc() {
     // 3) 게임 실행 + 서버 바로 접속
     send({ phase: '게임 실행 중', step: 'launch' });
     const settings = await loadSettings(paths);
+    const serverAddress = r.manifest.server.address || LAUNCHER.serverAddress;
+    // 게임 안 [멀티플레이] 목록 맨 위에 김줄몬 서버를 넣어 둠 (실패해도 게임은 실행)
+    await ensureServerListed(paths.game, r.manifest.server.name || LAUNCHER.displayName, serverAddress)
+      .then(x => { if (x !== 'kept') log('INFO', `멀티플레이 목록: 김줄몬 서버 ${x === 'added' ? '추가' : '맨 위로 이동'}`); })
+      .catch(e => log('WARN', `멀티플레이 목록 저장 실패: ${(e as Error).message}`));
     try {
       game = await launchGame({
         paths, version: r.install.version, vanillaId: r.manifest.minecraft, java: r.install.java, session, settings,
-        serverAddress: r.manifest.server.address || LAUNCHER.serverAddress, launcherVersion: app.getVersion(),
+        serverAddress, launcherVersion: app.getVersion(),
       }, m => log('INFO', m));
     } catch (e) {
       log('ERROR', `게임 실행 실패: ${(e as Error).message}`);
