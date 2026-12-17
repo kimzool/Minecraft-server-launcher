@@ -1,0 +1,865 @@
+{
+  "_설명": "메인 퀘스트. 플레이어마다 따로 진행돼요. chapters 의 단계(steps)를 위에서부터 차례로 밟아요. 단계의 talk 는 '인물 → 대화'(조건별로 나누려면 [{when,dialogue}] 목록), on 은 '사건 → 동작 목록'. 동작(do): next(다음 단계), goto(step), set(key,value), starter(by,texts), give(item,count), money(amount), journal(key,text 또는 by+texts), run(command), dialogue(id), battle(tag,trainer,win,lose), title, sound, tag(add/remove), heal. 모든 동작에 when{var,is,not,has_starter,tag,not_tag} 과 delay(틱)를 붙일 수 있어요. 인물은 개체에 붙인 태그로 알아봐요. 관리자: /cbvquest status|event|advance|set|reset|dialogue. 고친 뒤 /cbvcore reload",
+  "enabled": false,
+  "region": "hanul",
+  "dims": [
+    "cbv:hanul"
+  ],
+  "badge_objective": "cbv.badges",
+  "menu_slot": 31,
+  "bar": {
+    "enabled": true,
+    "interval": 40,
+    "near": 30
+  },
+  "texts": {},
+  "npcs": {
+    "hprof": {
+      "tag": "cbv.q.hprof",
+      "idle": "prof_idle",
+      "rules": [
+        {
+          "when": {
+            "has_starter": false
+          },
+          "dialogue": "prof_late_starter"
+        }
+      ]
+    },
+    "saerom0": {
+      "tag": "cbv.q.saerom0",
+      "idle": "pro_saerom_idle"
+    }
+  },
+  "on": {
+    "late_meet": [
+      {
+        "do": "starter"
+      },
+      {
+        "do": "give",
+        "item": "cobblemon:poke_ball",
+        "count": 10,
+        "when": {
+          "not_tag": "cbv.h_prof"
+        }
+      },
+      {
+        "do": "give",
+        "item": "cobblemon:potion",
+        "count": 3,
+        "when": {
+          "not_tag": "cbv.h_prof"
+        }
+      },
+      {
+        "do": "tag",
+        "add": "cbv.h_prof"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "prologue",
+      "name": "프롤로그 · 첫 발자국",
+      "need_badges": 0,
+      "skip_badges": 1,
+      "recap": [
+        "새벽마을 연구소에서 다솜 박사님을 만나",
+        "여행 수첩과 첫 길동무를 얻었다.",
+        "새롬과 첫 승부를 겨루고,",
+        "수첩 견본을 들고 은솔숲으로 향했다."
+      ],
+      "skipped": [
+        {
+          "do": "give",
+          "item": "cobblemon:poke_ball",
+          "count": 10,
+          "when": {
+            "not_tag": "cbv.h_prof"
+          }
+        },
+        {
+          "do": "give",
+          "item": "cobblemon:potion",
+          "count": 3,
+          "when": {
+            "not_tag": "cbv.h_prof"
+          }
+        },
+        {
+          "do": "tag",
+          "add": "cbv.h_prof"
+        }
+      ],
+      "steps": [
+        {
+          "id": "meet_prof",
+          "goal": "새벽마을 연구소에서 다솜 박사님을 만나 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              179.5,
+              71,
+              1110.5
+            ]
+          },
+          "talk": {
+            "hprof": [
+              {
+                "when": {
+                  "has_starter": true
+                },
+                "dialogue": "pro_prof_intro_has"
+              },
+              {
+                "dialogue": "pro_prof_intro"
+              }
+            ]
+          },
+          "on": {
+            "hope_pokemon": [
+              {
+                "do": "set",
+                "key": "hope",
+                "value": "pokemon"
+              }
+            ],
+            "hope_scenery": [
+              {
+                "do": "set",
+                "key": "hope",
+                "value": "scenery"
+              }
+            ],
+            "hope_people": [
+              {
+                "do": "set",
+                "key": "hope",
+                "value": "people"
+              }
+            ],
+            "meet": [
+              {
+                "do": "starter",
+                "by": "hope",
+                "texts": {
+                  "pokemon": "두근거리며 연 몬스터볼에서 {pokemon}이(가) 나왔다. 오늘부터 우리는 길동무다.",
+                  "scenery": "{pokemon}와(과) 함께 연구소 문을 나섰다. 처음 보는 풍경이 우리를 기다리고 있다.",
+                  "people": "다솜 박사님이 {pokemon}을(를) 소개해 주셨다. 이 길에서 또 누구를 만나게 될까."
+                }
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:poke_ball",
+                "count": 10,
+                "when": {
+                  "not_tag": "cbv.h_prof"
+                }
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:potion",
+                "count": 3,
+                "when": {
+                  "not_tag": "cbv.h_prof"
+                }
+              },
+              {
+                "do": "tag",
+                "add": "cbv.h_prof"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_meet",
+                "when": {
+                  "var": "starter_new",
+                  "is": "no"
+                },
+                "text": "다솜 박사님께 여행 수첩 이야기를 들었다. 길동무와 함께 한울의 길을 걷기 시작했다."
+              },
+              {
+                "do": "dialogue",
+                "id": "pro_saerom_enter",
+                "delay": 100
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "first_battle",
+          "goal": "새롬에게 말을 걸어 첫 승부를 해 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              183.5,
+              71,
+              1108.5
+            ]
+          },
+          "talk": {
+            "saerom0": "pro_saerom_battle",
+            "hprof": "pro_prof_wait"
+          },
+          "on": {
+            "battle": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.saerom0",
+                "trainer": "saerom0_{rival}",
+                "win": "won",
+                "lose": "lost",
+                "delay": 10
+              }
+            ],
+            "won": [
+              {
+                "do": "set",
+                "key": "first_battle",
+                "value": "won"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_battle",
+                "text": "새롬과 첫 승부를 겨뤄 이겼다. 길동무와 호흡이 척척 맞았다."
+              },
+              {
+                "do": "dialogue",
+                "id": "pro_saerom_won",
+                "delay": 60
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "lost": [
+              {
+                "do": "set",
+                "key": "first_battle",
+                "value": "lost"
+              },
+              {
+                "do": "heal"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_battle",
+                "text": "새롬과 첫 승부를 겨뤘다. 졌지만 길동무와 끝까지 함께 싸웠다."
+              },
+              {
+                "do": "dialogue",
+                "id": "pro_saerom_lost",
+                "delay": 60
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "request",
+          "goal": "다솜 박사님께 돌아가 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              179.5,
+              71,
+              1110.5
+            ]
+          },
+          "talk": {
+            "hprof": "pro_prof_request"
+          },
+          "on": {
+            "depart": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_depart",
+                "text": "박사님께 여행 수첩 견본을 받았다. 은솔숲 관리소의 나루 씨에게 전해 드려야 한다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        }
+      ],
+      "complete": []
+    }
+  ],
+  "dialogues": {
+    "_설명": "코블몬 대화창 형식 그대로예요. 선택이나 끝맺음에서 q.player.run_command('cbvq 사건이름') 을 부르면 그 단계의 on.사건이름 동작이 실행돼요.",
+    "pro_prof_intro": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "hello",
+          "speaker": "prof",
+          "lines": [
+            {
+              "type": "expression",
+              "expression": "'어서 와, ' + q.player.username + '! 한울지방에 온 걸 환영해.'"
+            },
+            "나는 다솜이야. 이 새벽마을 연구소에서 포켓몬과 사람이 함께 걷는 길을 연구하고 있단다."
+          ],
+          "input": "q.dialogue.set_page('road');"
+        },
+        {
+          "id": "road",
+          "speaker": "prof",
+          "lines": [
+            "한울은 길로 이어진 땅이야. 마을과 마을이, 사람과 포켓몬이 길 위에서 만나지.",
+            "그래서 만든 게 여행 수첩이야. 네가 걸은 길을 수첩이 대신 기억해 줄 거야."
+          ],
+          "input": "q.dialogue.set_page('ask');"
+        },
+        {
+          "id": "ask",
+          "speaker": "prof",
+          "lines": [
+            "출발하기 전에 하나만 물어볼게. 여행에서 뭐가 제일 기대되니?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "포켓몬을 만나는 것",
+                "value": "pokemon",
+                "action": [
+                  "q.player.run_command('cbvq hope_pokemon');",
+                  "q.dialogue.set_page('a_pokemon');"
+                ]
+              },
+              {
+                "text": "처음 보는 풍경",
+                "value": "scenery",
+                "action": [
+                  "q.player.run_command('cbvq hope_scenery');",
+                  "q.dialogue.set_page('a_scenery');"
+                ]
+              },
+              {
+                "text": "길에서 만날 사람들",
+                "value": "people",
+                "action": [
+                  "q.player.run_command('cbvq hope_people');",
+                  "q.dialogue.set_page('a_people');"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "a_pokemon",
+          "speaker": "prof",
+          "lines": [
+            "좋아하는 마음이 제일 큰 힘이지. 풀숲이 살랑이면 꼭 멈춰 서 보렴."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_scenery",
+          "speaker": "prof",
+          "lines": [
+            "그럼 눈을 크게 뜨고 다니렴. 한울에는 걸음을 멈추게 하는 풍경이 많단다."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_people",
+          "speaker": "prof",
+          "lines": [
+            "좋은 마음이야. 길 위에서 만난 사람은 오래 기억에 남거든."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "partner",
+          "speaker": "prof",
+          "lines": [
+            "자, 이제 너와 함께 걸을 길동무를 만날 차례야.",
+            "이 몬스터볼 안에서 어떤 아이가 너를 기다리고 있을지는 나도 몰라. 그래서 더 설레지 않니?"
+          ],
+          "input": "q.dialogue.set_page('open');"
+        },
+        {
+          "id": "open",
+          "speaker": "prof",
+          "lines": [
+            "열어 보렴. 너희 둘의 첫 만남이야."
+          ],
+          "input": [
+            "q.player.run_command('cbvq meet');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "pro_prof_intro_has": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "hello",
+          "speaker": "prof",
+          "lines": [
+            {
+              "type": "expression",
+              "expression": "'어서 와, ' + q.player.username + '! 한울지방에 온 걸 환영해.'"
+            },
+            "나는 다솜이야. 이 새벽마을 연구소에서 포켓몬과 사람이 함께 걷는 길을 연구하고 있단다."
+          ],
+          "input": "q.dialogue.set_page('road');"
+        },
+        {
+          "id": "road",
+          "speaker": "prof",
+          "lines": [
+            "한울은 길로 이어진 땅이야. 마을과 마을이, 사람과 포켓몬이 길 위에서 만나지.",
+            "그래서 만든 게 여행 수첩이야. 네가 걸은 길을 수첩이 대신 기억해 줄 거야."
+          ],
+          "input": "q.dialogue.set_page('ask');"
+        },
+        {
+          "id": "ask",
+          "speaker": "prof",
+          "lines": [
+            "출발하기 전에 하나만 물어볼게. 여행에서 뭐가 제일 기대되니?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "포켓몬을 만나는 것",
+                "value": "pokemon",
+                "action": [
+                  "q.player.run_command('cbvq hope_pokemon');",
+                  "q.dialogue.set_page('a_pokemon');"
+                ]
+              },
+              {
+                "text": "처음 보는 풍경",
+                "value": "scenery",
+                "action": [
+                  "q.player.run_command('cbvq hope_scenery');",
+                  "q.dialogue.set_page('a_scenery');"
+                ]
+              },
+              {
+                "text": "길에서 만날 사람들",
+                "value": "people",
+                "action": [
+                  "q.player.run_command('cbvq hope_people');",
+                  "q.dialogue.set_page('a_people');"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "a_pokemon",
+          "speaker": "prof",
+          "lines": [
+            "좋아하는 마음이 제일 큰 힘이지. 풀숲이 살랑이면 꼭 멈춰 서 보렴."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_scenery",
+          "speaker": "prof",
+          "lines": [
+            "그럼 눈을 크게 뜨고 다니렴. 한울에는 걸음을 멈추게 하는 풍경이 많단다."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_people",
+          "speaker": "prof",
+          "lines": [
+            "좋은 마음이야. 길 위에서 만난 사람은 오래 기억에 남거든."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "partner",
+          "speaker": "prof",
+          "lines": [
+            "네 곁에는 벌써 든든한 길동무가 있구나.",
+            "그 아이와 함께라면 어떤 길도 걱정 없겠어. 자, 여행 준비물을 챙겨 주마."
+          ],
+          "input": [
+            "q.player.run_command('cbvq meet');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "pro_saerom_enter": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "in",
+          "speaker": "saerom",
+          "lines": [
+            "박사님! 저도 오늘 출발해요!",
+            "어, 너도 오늘 길동무를 만났구나? 나는 새롬이야. 반가워!"
+          ],
+          "input": "q.dialogue.set_page('dare');"
+        },
+        {
+          "id": "dare",
+          "speaker": "saerom",
+          "lines": [
+            "나도 방금 내 길동무를 만났거든. 우리, 누가 더 호흡이 잘 맞는지 겨뤄 보지 않을래?",
+            "준비되면 나한테 말을 걸어 줘!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_saerom_battle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "ask",
+          "speaker": "saerom",
+          "lines": [
+            "준비됐어? 져도 괜찮아. 처음은 누구나 서툴잖아."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "좋아, 해 보자!",
+                "value": "yes",
+                "action": [
+                  "q.player.run_command('cbvq battle');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "잠깐만, 준비할게",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pro_saerom_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "우와, 졌다! 너희는 벌써 호흡이 잘 맞는구나."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "나도 더 강해질 거야. 길에서 다시 만나면 또 겨루자!",
+            "아, 박사님이 너를 찾으시는 것 같아."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_saerom_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "이겼다! 그래도 너희, 처음인데 정말 잘 싸웠어."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "길에서 다시 만나면 또 겨루자. 그때는 서로 더 강해져 있겠지?",
+            "아, 박사님이 너를 찾으시는 것 같아."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_saerom_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "나도 곧 출발할 거야. 길에서 만나면 꼭 아는 척해 줘!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_prof_wait": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "prof",
+          "lines": [
+            "새롬이가 너와 겨뤄 보고 싶어 하는구나. 첫 승부는 이기고 지는 것보다 함께 해 보는 게 중요하단다."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_prof_request": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "heal",
+          "speaker": "prof",
+          "lines": [
+            "둘 다 멋진 첫 승부였어. 자, 포켓몬들은 내가 쉬게 해 주마."
+          ],
+          "input": "q.dialogue.set_page('ask');"
+        },
+        {
+          "id": "ask",
+          "speaker": "prof",
+          "lines": [
+            "그리고 부탁이 하나 있단다. 이 여행 수첩 견본을 은솔숲 관리소의 나루에게 전해 주겠니?",
+            "새벽마을을 나서서 1번 도로를 따라가면 은솔숲이 나온단다."
+          ],
+          "input": "q.dialogue.set_page('rumor');"
+        },
+        {
+          "id": "rumor",
+          "speaker": "prof",
+          "lines": [
+            "요즘 숲 쪽 길에서 표지판이 자꾸 사라진다는 이야기가 들려.",
+            "가는 길에 이상한 점이 보이면 나루에게 알려 주렴."
+          ],
+          "input": "q.dialogue.set_page('bye');"
+        },
+        {
+          "id": "bye",
+          "speaker": "prof",
+          "lines": [
+            {
+              "type": "expression",
+              "expression": "'길은 걷는 사람이 있어야 이어진단다. 잘 다녀오렴, ' + q.player.username + '!'"
+            }
+          ],
+          "input": [
+            "q.player.run_command('cbvq depart');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "prof_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "prof",
+          "lines": [
+            "길은 걷는 사람이 있어야 이어진단다. 수첩에 좋은 기록이 많이 쌓이길 바랄게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "prof_late_starter": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "prof",
+          "lines": [
+            "어라, 아직 길동무가 없구나. 이 몬스터볼을 받으렴.",
+            "어떤 아이가 너를 기다리고 있을지는 나도 모른단다."
+          ],
+          "input": [
+            "q.player.run_command('cbvq late_meet');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    }
+  }
+}
