@@ -91,12 +91,19 @@ export async function ensureServerListed(gameDir: string, name: string, address:
   const list = root.get('servers');
   const servers: Map<string, Tag>[] = list && list.t === 9 && list.et === 10 ? list.v.map(x => (x as { t: 10; v: Map<string, Tag> }).v) : [];
 
-  const idx = servers.findIndex(s => norm(strOf(s, 'ip')) === norm(address));
+  // 같은 주소가 여러 개면(예: 빠른 접속이 만든 숨김 항목) 하나로 합침
+  const isOurs = (s: Map<string, Tag>) => norm(strOf(s, 'ip')) === norm(address);
+  const isHidden = (s: Map<string, Tag>) => { const h = s.get('hidden'); return !!h && h.t === 1 && h.v !== 0; };
+  const ours = servers.filter(isOurs);
   let result: 'added' | 'moved' | 'kept';
-  if (idx === 0 && strOf(servers[0], 'name') === name) result = 'kept';
-  else if (idx >= 0) {
-    const [s] = servers.splice(idx, 1);
+  if (ours.length === 1 && servers[0] === ours[0] && strOf(ours[0], 'name') === name && !isHidden(ours[0])) result = 'kept';
+  else if (ours.length) {
+    // 보이는 항목(아이콘 등 보존)을 우선, 없으면 첫 항목을 씀
+    const s = ours.find(x => !isHidden(x)) ?? ours[0];
+    for (let i = servers.length - 1; i >= 0; i--) if (isOurs(servers[i])) servers.splice(i, 1);
     s.set('name', { t: 8, v: name });
+    // 게임이 [여행 떠나기]의 빠른 접속으로 만든 항목은 "숨김"으로 저장돼서 목록에 안 보임 → 보이게 바꿈
+    s.set('hidden', { t: 1, v: 0 });
     servers.unshift(s);
     result = 'moved';
   } else {
