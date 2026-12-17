@@ -177,6 +177,167 @@
     },
     "g3guide": {
       "tag": "cbv.q.g3guide"
+    },
+    "toll35": {
+      "tag": "cbv.q.toll35"
+    },
+    "danbi": {
+      "tag": "cbv.q.danbi",
+      "rules": [
+        {
+          "when": {
+            "var": "c4_done",
+            "is": "yes"
+          },
+          "dialogue": "c4_danbi_done"
+        }
+      ]
+    },
+    "police4": {
+      "tag": "cbv.q.police4",
+      "rules": [
+        {
+          "when": {
+            "var": "c4_lamps",
+            "is": "won"
+          },
+          "dialogue": "c4_police_done"
+        }
+      ]
+    },
+    "hangyeol": {
+      "tag": "cbv.q.hangyeol",
+      "idle": "c4_hangyeol_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c4_hangyeol",
+            "is": "met"
+          },
+          "dialogue": "c4_hangyeol_done"
+        }
+      ]
+    },
+    "saerom4": {
+      "tag": "cbv.q.saerom4",
+      "idle": "c4_saerom_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c4_saerom",
+            "is": "won"
+          },
+          "dialogue": "c4_saerom_done"
+        }
+      ]
+    },
+    "g4guide": {
+      "tag": "cbv.q.g4guide"
+    },
+    "goyo4a": {
+      "tag": "cbv.q.goyo4a",
+      "idle": "c4_goyo_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c4_a",
+            "is": "won"
+          },
+          "dialogue": "c4_goyo_done"
+        }
+      ]
+    },
+    "goyo4b": {
+      "tag": "cbv.q.goyo4b",
+      "idle": "c4_goyo_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c4_b",
+            "is": "won"
+          },
+          "dialogue": "c4_goyo_done"
+        }
+      ]
+    },
+    "goyo4c": {
+      "tag": "cbv.q.goyo4c",
+      "idle": "c4_goyo_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c4_c",
+            "is": "won"
+          },
+          "dialogue": "c4_goyo_done"
+        }
+      ]
+    },
+    "gate46": {
+      "tag": "cbv.q.gate46"
+    },
+    "scare": {
+      "tag": "cbv.q.scare",
+      "rules": [
+        {
+          "when": {
+            "var": "c5_ara",
+            "is": "won"
+          },
+          "dialogue": "c5_scare_done"
+        }
+      ]
+    },
+    "saerom5": {
+      "tag": "cbv.q.saerom5",
+      "idle": "c5_saerom_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c5_done",
+            "is": "yes"
+          },
+          "dialogue": "c5_saerom_after"
+        }
+      ]
+    },
+    "grandpa5": {
+      "tag": "cbv.q.grandpa5"
+    },
+    "maru5": {
+      "tag": "cbv.q.maru5",
+      "idle": "c5_idle_m",
+      "rules": [
+        {
+          "when": {
+            "var": "c5_maru",
+            "is": "won"
+          },
+          "dialogue": "c5_maru_done"
+        }
+      ]
+    },
+    "ara5": {
+      "tag": "cbv.q.ara5",
+      "idle": "c5_idle_a",
+      "rules": [
+        {
+          "when": {
+            "var": "c5_ara",
+            "is": "won"
+          },
+          "dialogue": "c5_ara_done"
+        }
+      ]
+    },
+    "note5": {
+      "tag": "cbv.q.note5"
+    },
+    "farmer5": {
+      "tag": "cbv.q.farmer5"
+    },
+    "g5guide": {
+      "tag": "cbv.q.g5guide"
     }
   },
   "on": {
@@ -558,6 +719,30 @@
               800.5
             ]
           },
+          "at_any": [
+            {
+              "pos": [
+                321.5,
+                71,
+                807.5
+              ],
+              "when": {
+                "var": "c1_a",
+                "not": "won"
+              }
+            },
+            {
+              "pos": [
+                402.5,
+                71,
+                790.5
+              ],
+              "when": {
+                "var": "c1_b",
+                "not": "won"
+              }
+            }
+          ],
           "talk": {
             "goyo1a": [
               {
@@ -1148,6 +1333,30 @@
               830.5
             ]
           },
+          "at_any": [
+            {
+              "pos": [
+                1488.5,
+                71,
+                830.5
+              ],
+              "when": {
+                "var": "c3_a",
+                "not": "won"
+              }
+            },
+            {
+              "pos": [
+                1488.5,
+                86,
+                830.5
+              ],
+              "when": {
+                "var": "c3_b",
+                "not": "won"
+              }
+            }
+          ],
           "talk": {
             "goyo3a": [
               {
@@ -1464,6 +1673,965 @@
         }
       ],
       "complete": []
+    },
+    {
+      "id": "c4",
+      "name": "불 꺼진 야시장",
+      "need_badges": 3,
+      "skip_badges": 5,
+      "recap": [
+        "등불이 사라진 네온 야시장에서",
+        "초승달 무늬를 단 고요단 단원 셋을 찾아 등불을 되찾았다.",
+        "옛 레인저 한결을 만났고, 새롬과 세 번째로 겨뤘다.",
+        "네온 체육관에서 네 번째 배지를 얻었다."
+      ],
+      "skipped": [
+        {
+          "do": "money",
+          "amount": 3500
+        },
+        {
+          "do": "give",
+          "item": "cobblemon:ultra_ball",
+          "count": 3
+        }
+      ],
+      "steps": [
+        {
+          "id": "neon",
+          "goal": "다리 요금소를 지나 5번 도로나 버스로 네온시티에 가 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1497.5,
+              72,
+              512.5
+            ]
+          },
+          "auto": {
+            "arrive": 16
+          },
+          "talk": {
+            "toll35": "c4_toll"
+          },
+          "on": {
+            "arrive": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "market",
+          "goal": "야시장이 어둡다. 상인 단비에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1520.5,
+              72,
+              447.5
+            ]
+          },
+          "talk": {
+            "danbi": "c4_danbi"
+          },
+          "on": {
+            "c4_accept": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c4_market",
+                "text": "네온 야시장의 등불이 밤마다 사라진다고 한다. 단비 씨 대신 세 곳을 살펴보기로 했다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamps",
+          "goal": "검은 겉옷을 입은 세 사람을 찾자 (야시장 간판에서 서쪽 50칸 골목 · 북쪽 네거리 · 거리 동쪽 끝에서 35칸 더)",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1535.5,
+              72,
+              427.5
+            ]
+          },
+          "at_any": [
+            {
+              "pos": [
+                1452.5,
+                72,
+                451.5
+              ],
+              "when": {
+                "var": "c4_a",
+                "not": "won"
+              }
+            },
+            {
+              "pos": [
+                1535.5,
+                72,
+                427.5
+              ],
+              "when": {
+                "var": "c4_b",
+                "not": "won"
+              }
+            },
+            {
+              "pos": [
+                1583.5,
+                72,
+                449.5
+              ],
+              "when": {
+                "var": "c4_c",
+                "not": "won"
+              }
+            }
+          ],
+          "talk": {
+            "danbi": "c4_danbi_wait",
+            "goyo4a": [
+              {
+                "when": {
+                  "var": "c4_a",
+                  "is": "won"
+                },
+                "dialogue": "c4_goyo_done"
+              },
+              {
+                "dialogue": "c4_goyo_a"
+              }
+            ],
+            "goyo4b": [
+              {
+                "when": {
+                  "var": "c4_b",
+                  "is": "won"
+                },
+                "dialogue": "c4_goyo_done"
+              },
+              {
+                "dialogue": "c4_goyo_b"
+              }
+            ],
+            "goyo4c": [
+              {
+                "when": {
+                  "var": "c4_c",
+                  "is": "won"
+                },
+                "dialogue": "c4_goyo_done"
+              },
+              {
+                "dialogue": "c4_goyo_c"
+              }
+            ]
+          },
+          "on": {
+            "c4_lost": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c4_goyo_lost",
+                "delay": 60
+              }
+            ],
+            "c4_fight_a": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.goyo4a",
+                "trainer": "goyo_c4_a",
+                "win": "c4_won_a",
+                "lose": "c4_lost",
+                "delay": 10
+              }
+            ],
+            "c4_won_a": [
+              {
+                "do": "set",
+                "key": "c4_a",
+                "value": "won"
+              },
+              {
+                "do": "set",
+                "key": "c4_ab",
+                "value": "won",
+                "when": {
+                  "var": "c4_b",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "set",
+                "key": "c4_ac",
+                "value": "won",
+                "when": {
+                  "var": "c4_c",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "dialogue",
+                "id": "c4_goyo_won",
+                "delay": 60
+              },
+              {
+                "do": "set",
+                "key": "c4_lamps",
+                "value": "won",
+                "when": {
+                  "var": "c4_bc",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c4_lamps",
+                "text": "야시장의 등불을 모두 되찾았다. 초승달 무늬는 고요단의 표시였다.",
+                "when": {
+                  "var": "c4_bc",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c4_bc",
+                  "is": "won"
+                }
+              }
+            ],
+            "c4_fight_b": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.goyo4b",
+                "trainer": "goyo_c4_b",
+                "win": "c4_won_b",
+                "lose": "c4_lost",
+                "delay": 10
+              }
+            ],
+            "c4_won_b": [
+              {
+                "do": "set",
+                "key": "c4_b",
+                "value": "won"
+              },
+              {
+                "do": "set",
+                "key": "c4_ab",
+                "value": "won",
+                "when": {
+                  "var": "c4_a",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "set",
+                "key": "c4_bc",
+                "value": "won",
+                "when": {
+                  "var": "c4_c",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "dialogue",
+                "id": "c4_goyo_won",
+                "delay": 60
+              },
+              {
+                "do": "set",
+                "key": "c4_lamps",
+                "value": "won",
+                "when": {
+                  "var": "c4_ac",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c4_lamps",
+                "text": "야시장의 등불을 모두 되찾았다. 초승달 무늬는 고요단의 표시였다.",
+                "when": {
+                  "var": "c4_ac",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c4_ac",
+                  "is": "won"
+                }
+              }
+            ],
+            "c4_fight_c": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.goyo4c",
+                "trainer": "goyo_c4_c",
+                "win": "c4_won_c",
+                "lose": "c4_lost",
+                "delay": 10
+              }
+            ],
+            "c4_won_c": [
+              {
+                "do": "set",
+                "key": "c4_c",
+                "value": "won"
+              },
+              {
+                "do": "set",
+                "key": "c4_ac",
+                "value": "won",
+                "when": {
+                  "var": "c4_a",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "set",
+                "key": "c4_bc",
+                "value": "won",
+                "when": {
+                  "var": "c4_b",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "dialogue",
+                "id": "c4_goyo_won",
+                "delay": 60
+              },
+              {
+                "do": "set",
+                "key": "c4_lamps",
+                "value": "won",
+                "when": {
+                  "var": "c4_ab",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c4_lamps",
+                "text": "야시장의 등불을 모두 되찾았다. 초승달 무늬는 고요단의 표시였다.",
+                "when": {
+                  "var": "c4_ab",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c4_ab",
+                  "is": "won"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hangyeol",
+          "goal": "야시장 간판 아래에서 누군가 기다리고 있다",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1502.5,
+              72,
+              452.5
+            ]
+          },
+          "talk": {
+            "hangyeol": "c4_hangyeol",
+            "danbi": "c4_danbi_wait"
+          },
+          "on": {
+            "c4_heard_h": [
+              {
+                "do": "set",
+                "key": "c4_hangyeol",
+                "value": "met"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c4_hangyeol",
+                "text": "옛 레인저 한결 씨를 만났다. 고요단은 길이 닿기 전의 조용한 한울을 그리워한다고 했다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "saerom",
+          "goal": "야시장 가운데에서 새롬이 기다린다",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1515.5,
+              72,
+              450.5
+            ]
+          },
+          "talk": {
+            "saerom4": "c4_saerom"
+          },
+          "on": {
+            "c4_fight_s": [
+              {
+                "do": "starter",
+                "when": {
+                  "var": "rival",
+                  "is": ""
+                }
+              },
+              {
+                "do": "battle",
+                "tag": "cbv.q.saerom4",
+                "trainer": "saerom4_{rival}",
+                "win": "c4_won_s",
+                "lose": "c4_lost_s",
+                "delay": 10
+              }
+            ],
+            "c4_won_s": [
+              {
+                "do": "set",
+                "key": "c4_saerom",
+                "value": "won"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c4_saerom",
+                "text": "등불이 켜진 야시장에서 새롬과 세 번째로 겨뤘다. 새롬의 파트너도 다 자라 있었다."
+              },
+              {
+                "do": "dialogue",
+                "id": "c4_saerom_won",
+                "delay": 60
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "c4_lost_s": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c4_saerom_lost",
+                "delay": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "thanks",
+          "goal": "단비에게 소식을 전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1520.5,
+              72,
+              447.5
+            ]
+          },
+          "talk": {
+            "danbi": "c4_danbi_thanks"
+          },
+          "on": {
+            "c4_thanks": [
+              {
+                "do": "money",
+                "amount": 3500
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:ultra_ball",
+                "count": 3
+              },
+              {
+                "do": "set",
+                "key": "c4_done",
+                "value": "yes"
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:entity.experience_orb.pickup",
+                "volume": 0.7,
+                "pitch": 1.0
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gym4",
+          "goal": "네온 체육관에 도전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1581.5,
+              72,
+              273.5
+            ]
+          },
+          "auto": {
+            "badges": 4
+          },
+          "on": {
+            "badges": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "after_gym4",
+          "goal": "네온 체육관 안내원에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1581.5,
+              72,
+              273.5
+            ]
+          },
+          "talk": {
+            "g4guide": "c4_guide"
+          },
+          "on": {
+            "c4_heard": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c4_end",
+                "text": "네온 체육관에서 네 번째 배지를 얻었다. 송이 관장님이 6번 도로의 허수아비가 사라진다고 했다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        }
+      ],
+      "complete": []
+    },
+    {
+      "id": "c5",
+      "name": "사라진 허수아비",
+      "need_badges": 4,
+      "skip_badges": 6,
+      "recap": [
+        "6번 도로의 허수아비가 사라진 일을 따라 들녘에 가서",
+        "남쪽 논에서 고요단의 마루와 아라를 차례로 이겼다.",
+        "허수아비 밑의 낡은 레인저 수첩은 스스로 갈 곳을 정했고,",
+        "들녘 체육관에서 다섯 번째 배지를 얻었다."
+      ],
+      "skipped": [
+        {
+          "do": "money",
+          "amount": 4500
+        },
+        {
+          "do": "give",
+          "item": "cobblemon:hyper_potion",
+          "count": 3
+        }
+      ],
+      "steps": [
+        {
+          "id": "road6",
+          "goal": "네온 서문 관리소를 지나 6번 도로의 허수아비 지기를 찾아가자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1269.5,
+              72,
+              383.5
+            ]
+          },
+          "talk": {
+            "gate46": "c5_gate",
+            "scare": "c5_scare"
+          },
+          "on": {
+            "c5_accept": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c5_road",
+                "text": "6번 도로의 허수아비가 밤사이 사라졌다. 발자국은 들녘 쪽으로 나 있었다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gatekid",
+          "goal": "들녘 동문 앞에 서 있는 아이에게 물어보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1158.5,
+              72,
+              392.5
+            ]
+          },
+          "talk": {
+            "saerom5": "c5_saerom"
+          },
+          "on": {
+            "c5_heard_s": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grandpa",
+          "goal": "언덕 위 약방 천독당의 할아버지를 찾아가자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1045.5,
+              81,
+              325.5
+            ]
+          },
+          "talk": {
+            "grandpa5": "c5_grandpa",
+            "saerom5": "c5_saerom_after"
+          },
+          "on": {
+            "c5_heard_g": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "paddy",
+          "goal": "남쪽 논의 큰 허수아비로 가 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1082.5,
+              72,
+              465.5
+            ]
+          },
+          "talk": {
+            "maru5": [
+              {
+                "when": {
+                  "var": "c5_maru",
+                  "is": "won"
+                },
+                "dialogue": "c5_maru_done"
+              },
+              {
+                "dialogue": "c5_maru"
+              }
+            ],
+            "ara5": [
+              {
+                "when": {
+                  "var": "c5_maru",
+                  "is": "won"
+                },
+                "dialogue": "c5_ara"
+              },
+              {
+                "dialogue": "c5_ara_wait"
+              }
+            ],
+            "saerom5": "c5_saerom_after"
+          },
+          "on": {
+            "c5_fight_m": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.maru5",
+                "trainer": "goyo_maru_c5",
+                "win": "c5_won_m",
+                "lose": "c5_lost",
+                "delay": 10
+              }
+            ],
+            "c5_won_m": [
+              {
+                "do": "set",
+                "key": "c5_maru",
+                "value": "won"
+              },
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c5_maru_won",
+                "delay": 60
+              }
+            ],
+            "c5_fight_a": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.ara5",
+                "trainer": "goyo_ara_c5",
+                "win": "c5_won_a",
+                "lose": "c5_lost",
+                "delay": 10,
+                "when": {
+                  "var": "c5_maru",
+                  "is": "won"
+                }
+              }
+            ],
+            "c5_won_a": [
+              {
+                "do": "set",
+                "key": "c5_ara",
+                "value": "won",
+                "when": {
+                  "var": "c5_maru",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c5_scarecrow",
+                "text": "들녘 남쪽 논의 허수아비를 지켰다. 마루와 아라는 '대장의 뜻'이라고 했다.",
+                "when": {
+                  "var": "c5_maru",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "dialogue",
+                "id": "c5_ara_won",
+                "delay": 60,
+                "when": {
+                  "var": "c5_maru",
+                  "is": "won"
+                }
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c5_maru",
+                  "is": "won"
+                }
+              }
+            ],
+            "c5_lost": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c5_lost",
+                "delay": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "notebook",
+          "goal": "북동쪽 밭 허수아비 밑을 살펴보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1096.5,
+              72,
+              322.5
+            ]
+          },
+          "talk": {
+            "note5": "c5_note",
+            "saerom5": "c5_saerom_after"
+          },
+          "on": {
+            "c5_note_h": [
+              {
+                "do": "set",
+                "key": "c5_choice",
+                "value": "hangyeol"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c5_choice",
+                "by": "c5_choice",
+                "texts": {
+                  "hangyeol": "허수아비 밑에서 찾은 낡은 레인저 수첩을 한결 씨에게 부쳤다. 주인에게 돌아가는 게 맞다고 생각했다.",
+                  "prof": "허수아비 밑에서 찾은 낡은 레인저 수첩을 다솜 박사님께 보냈다. 길이 놓이기 전의 한울이 기록으로 남을 것이다."
+                }
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:item.book.page_turn",
+                "volume": 1.0,
+                "pitch": 0.9
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "c5_note_p": [
+              {
+                "do": "set",
+                "key": "c5_choice",
+                "value": "prof"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c5_choice",
+                "by": "c5_choice",
+                "texts": {
+                  "hangyeol": "허수아비 밑에서 찾은 낡은 레인저 수첩을 한결 씨에게 부쳤다. 주인에게 돌아가는 게 맞다고 생각했다.",
+                  "prof": "허수아비 밑에서 찾은 낡은 레인저 수첩을 다솜 박사님께 보냈다. 길이 놓이기 전의 한울이 기록으로 남을 것이다."
+                }
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:item.book.page_turn",
+                "volume": 1.0,
+                "pitch": 0.9
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "farmer",
+          "goal": "체육관 북쪽의 들녘 농부에게 소식을 전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1030.5,
+              72,
+              434.5
+            ]
+          },
+          "talk": {
+            "farmer5": "c5_farmer",
+            "saerom5": "c5_saerom_after"
+          },
+          "on": {
+            "c5_thanks": [
+              {
+                "do": "money",
+                "amount": 4500
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:hyper_potion",
+                "count": 3
+              },
+              {
+                "do": "set",
+                "key": "c5_done",
+                "value": "yes"
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:entity.experience_orb.pickup",
+                "volume": 0.7,
+                "pitch": 1.0
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gym5",
+          "goal": "들녘 체육관에 도전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1044.5,
+              72,
+              458.5
+            ]
+          },
+          "auto": {
+            "badges": 5
+          },
+          "talk": {
+            "saerom5": "c5_saerom_after"
+          },
+          "on": {
+            "badges": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "after_gym5",
+          "goal": "들녘 체육관 안내원에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              1044.5,
+              72,
+              458.5
+            ]
+          },
+          "talk": {
+            "g5guide": "c5_guide"
+          },
+          "on": {
+            "c5_heard": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c5_end",
+                "text": "들녘 체육관에서 다섯 번째 배지를 얻었다. 가시 관장님은 더 걸어 보고 답하라고 했다. 다음 길은 아직 닦는 중이다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        }
+      ],
+      "complete": []
     }
   ],
   "dialogues": {
@@ -1497,6 +2665,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -1649,6 +2838,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -1792,6 +3002,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -1858,6 +3089,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -1936,6 +3188,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2001,6 +3274,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -2068,6 +3362,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2125,6 +3440,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2181,6 +3517,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -2271,6 +3628,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2327,6 +3705,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -2388,6 +3787,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -2495,6 +3915,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2551,6 +3992,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -2638,6 +4100,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2694,6 +4177,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -2790,6 +4294,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2855,6 +4380,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -2911,6 +4457,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -3007,6 +4574,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3072,6 +4660,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3128,6 +4737,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -3186,6 +4816,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3242,6 +4893,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -3329,6 +5001,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3385,6 +5078,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -3463,6 +5177,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3529,6 +5264,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -3635,6 +5391,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3709,6 +5486,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3765,6 +5563,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -3823,6 +5642,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -3879,6 +5719,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -3974,6 +5835,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4067,6 +5949,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -4162,6 +6065,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4228,6 +6152,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4286,6 +6231,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4342,6 +6308,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -4420,6 +6407,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4477,6 +6485,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -4553,6 +6582,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -4658,6 +6708,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4714,6 +6785,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -4810,6 +6902,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4868,6 +6981,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -4924,6 +7058,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -5020,6 +7175,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5078,6 +7254,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5134,6 +7331,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -5192,6 +7410,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5248,6 +7487,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -5343,6 +7603,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5416,6 +7697,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5472,6 +7774,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -5530,6 +7853,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5586,6 +7930,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -5703,6 +8068,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5760,6 +8146,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5816,6 +8223,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -5886,6 +8314,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -5942,6 +8391,27 @@
         },
         "kid": {
           "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
         },
         "keeper": {
           "name": "등대지기"
@@ -6001,6 +8471,27 @@
         "kid": {
           "name": "광장의 꼬마"
         },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
         "keeper": {
           "name": "등대지기"
         },
@@ -6043,6 +8534,3729 @@
           ],
           "input": [
             "q.player.run_command('cbvq heard3');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c4_toll": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "toll",
+          "lines": [
+            "다리를 건너 5번 도로를 따라가면 네온시티예요.",
+            "요즘은 야시장이 어둡다고들 하던데, 밤길 조심하세요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_danbi": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "danbi",
+          "lines": [
+            "어서 와요, 라고 하고 싶은데 보다시피 이 모양이에요.",
+            "가판대 등불이 밤마다 하나씩 사라져요. 등불 없는 야시장에 누가 오겠어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "danbi",
+          "lines": [
+            "발자국 옆에는 늘 초승달 무늬 천 조각이 떨어져 있었어요.",
+            "검은 겉옷을 입은 사람들이 서쪽 골목, 북쪽 네거리, 동쪽 건물 앞에서 서성이는 걸 봤다는 손님도 있고요."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "danbi",
+          "lines": [
+            "경찰관님은 혼자라 세 곳을 다 볼 수가 없대요. 여행자님, 혹시 좀 봐 줄 수 있어요?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "제가 찾아볼게요",
+                "value": "yes",
+                "action": [
+                  "q.dialogue.set_page('d');"
+                ]
+              },
+              {
+                "text": "(조금 뒤에 다시 온다)",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "d",
+          "speaker": "danbi",
+          "lines": [
+            "고마워요! 등불을 찾으면 야시장에서 제일 맛있는 걸로 대접할게요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c4_accept');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c4_danbi_wait": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "danbi",
+          "lines": [
+            "서쪽 골목, 북쪽 네거리, 동쪽 건물 앞이에요. 조심해요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_danbi_thanks": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "danbi",
+          "lines": [
+            "등불이 돌아왔어요! 봐요, 벌써 손님들 발소리가 들려요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "danbi",
+          "lines": [
+            "이건 야시장 상인들이 모은 거예요. 그리고 약속한 대로, 다음에 오면 제일 맛있는 걸로 대접할게요.",
+            "네온 체육관의 송이 관장님도 야시장 단골이에요. 인사해 봐요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c4_thanks');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c4_danbi_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "danbi",
+          "lines": [
+            "어서 와요! 등불 켜진 네온 야시장이에요. 천천히 구경해요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_police_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "police4",
+          "lines": [
+            "초승달 무늬 사람들은 타일러서 돌려보냈어요. 등불도 다 돌려받았고요.",
+            "도와줘서 고마워요. 야시장이 다시 환해졌네요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_goyo_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "졌어. 등불은 저 상자에 있어. 가져가.",
+            "시끄러운 밤이 그렇게 좋은가."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_goyo_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "등불은 돌려줬잖아. 나는 조용히 별이나 볼래."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_goyo_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "거봐. 어두운 데서는 우리가 더 잘 보여."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_goyo_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쉿. 지나가던 길 가."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_hangyeol": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "hangyeol",
+          "lines": [
+            "등불을 되찾은 게 너구나. 수고했다."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "hangyeol",
+          "lines": [
+            "나는 한결. 예전에는 레인저였지. 지금은 그냥 길을 걷는 사람이고."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "hangyeol",
+          "lines": [
+            "초승달 무늬는 고요단의 표시야. 그 사람들은 나쁜 마음으로 시작한 게 아니란다.",
+            "길이 닿기 전의 조용한 한울을 그리워할 뿐이지. 다만 방법이 틀렸어."
+          ],
+          "input": "q.dialogue.set_page('d');"
+        },
+        {
+          "id": "d",
+          "speaker": "hangyeol",
+          "lines": [
+            "길을 잇는다는 건 불을 켜는 일이기도 하고, 조용한 자리를 남겨 두는 일이기도 해.",
+            "네 길 위에서 그 답을 찾아보렴. 저기, 네 친구가 기다리는구나."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c4_heard_h');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c4_hangyeol_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "hangyeol",
+          "lines": [
+            "네온의 밤은 밝구나. 예전에는 별이 더 잘 보였는데."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_hangyeol_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "hangyeol",
+          "lines": [
+            "서쪽 들녘 쪽 길이 요즘 어수선하다더구나. 조심해서 가렴."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_saerom": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "야시장 등불, 네가 찾아 줬다며! 나는 등대 소식 듣고 뱃고동항에서 막 건너왔는데 또 한발 늦었네."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "좋아. 등불도 켜졌으니 여기서 세 번째 승부 어때? 이번에는 내 파트너도 다 컸거든!"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "좋아, 승부하자",
+                "value": "yes",
+                "action": [
+                  "q.player.run_command('cbvq c4_fight_s');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "잠깐만, 준비하고 올게",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c4_saerom_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "또 졌다! 그래도 이번에는 진짜 아슬아슬했지?"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "나는 야시장 구경 좀 하고 체육관에 갈래. 송이 관장님, 풀 타입이래.",
+            "다음에는 들녘에서 보자!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_saerom_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "이겼다! 그래도 다시 하면 모르지. 준비되면 또 말 걸어 줘!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_saerom_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "네온 야시장은 밤이 진짜래. 나는 여기서 구경 좀 할게!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_saerom_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "꼬치가 진짜 맛있어. 너도 먹어 봐! 나는 조금 더 있다 갈게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c4_guide": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "guide",
+          "lines": [
+            "네 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "guide",
+          "lines": [
+            "'야시장 등불 고마워요. 그런데 들녘 농부님들이 그러는데, 6번 도로 허수아비가 하나씩 사라진대요.'",
+            "'서문 관리소를 지나 들녘시티에 가면 한번 살펴봐 줄래요?'"
+          ],
+          "input": [
+            "q.player.run_command('cbvq c4_heard');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c4_goyo_a": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쉿. 여기 온 건 못 본 걸로 해 줘."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "등불이 꺼지면 사람들은 일찍 집에 가. 그러면 밤이 밤다워지지."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "등불을 돌려주세요",
+                "value": "fight",
+                "action": [
+                  "q.player.run_command('cbvq c4_fight_a');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "(조용히 물러난다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c4_goyo_b": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쉿. 여기 온 건 못 본 걸로 해 줘."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "등불이 꺼지면 사람들은 일찍 집에 가. 그러면 밤이 밤다워지지."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "등불을 돌려주세요",
+                "value": "fight",
+                "action": [
+                  "q.player.run_command('cbvq c4_fight_b');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "(조용히 물러난다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c4_goyo_c": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쉿. 여기 온 건 못 본 걸로 해 줘."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "등불이 꺼지면 사람들은 일찍 집에 가. 그러면 밤이 밤다워지지."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "등불을 돌려주세요",
+                "value": "fight",
+                "action": [
+                  "q.player.run_command('cbvq c4_fight_c');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "(조용히 물러난다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c5_gate": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "gate",
+          "lines": [
+            "6번 도로를 지나면 들녘시티예요.",
+            "도로 가운데 허수아비 지기님이 요즘 울상이던데, 지나는 길에 들러 봐 주세요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_scare": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "scare",
+          "lines": [
+            "여행자님, 혹시 오는 길에 허수아비 못 봤어? 내가 여기 세워 둔 게 밤사이 사라졌어!"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "scare",
+          "lines": [
+            "짚 한 올 안 남기고 통째로 없어졌어. 발자국은 들녘 쪽으로 나 있고, 옆에는 초승달 무늬 천 조각이 떨어져 있었지."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "scare",
+          "lines": [
+            "들녘 논밭에는 허수아비가 다섯이나 더 있어. 그것들까지 없어지면 농부님들이 큰일이야.",
+            "들녘에 가거든 좀 살펴봐 줄래?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "살펴볼게요",
+                "value": "yes",
+                "action": [
+                  "q.dialogue.set_page('d');"
+                ]
+              },
+              {
+                "text": "(조금 뒤에 다시 온다)",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "d",
+          "speaker": "scare",
+          "lines": [
+            "고마워! 들녘 동문 앞에 늘 서 있는 아이가 있어. 그 애가 뭘 봤을지도 몰라."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c5_accept');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c5_scare_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "scare",
+          "lines": [
+            "들녘 허수아비를 지켜 줬다며? 고마워! 나는 여기 새 허수아비를 다시 만들 거야. 이번에는 더 멋지게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_saerom": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "어, 왔구나! 나 여기 관장 가시님한테 어제 졌어. 독에 걸리면 생각보다 빨리 지치더라."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "허수아비? 아, 그러고 보니 어젯밤에 검은 겉옷 입은 두 사람이 남쪽 논 쪽으로 가는 걸 봤어.",
+            "한 명은 덩치가 크고, 한 명은 조용한 언니였어."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "saerom",
+          "lines": [
+            "그 전에 언덕 위 약방 할아버지한테 들러 봐. 들녘 일은 그분이 제일 잘 아셔. 해독제도 챙기고!",
+            "나는 여기서 특훈 좀 더 하고 다시 도전할 거야."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c5_heard_s');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c5_saerom_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "나는 새롬! 들녘 체육관은 독 타입이래. 해독제를 넉넉히 챙겨 가!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_saerom_after": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "해독제는 넉넉히 챙겼지? 나도 곧 다시 도전할 거야. 먼저 가서 기다려!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_grandpa": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "grandpa",
+          "lines": [
+            "허수아비라. 그건 새를 쫓는 물건이 아니란다. 밤길에 논둑을 알려 주는 길잡이지."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "grandpa",
+          "lines": [
+            "길잡이를 치우는 사람들이라면 초승달 무늬겠구나. 조용한 밤을 되찾겠다는 사람들이지.",
+            "그 마음을 나는 조금 안단다. 내 밑에서 약초를 배우던 아이도 늘 그런 말을 했거든."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "grandpa",
+          "lines": [
+            "독도 잘 쓰면 약이고, 고요도 지나치면 독이 되는 법이야.",
+            "남쪽 논 허수아비가 제일 크단다. 노린다면 거기일 게다."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c5_heard_g');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c5_maru": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "또 너냐. 개울에서는 신세를 졌지."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "maru",
+          "lines": [
+            "이번에는 못 비킨다. 허수아비가 없어지면 밤 논둑에 사람 발길이 끊겨. 그게 대장의 뜻이야."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "허수아비는 길잡이예요",
+                "value": "fight",
+                "action": [
+                  "q.player.run_command('cbvq c5_fight_m');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "(준비하고 다시 온다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c5_maru_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "또 졌군. 힘으로는 안 되는 건가.",
+            "아라, 뒤를 부탁한다."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_maru_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "허수아비는 안 건드릴 테니 그만 봐라. 나는 좀 쉬어야겠다."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_ara_wait": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "마루가 먼저야. 나는 그다음."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_ara": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "등대에서 봤지. 너는 불을 켜는 쪽이고, 나는 끄는 쪽이야."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "ara",
+          "lines": [
+            "한 번 더 묻자. 밤이 깜깜하면 안 되는 이유가 뭐야?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "길을 잃는 사람이 생겨요",
+                "value": "fight",
+                "action": [
+                  "q.player.run_command('cbvq c5_fight_a');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "(준비하고 다시 온다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c5_ara_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "졌어. 두 번이나."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "ara",
+          "lines": [
+            "북동쪽 밭 허수아비 밑에 낡은 수첩을 두고 왔어. 대장이 아끼던 건데, 대장 것은 아니야.",
+            "원래 주인에게 가는 편이 낫겠지. 네가 가져가."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "lines": [
+            "마루와 아라는 허수아비를 그대로 두고 논둑 너머로 물러났다."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_ara_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "오늘은 별이 잘 보이네. 허수아비 그림자도 나쁘지 않아."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "물러나. 밤은 조용한 편이 좋아."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_idle_m": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "maru",
+          "lines": [
+            "볼일 없으면 지나가라."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_idle_a": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "ara",
+          "lines": [
+            "조용히 해 줘. 논에 바람 지나가는 소리를 듣는 중이야."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c5_note": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "lines": [
+            "허수아비 발치에 낡은 수첩이 놓여 있다. 표지에 '한울 레인저 · 한결'이라고 적혀 있다."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "lines": [
+            "안에는 길이 놓이기 전 한울의 숲길과 밤하늘이 빼곡히 그려져 있다.",
+            "마지막 장에는 두 사람의 이름이 나란히 적혀 있는데, 한 이름은 번져서 읽을 수 없다."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "한결 씨에게 편지로 부친다",
+                "value": "hangyeol",
+                "action": [
+                  "q.player.run_command('cbvq c5_note_h');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "다솜 박사님께 보내 기록으로 남긴다",
+                "value": "prof",
+                "action": [
+                  "q.player.run_command('cbvq c5_note_p');",
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c5_farmer": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "farmer",
+          "lines": [
+            "남쪽 논 허수아비를 지켜 준 게 자네라며! 밤에 논둑 걷다가 빠질 뻔한 게 한두 번이 아니거든."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "farmer",
+          "lines": [
+            "이건 들녘 농부들이 모은 걸세. 체육관의 가시 관장한테도 가 보게. 무뚝뚝해도 들녘 일이라면 귀를 기울이는 사람이야."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c5_thanks');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c5_guide": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "gate": {
+          "name": "관리소 직원"
+        },
+        "maru": {
+          "name": "마루"
+        },
+        "kid": {
+          "name": "광장의 꼬마"
+        },
+        "scare": {
+          "name": "허수아비 지기"
+        },
+        "grandpa": {
+          "name": "약방 할아버지"
+        },
+        "farmer": {
+          "name": "들녘 농부"
+        },
+        "toll": {
+          "name": "요금소 직원"
+        },
+        "danbi": {
+          "name": "야시장 상인 단비"
+        },
+        "hangyeol": {
+          "name": "한결"
+        },
+        "police4": {
+          "name": "네온 경찰관"
+        },
+        "keeper": {
+          "name": "등대지기"
+        },
+        "keeper2": {
+          "name": "곶 등대지기"
+        },
+        "ara": {
+          "name": "아라"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "guide",
+          "lines": [
+            "다섯 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "guide",
+          "lines": [
+            "'허수아비 일은 들었다. 길을 잇는 쪽이 꼭 옳은지는, 더 걸어 보고 답해라.'",
+            "'다음 길은 아직 닦는 중이다. 길이 열리면 그때 다시 보자.'"
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "guide",
+          "lines": [
+            "관장님이 저렇게 길게 말씀하신 건 처음이에요. 마음에 드셨나 봐요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq c5_heard');",
             "q.dialogue.close();"
           ]
         }

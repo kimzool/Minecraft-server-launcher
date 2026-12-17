@@ -558,6 +558,30 @@
        800.5
       ]
      },
+     "at_any": [
+      {
+       "pos": [
+        321.5,
+        71,
+        807.5
+       ],
+       "when": {
+        "var": "c1_a",
+        "not": "won"
+       }
+      },
+      {
+       "pos": [
+        402.5,
+        71,
+        790.5
+       ],
+       "when": {
+        "var": "c1_b",
+        "not": "won"
+       }
+      }
+     ],
      "talk": {
       "goyo1a": [
        {
@@ -1148,6 +1172,30 @@
        830.5
       ]
      },
+     "at_any": [
+      {
+       "pos": [
+        1488.5,
+        71,
+        830.5
+       ],
+       "when": {
+        "var": "c3_a",
+        "not": "won"
+       }
+      },
+      {
+       "pos": [
+        1488.5,
+        86,
+        830.5
+       ],
+       "when": {
+        "var": "c3_b",
+        "not": "won"
+       }
+      }
+     ],
      "talk": {
       "goyo3a": [
        {
@@ -1498,6 +1546,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -1649,6 +1718,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -1792,6 +1882,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -1858,6 +1969,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -1936,6 +2068,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2001,6 +2154,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -2068,6 +2242,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2125,6 +2320,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2181,6 +2397,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -2271,6 +2508,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2327,6 +2585,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -2388,6 +2667,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -2495,6 +2795,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2551,6 +2872,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -2638,6 +2980,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2694,6 +3057,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -2790,6 +3174,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2855,6 +3260,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -2911,6 +3337,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -3007,6 +3454,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3072,6 +3540,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3128,6 +3617,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -3186,6 +3696,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3242,6 +3773,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -3329,6 +3881,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3385,6 +3958,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -3463,6 +4057,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3529,6 +4144,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -3635,6 +4271,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3709,6 +4366,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3765,6 +4443,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -3823,6 +4522,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -3879,6 +4599,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -3974,6 +4715,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4067,6 +4829,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -4162,6 +4945,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4228,6 +5032,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4286,6 +5111,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4342,6 +5188,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -4420,6 +5287,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4477,6 +5365,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -4553,6 +5462,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -4658,6 +5588,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4714,6 +5665,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -4810,6 +5782,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4868,6 +5861,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -4924,6 +5938,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -5020,6 +6055,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5078,6 +6134,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5134,6 +6211,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -5192,6 +6290,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5248,6 +6367,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -5343,6 +6483,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5416,6 +6577,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5472,6 +6654,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -5530,6 +6733,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5586,6 +6810,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -5703,6 +6948,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5760,6 +7026,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5816,6 +7103,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -5886,6 +7194,27 @@
     "kid": {
      "name": "광장의 꼬마"
     },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
+    },
     "keeper": {
      "name": "등대지기"
     },
@@ -5942,6 +7271,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
@@ -6000,6 +7350,27 @@
     },
     "kid": {
      "name": "광장의 꼬마"
+    },
+    "scare": {
+     "name": "허수아비 지기"
+    },
+    "grandpa": {
+     "name": "약방 할아버지"
+    },
+    "farmer": {
+     "name": "들녘 농부"
+    },
+    "toll": {
+     "name": "요금소 직원"
+    },
+    "danbi": {
+     "name": "야시장 상인 단비"
+    },
+    "hangyeol": {
+     "name": "한결"
+    },
+    "police4": {
+     "name": "네온 경찰관"
     },
     "keeper": {
      "name": "등대지기"
