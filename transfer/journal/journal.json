@@ -1,0 +1,301 @@
+{
+ "_설명": "여행 수첩 설정. places: 처음 들어가면 기록되는 곳 (box 는 [x1,z1,x2,z2] 또는 [x1,y1,z1,x2,y2,z2], need_badges 는 그 배지 수가 돼야 기록). advancements: 업적 id 또는 플레이어 태그(tag)가 생기면 기록 (type: badge, stamp, story). lines: 종류별 기본 문장, 여러 개 중 하나를 무작위로 골라요. {place} 장소 이름, {region} 지방 이름, {pokemon} 포켓몬 이름. 새 지방·시티·도로는 한 줄씩 추가하고 /cbvcore reload. 새벽마을~뱃고동항 범위는 포켓몬센터 주변으로 잡은 임시 값이에요.",
+ "enabled": true,
+ "timezone": "Asia/Seoul",
+ "badge_objective": "cbv.badges",
+ "menu_slot": 22,
+ "regions": [
+  {
+   "id": "hanul",
+   "name": "한울지방",
+   "color": "aqua",
+   "dims": [
+    "cbv:hanul",
+    "cbv:hanul_gym"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "hanul",
+   "region": "hanul",
+   "name": "한울지방",
+   "kind": "region",
+   "dim": "cbv:hanul",
+   "box": [
+    -384,
+    -320,
+    1983,
+    1727
+   ],
+   "lines": [
+    "한울지방에 첫발을 디뎠다. 여행이 시작됐다.",
+    "숲과 바위와 바다의 땅, 한울지방에 도착했다."
+   ]
+  },
+  {
+   "id": "saebyeok",
+   "region": "hanul",
+   "name": "새벽마을",
+   "kind": "town",
+   "dim": "cbv:hanul",
+   "box": [
+    172,
+    1055,
+    276,
+    1165
+   ],
+   "lines": [
+    "새벽마을에 도착했다. 바닷바람이 조용히 불었다.",
+    "여행의 첫 마을, 새벽마을을 둘러보았다."
+   ]
+  },
+  {
+   "id": "solsup",
+   "region": "hanul",
+   "name": "솔숲시티",
+   "kind": "city",
+   "dim": "cbv:hanul",
+   "box": [
+    126,
+    770,
+    234,
+    881
+   ],
+   "lines": [
+    "솔숲시티에 도착했다. 솔향기가 났다.",
+    "소나무 사이로 솔숲시티의 지붕이 보였다."
+   ]
+  },
+  {
+   "id": "doldam",
+   "region": "hanul",
+   "name": "돌담시티",
+   "kind": "city",
+   "dim": "cbv:hanul",
+   "box": [
+    474,
+    724,
+    586,
+    832
+   ],
+   "lines": [
+    "돌담시티에 도착했다. 돌담이 길을 따라 이어져 있었다.",
+    "단단한 돌의 도시, 돌담시티에 들어섰다."
+   ]
+  },
+  {
+   "id": "mulbora",
+   "region": "hanul",
+   "name": "물보라시티",
+   "kind": "city",
+   "dim": "cbv:hanul",
+   "box": [
+    884,
+    742,
+    996,
+    850
+   ],
+   "need_badges": 1,
+   "lines": [
+    "물보라시티에 도착했다. 바다 냄새가 났다.",
+    "파도 소리가 들렸다. 물보라시티였다."
+   ]
+  },
+  {
+   "id": "baetgodong",
+   "region": "hanul",
+   "name": "뱃고동항",
+   "kind": "city",
+   "dim": "cbv:hanul",
+   "box": [
+    1370,
+    753,
+    1482,
+    861
+   ],
+   "need_badges": 2,
+   "lines": [
+    "뱃고동항에 도착했다. 멀리서 뱃고동이 울렸다.",
+    "등대가 보였다. 뱃고동항에 닿았다."
+   ]
+  },
+  {
+   "id": "route5",
+   "region": "hanul",
+   "name": "5번 도로",
+   "kind": "route",
+   "dim": "cbv:hanul",
+   "box": [
+    1440,
+    521,
+    1560,
+    720
+   ],
+   "need_badges": 3,
+   "lines": [
+    "5번 도로에 들어섰다. 다리 너머로 갈대가 흔들렸다.",
+    "바다 다리를 건너 5번 도로를 걸었다."
+   ]
+  },
+  {
+   "id": "neon",
+   "region": "hanul",
+   "name": "네온시티",
+   "kind": "city",
+   "dim": "cbv:hanul",
+   "box": [
+    1372,
+    262,
+    1628,
+    520
+   ],
+   "need_badges": 3,
+   "lines": [
+    "네온시티에 도착했다. 빌딩 사이로 정원이 보였다.",
+    "불빛과 꽃이 함께 있는 도시, 네온시티에 왔다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "id": "cbv:hbadges/badge1",
+   "type": "badge",
+   "region": "hanul",
+   "name": "돌담 배지",
+   "lines": [
+    "돌담시티 체육관에서 석담 관장을 이기고 돌담 배지를 받았다.",
+    "석담 관장과의 승부 끝에 돌담 배지를 손에 쥐었다.",
+    "돌담 배지가 케이스에서 반짝였다. 돌담시티에서의 일이다."
+   ]
+  },
+  {
+   "id": "cbv:hbadges/badge2",
+   "type": "badge",
+   "region": "hanul",
+   "name": "물보라 배지",
+   "lines": [
+    "물보라시티 체육관에서 해라 관장을 이기고 물보라 배지를 받았다.",
+    "해라 관장과의 승부 끝에 물보라 배지를 손에 쥐었다.",
+    "물보라 배지가 케이스에서 반짝였다. 물보라시티에서의 일이다."
+   ]
+  },
+  {
+   "id": "cbv:hbadges/badge3",
+   "type": "badge",
+   "region": "hanul",
+   "name": "뱃고동 배지",
+   "lines": [
+    "뱃고동항 체육관에서 빛나 관장을 이기고 뱃고동 배지를 받았다.",
+    "빛나 관장과의 승부 끝에 뱃고동 배지를 손에 쥐었다.",
+    "뱃고동 배지가 케이스에서 반짝였다. 뱃고동항에서의 일이다."
+   ]
+  },
+  {
+   "id": "cbv:hbadges/badge4",
+   "type": "badge",
+   "region": "hanul",
+   "name": "새순 배지",
+   "lines": [
+    "네온시티 체육관에서 송이 관장을 이기고 새순 배지를 받았다.",
+    "송이 관장과의 승부 끝에 새순 배지를 손에 쥐었다.",
+    "새순 배지가 케이스에서 반짝였다. 네온시티에서의 일이다."
+   ]
+  },
+  {
+   "id": "cbv:hbadges/badge5",
+   "type": "badge",
+   "region": "hanul",
+   "name": "가시 배지",
+   "lines": [
+    "들녘시티 체육관에서 가시 관장을 이기고 가시 배지를 받았다.",
+    "가시 관장과의 승부 끝에 가시 배지를 손에 쥐었다.",
+    "가시 배지가 케이스에서 반짝였다. 들녘시티에서의 일이다."
+   ]
+  },
+  {
+   "id": "cbv:hbadges/badge6",
+   "type": "badge",
+   "region": "hanul",
+   "name": "별빛 배지",
+   "lines": [
+    "하늘타워시티 체육관에서 별하 관장을 이기고 별빛 배지를 받았다.",
+    "별하 관장과의 승부 끝에 별빛 배지를 손에 쥐었다.",
+    "별빛 배지가 케이스에서 반짝였다. 하늘타워시티에서의 일이다."
+   ]
+  },
+  {
+   "id": "cbv:hbadges/badge7",
+   "type": "badge",
+   "region": "hanul",
+   "name": "불씨 배지",
+   "lines": [
+    "불씨섬 체육관에서 노을 관장을 이기고 불씨 배지를 받았다.",
+    "노을 관장과의 승부 끝에 불씨 배지를 손에 쥐었다.",
+    "불씨 배지가 케이스에서 반짝였다. 불씨섬에서의 일이다."
+   ]
+  },
+  {
+   "id": "cbv:hbadges/badge8",
+   "type": "badge",
+   "region": "hanul",
+   "name": "협곡 배지",
+   "lines": [
+    "바위골시티 체육관에서 한모 관장을 이기고 협곡 배지를 받았다.",
+    "한모 관장과의 승부 끝에 협곡 배지를 손에 쥐었다.",
+    "협곡 배지가 케이스에서 반짝였다. 바위골시티에서의 일이다."
+   ]
+  },
+  {
+   "tag": "cbv.stamp.hanul.neon",
+   "type": "stamp",
+   "region": "hanul",
+   "name": "네온시티 스탬프",
+   "lines": [
+    "네온시티 남문 광장에서 스탬프를 찍었다.",
+    "분수 소리를 들으며 네온시티 스탬프를 찍었다."
+   ]
+  }
+ ],
+ "lines": {
+  "place_region": [
+   "{place}에 첫발을 디뎠다."
+  ],
+  "place_town": [
+   "{place}에 도착했다.",
+   "{place}에 처음 들렀다."
+  ],
+  "place_city": [
+   "{place}에 도착했다.",
+   "{place}의 거리를 처음 걸었다."
+  ],
+  "place_route": [
+   "{place}에 들어섰다.",
+   "{place}를 처음 걸었다."
+  ],
+  "place_landmark": [
+   "{place}을(를) 찾아냈다."
+  ],
+  "place_spot": [
+   "{place}에서 풍경을 바라보았다."
+  ],
+  "badge": [
+   "{place}를 받았다."
+  ],
+  "stamp": [
+   "{place}를 찍었다."
+  ],
+  "catch_first": [
+   "처음으로 포켓몬을 잡았다. {pokemon} 와(과)의 여행이 시작됐다.",
+   "몬스터볼이 멈췄다. 첫 포켓몬 {pokemon} 을(를) 만났다."
+  ],
+  "catch_region": [
+   "{region}에서 처음으로 {pokemon} 을(를) 잡았다.",
+   "{region}의 첫 친구는 {pokemon} 이었다."
+  ],
+  "shiny": [
+   "색이 다른 {pokemon} 을(를) 만나 함께하게 됐다. 눈을 의심했다.",
+   "빛깔이 다른 {pokemon} 을(를) 잡았다. 오래 기억할 날이다."
+  ]
+ }
+}
