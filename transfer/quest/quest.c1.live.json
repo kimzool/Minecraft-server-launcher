@@ -1,0 +1,2156 @@
+{
+  "_설명": "메인 퀘스트. 플레이어마다 따로 진행돼요. chapters 의 단계(steps)를 위에서부터 차례로 밟아요. 단계의 talk 는 '인물 → 대화'(조건별로 나누려면 [{when,dialogue}] 목록), on 은 '사건 → 동작 목록'. 동작(do): next(다음 단계), goto(step), set(key,value), starter(by,texts), give(item,count), money(amount), journal(key,text 또는 by+texts), run(command), dialogue(id), battle(tag,trainer,win,lose), title, sound, tag(add/remove), heal. 모든 동작에 when{var,is,not,has_starter,tag,not_tag} 과 delay(틱)를 붙일 수 있어요. 인물은 개체에 붙인 태그로 알아봐요. 관리자: /cbvquest status|event|advance|set|reset|dialogue. 고친 뒤 /cbvcore reload",
+  "enabled": true,
+  "region": "hanul",
+  "dims": [
+    "cbv:hanul"
+  ],
+  "badge_objective": "cbv.badges",
+  "menu_slot": 31,
+  "bar": {
+    "enabled": true,
+    "interval": 40,
+    "near": 30
+  },
+  "texts": {},
+  "npcs": {
+    "hprof": {
+      "tag": "cbv.q.hprof",
+      "idle": "prof_idle",
+      "rules": [
+        {
+          "when": {
+            "has_starter": false
+          },
+          "dialogue": "prof_late_starter"
+        }
+      ]
+    },
+    "saerom0": {
+      "tag": "cbv.q.saerom0",
+      "idle": "pro_saerom_idle"
+    },
+    "police": {
+      "tag": "cbv.q.police"
+    },
+    "naru": {
+      "tag": "cbv.q.naru"
+    },
+    "goyo1a": {
+      "tag": "cbv.q.goyo1a",
+      "idle": "c1_goyo_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c1_a",
+            "is": "won"
+          },
+          "dialogue": "c1_goyo_a_done"
+        }
+      ]
+    },
+    "goyo1b": {
+      "tag": "cbv.q.goyo1b",
+      "idle": "c1_goyo_idle",
+      "rules": [
+        {
+          "when": {
+            "var": "c1_b",
+            "is": "won"
+          },
+          "dialogue": "c1_goyo_b_done"
+        }
+      ]
+    },
+    "g1guide": {
+      "tag": "cbv.q.g1guide"
+    }
+  },
+  "on": {
+    "late_meet": [
+      {
+        "do": "starter"
+      },
+      {
+        "do": "give",
+        "item": "cobblemon:poke_ball",
+        "count": 10,
+        "when": {
+          "not_tag": "cbv.h_prof"
+        }
+      },
+      {
+        "do": "give",
+        "item": "cobblemon:potion",
+        "count": 3,
+        "when": {
+          "not_tag": "cbv.h_prof"
+        }
+      },
+      {
+        "do": "tag",
+        "add": "cbv.h_prof"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "prologue",
+      "name": "프롤로그 · 첫 발자국",
+      "need_badges": 0,
+      "skip_badges": 1,
+      "recap": [
+        "새벽마을 연구소에서 다솜 박사님을 만나",
+        "여행 수첩과 첫 길동무를 얻었다.",
+        "새롬과 첫 승부를 겨루고,",
+        "수첩 견본을 들고 은솔숲으로 향했다."
+      ],
+      "skipped": [
+        {
+          "do": "give",
+          "item": "cobblemon:poke_ball",
+          "count": 10,
+          "when": {
+            "not_tag": "cbv.h_prof"
+          }
+        },
+        {
+          "do": "give",
+          "item": "cobblemon:potion",
+          "count": 3,
+          "when": {
+            "not_tag": "cbv.h_prof"
+          }
+        },
+        {
+          "do": "tag",
+          "add": "cbv.h_prof"
+        }
+      ],
+      "steps": [
+        {
+          "id": "meet_prof",
+          "goal": "새벽마을 연구소에서 다솜 박사님을 만나 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              179.5,
+              71,
+              1110.5
+            ]
+          },
+          "talk": {
+            "hprof": [
+              {
+                "when": {
+                  "has_starter": true
+                },
+                "dialogue": "pro_prof_intro_has"
+              },
+              {
+                "dialogue": "pro_prof_intro"
+              }
+            ]
+          },
+          "on": {
+            "hope_pokemon": [
+              {
+                "do": "set",
+                "key": "hope",
+                "value": "pokemon"
+              }
+            ],
+            "hope_scenery": [
+              {
+                "do": "set",
+                "key": "hope",
+                "value": "scenery"
+              }
+            ],
+            "hope_people": [
+              {
+                "do": "set",
+                "key": "hope",
+                "value": "people"
+              }
+            ],
+            "meet": [
+              {
+                "do": "starter",
+                "by": "hope",
+                "texts": {
+                  "pokemon": "두근거리며 연 몬스터볼에서 {pokemon}이(가) 나왔다. 오늘부터 우리는 길동무다.",
+                  "scenery": "{pokemon}와(과) 함께 연구소 문을 나섰다. 처음 보는 풍경이 우리를 기다리고 있다.",
+                  "people": "다솜 박사님이 {pokemon}을(를) 소개해 주셨다. 이 길에서 또 누구를 만나게 될까."
+                }
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:poke_ball",
+                "count": 10,
+                "when": {
+                  "not_tag": "cbv.h_prof"
+                }
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:potion",
+                "count": 3,
+                "when": {
+                  "not_tag": "cbv.h_prof"
+                }
+              },
+              {
+                "do": "tag",
+                "add": "cbv.h_prof"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_meet",
+                "when": {
+                  "var": "starter_new",
+                  "is": "no"
+                },
+                "text": "다솜 박사님께 여행 수첩 이야기를 들었다. 길동무와 함께 한울의 길을 걷기 시작했다."
+              },
+              {
+                "do": "dialogue",
+                "id": "pro_saerom_enter",
+                "delay": 100
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "first_battle",
+          "goal": "새롬에게 말을 걸어 첫 승부를 해 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              182.5,
+              71,
+              1112.5
+            ]
+          },
+          "talk": {
+            "saerom0": "pro_saerom_battle",
+            "hprof": "pro_prof_wait"
+          },
+          "on": {
+            "battle": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.saerom0",
+                "trainer": "saerom0_{rival}",
+                "win": "won",
+                "lose": "lost",
+                "delay": 10
+              }
+            ],
+            "won": [
+              {
+                "do": "set",
+                "key": "first_battle",
+                "value": "won"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_battle",
+                "text": "새롬과 첫 승부를 겨뤄 이겼다. 길동무와 호흡이 척척 맞았다."
+              },
+              {
+                "do": "dialogue",
+                "id": "pro_saerom_won",
+                "delay": 60
+              },
+              {
+                "do": "next"
+              }
+            ],
+            "lost": [
+              {
+                "do": "set",
+                "key": "first_battle",
+                "value": "lost"
+              },
+              {
+                "do": "heal"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_battle",
+                "text": "새롬과 첫 승부를 겨뤘다. 졌지만 길동무와 끝까지 함께 싸웠다."
+              },
+              {
+                "do": "dialogue",
+                "id": "pro_saerom_lost",
+                "delay": 60
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "request",
+          "goal": "다솜 박사님께 돌아가 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              179.5,
+              71,
+              1110.5
+            ]
+          },
+          "talk": {
+            "hprof": "pro_prof_request"
+          },
+          "on": {
+            "depart": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "pro_depart",
+                "text": "박사님께 여행 수첩 견본을 받았다. 은솔숲 관리소의 나루 씨에게 전해 드려야 한다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        }
+      ],
+      "complete": []
+    },
+    {
+      "id": "c1",
+      "name": "1장 · 뽑힌 표지판",
+      "need_badges": 0,
+      "skip_badges": 2,
+      "recap": [
+        "솔숲시티에서 표지판이 사라졌다는 이야기를 듣고",
+        "은솔숲 관리소의 나루에게 수첩 견본을 전했다.",
+        "2번 도로에서 고요단 단원들과 겨뤄 표지판을 되찾고,",
+        "돌담 체육관에서 첫 배지를 얻었다."
+      ],
+      "skipped": [
+        {
+          "do": "money",
+          "amount": 1000
+        },
+        {
+          "do": "give",
+          "item": "cobblemon:super_potion",
+          "count": 3
+        }
+      ],
+      "steps": [
+        {
+          "id": "to_solsup",
+          "goal": "1번 도로를 지나 솔숲시티로 가 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              192.5,
+              71,
+              865.5
+            ]
+          },
+          "auto": {
+            "arrive": 45
+          },
+          "on": {
+            "arrive": [
+              {
+                "do": "sound",
+                "id": "minecraft:block.note_block.bell",
+                "volume": 0.6,
+                "pitch": 1.2
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "police",
+          "goal": "솔숲 파출소가 소란스럽다. 경찰관에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              192.5,
+              71,
+              865.5
+            ]
+          },
+          "talk": {
+            "police": "c1_police"
+          },
+          "on": {
+            "accept": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "naru",
+          "goal": "은솔숲 관리소의 나루를 찾아가자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              277.5,
+              71,
+              797.5
+            ]
+          },
+          "talk": {
+            "naru": "c1_naru_meet",
+            "police": "c1_police_wait"
+          },
+          "on": {
+            "go": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c1_naru",
+                "text": "은솔숲 관리소의 나루 씨에게 수첩 견본을 전했다. 표지판을 뽑아 가는 사람들이 있다고 한다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grunts",
+          "goal": "2번 도로 풀숲에서 표지판을 숨기는 두 사람을 찾아보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              362.5,
+              71,
+              800.5
+            ]
+          },
+          "talk": {
+            "goyo1a": [
+              {
+                "when": {
+                  "var": "c1_a",
+                  "is": "won"
+                },
+                "dialogue": "c1_goyo_a_done"
+              },
+              {
+                "dialogue": "c1_goyo_a"
+              }
+            ],
+            "goyo1b": [
+              {
+                "when": {
+                  "var": "c1_b",
+                  "is": "won"
+                },
+                "dialogue": "c1_goyo_b_done"
+              },
+              {
+                "dialogue": "c1_goyo_b"
+              }
+            ],
+            "naru": "c1_naru_wait"
+          },
+          "on": {
+            "fight_a": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.goyo1a",
+                "trainer": "goyo_c1_a",
+                "win": "won_a",
+                "lose": "lost_a",
+                "delay": 10
+              }
+            ],
+            "won_a": [
+              {
+                "do": "set",
+                "key": "c1_a",
+                "value": "won"
+              },
+              {
+                "do": "dialogue",
+                "id": "c1_goyo_a_won",
+                "delay": 60
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c1_b",
+                  "is": "won"
+                }
+              }
+            ],
+            "lost_a": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c1_goyo_lost",
+                "delay": 60
+              }
+            ],
+            "fight_b": [
+              {
+                "do": "battle",
+                "tag": "cbv.q.goyo1b",
+                "trainer": "goyo_c1_b",
+                "win": "won_b",
+                "lose": "lost_b",
+                "delay": 10
+              }
+            ],
+            "won_b": [
+              {
+                "do": "set",
+                "key": "c1_b",
+                "value": "won"
+              },
+              {
+                "do": "dialogue",
+                "id": "c1_goyo_b_won",
+                "delay": 60
+              },
+              {
+                "do": "next",
+                "when": {
+                  "var": "c1_a",
+                  "is": "won"
+                }
+              }
+            ],
+            "lost_b": [
+              {
+                "do": "heal"
+              },
+              {
+                "do": "dialogue",
+                "id": "c1_goyo_lost",
+                "delay": 60
+              }
+            ]
+          }
+        },
+        {
+          "id": "return",
+          "goal": "되찾은 표지판을 나루에게 가져가자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              277.5,
+              71,
+              797.5
+            ]
+          },
+          "talk": {
+            "naru": "c1_naru_return"
+          },
+          "on": {
+            "thanks": [
+              {
+                "do": "money",
+                "amount": 1000
+              },
+              {
+                "do": "give",
+                "item": "cobblemon:super_potion",
+                "count": 3
+              },
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c1_signs",
+                "text": "2번 도로에서 뽑힌 표지판을 되찾았다. 길은 누군가 돌봐야 길이었다."
+              },
+              {
+                "do": "sound",
+                "id": "minecraft:entity.experience_orb.pickup",
+                "volume": 0.7,
+                "pitch": 1.0
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gym",
+          "goal": "은솔숲을 지나 돌담시티 체육관에 도전하자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              604.5,
+              71,
+              797.5
+            ]
+          },
+          "auto": {
+            "badges": 1
+          },
+          "talk": {
+            "naru": "c1_naru_gym"
+          },
+          "on": {
+            "badges": [
+              {
+                "do": "next"
+              }
+            ]
+          }
+        },
+        {
+          "id": "after_gym",
+          "goal": "돌담 체육관 안내원에게 말을 걸어 보자",
+          "at": {
+            "dim": "cbv:hanul",
+            "pos": [
+              604.5,
+              71,
+              797.5
+            ]
+          },
+          "talk": {
+            "g1guide": "c1_guide"
+          },
+          "on": {
+            "heard": [
+              {
+                "do": "journal",
+                "type": "story",
+                "key": "c1_end",
+                "text": "돌담 체육관에서 첫 배지를 얻었다. 석담 관장님이 3번 도로의 개울 다리를 걱정하고 있었다."
+              },
+              {
+                "do": "next"
+              }
+            ]
+          }
+        }
+      ],
+      "complete": []
+    }
+  ],
+  "dialogues": {
+    "_설명": "코블몬 대화창 형식 그대로예요. 선택이나 끝맺음에서 q.player.run_command('cbvq 사건이름') 을 부르면 그 단계의 on.사건이름 동작이 실행돼요.",
+    "pro_prof_intro": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "hello",
+          "speaker": "prof",
+          "lines": [
+            {
+              "type": "expression",
+              "expression": "'어서 와, ' + q.player.username + '! 한울지방에 온 걸 환영해.'"
+            },
+            "나는 다솜이야. 이 새벽마을 연구소에서 포켓몬과 사람이 함께 걷는 길을 연구하고 있단다."
+          ],
+          "input": "q.dialogue.set_page('road');"
+        },
+        {
+          "id": "road",
+          "speaker": "prof",
+          "lines": [
+            "한울은 길로 이어진 땅이야. 마을과 마을이, 사람과 포켓몬이 길 위에서 만나지.",
+            "그래서 만든 게 여행 수첩이야. 네가 걸은 길을 수첩이 대신 기억해 줄 거야."
+          ],
+          "input": "q.dialogue.set_page('ask');"
+        },
+        {
+          "id": "ask",
+          "speaker": "prof",
+          "lines": [
+            "출발하기 전에 하나만 물어볼게. 여행에서 뭐가 제일 기대되니?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "포켓몬을 만나는 것",
+                "value": "pokemon",
+                "action": [
+                  "q.player.run_command('cbvq hope_pokemon');",
+                  "q.dialogue.set_page('a_pokemon');"
+                ]
+              },
+              {
+                "text": "처음 보는 풍경",
+                "value": "scenery",
+                "action": [
+                  "q.player.run_command('cbvq hope_scenery');",
+                  "q.dialogue.set_page('a_scenery');"
+                ]
+              },
+              {
+                "text": "길에서 만날 사람들",
+                "value": "people",
+                "action": [
+                  "q.player.run_command('cbvq hope_people');",
+                  "q.dialogue.set_page('a_people');"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "a_pokemon",
+          "speaker": "prof",
+          "lines": [
+            "좋아하는 마음이 제일 큰 힘이지. 풀숲이 살랑이면 꼭 멈춰 서 보렴."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_scenery",
+          "speaker": "prof",
+          "lines": [
+            "그럼 눈을 크게 뜨고 다니렴. 한울에는 걸음을 멈추게 하는 풍경이 많단다."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_people",
+          "speaker": "prof",
+          "lines": [
+            "좋은 마음이야. 길 위에서 만난 사람은 오래 기억에 남거든."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "partner",
+          "speaker": "prof",
+          "lines": [
+            "자, 이제 너와 함께 걸을 길동무를 만날 차례야.",
+            "이 몬스터볼 안에서 어떤 아이가 너를 기다리고 있을지는 나도 몰라. 그래서 더 설레지 않니?"
+          ],
+          "input": "q.dialogue.set_page('open');"
+        },
+        {
+          "id": "open",
+          "speaker": "prof",
+          "lines": [
+            "열어 보렴. 너희 둘의 첫 만남이야."
+          ],
+          "input": [
+            "q.player.run_command('cbvq meet');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "pro_prof_intro_has": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "hello",
+          "speaker": "prof",
+          "lines": [
+            {
+              "type": "expression",
+              "expression": "'어서 와, ' + q.player.username + '! 한울지방에 온 걸 환영해.'"
+            },
+            "나는 다솜이야. 이 새벽마을 연구소에서 포켓몬과 사람이 함께 걷는 길을 연구하고 있단다."
+          ],
+          "input": "q.dialogue.set_page('road');"
+        },
+        {
+          "id": "road",
+          "speaker": "prof",
+          "lines": [
+            "한울은 길로 이어진 땅이야. 마을과 마을이, 사람과 포켓몬이 길 위에서 만나지.",
+            "그래서 만든 게 여행 수첩이야. 네가 걸은 길을 수첩이 대신 기억해 줄 거야."
+          ],
+          "input": "q.dialogue.set_page('ask');"
+        },
+        {
+          "id": "ask",
+          "speaker": "prof",
+          "lines": [
+            "출발하기 전에 하나만 물어볼게. 여행에서 뭐가 제일 기대되니?"
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "포켓몬을 만나는 것",
+                "value": "pokemon",
+                "action": [
+                  "q.player.run_command('cbvq hope_pokemon');",
+                  "q.dialogue.set_page('a_pokemon');"
+                ]
+              },
+              {
+                "text": "처음 보는 풍경",
+                "value": "scenery",
+                "action": [
+                  "q.player.run_command('cbvq hope_scenery');",
+                  "q.dialogue.set_page('a_scenery');"
+                ]
+              },
+              {
+                "text": "길에서 만날 사람들",
+                "value": "people",
+                "action": [
+                  "q.player.run_command('cbvq hope_people');",
+                  "q.dialogue.set_page('a_people');"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "a_pokemon",
+          "speaker": "prof",
+          "lines": [
+            "좋아하는 마음이 제일 큰 힘이지. 풀숲이 살랑이면 꼭 멈춰 서 보렴."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_scenery",
+          "speaker": "prof",
+          "lines": [
+            "그럼 눈을 크게 뜨고 다니렴. 한울에는 걸음을 멈추게 하는 풍경이 많단다."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "a_people",
+          "speaker": "prof",
+          "lines": [
+            "좋은 마음이야. 길 위에서 만난 사람은 오래 기억에 남거든."
+          ],
+          "input": "q.dialogue.set_page('partner');"
+        },
+        {
+          "id": "partner",
+          "speaker": "prof",
+          "lines": [
+            "네 곁에는 벌써 든든한 길동무가 있구나.",
+            "그 아이와 함께라면 어떤 길도 걱정 없겠어. 자, 여행 준비물을 챙겨 주마."
+          ],
+          "input": [
+            "q.player.run_command('cbvq meet');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "pro_saerom_enter": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "in",
+          "speaker": "saerom",
+          "lines": [
+            "박사님! 저도 오늘 출발해요!",
+            "어, 너도 오늘 길동무를 만났구나? 나는 새롬이야. 반가워!"
+          ],
+          "input": "q.dialogue.set_page('dare');"
+        },
+        {
+          "id": "dare",
+          "speaker": "saerom",
+          "lines": [
+            "나도 방금 내 길동무를 만났거든. 우리, 누가 더 호흡이 잘 맞는지 겨뤄 보지 않을래?",
+            "준비되면 나한테 말을 걸어 줘!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_saerom_battle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "ask",
+          "speaker": "saerom",
+          "lines": [
+            "준비됐어? 져도 괜찮아. 처음은 누구나 서툴잖아."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "좋아, 해 보자!",
+                "value": "yes",
+                "action": [
+                  "q.player.run_command('cbvq battle');",
+                  "q.dialogue.close();"
+                ]
+              },
+              {
+                "text": "잠깐만, 준비할게",
+                "value": "no",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pro_saerom_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "우와, 졌다! 너희는 벌써 호흡이 잘 맞는구나."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "나도 더 강해질 거야. 길에서 다시 만나면 또 겨루자!",
+            "아, 박사님이 너를 찾으시는 것 같아."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_saerom_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "이겼다! 그래도 너희, 처음인데 정말 잘 싸웠어."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "saerom",
+          "lines": [
+            "길에서 다시 만나면 또 겨루자. 그때는 서로 더 강해져 있겠지?",
+            "아, 박사님이 너를 찾으시는 것 같아."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_saerom_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "saerom",
+          "lines": [
+            "나도 곧 출발할 거야. 길에서 만나면 꼭 아는 척해 줘!"
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_prof_wait": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "prof",
+          "lines": [
+            "새롬이가 너와 겨뤄 보고 싶어 하는구나. 첫 승부는 이기고 지는 것보다 함께 해 보는 게 중요하단다."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "pro_prof_request": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "heal",
+          "speaker": "prof",
+          "lines": [
+            "둘 다 멋진 첫 승부였어. 자, 포켓몬들은 내가 쉬게 해 주마."
+          ],
+          "input": "q.dialogue.set_page('ask');"
+        },
+        {
+          "id": "ask",
+          "speaker": "prof",
+          "lines": [
+            "그리고 부탁이 하나 있단다. 이 여행 수첩 견본을 은솔숲 관리소의 나루에게 전해 주겠니?",
+            "1번 도로를 지나 솔숲시티 동쪽으로 나가면 은솔숲이 나온단다."
+          ],
+          "input": "q.dialogue.set_page('rumor');"
+        },
+        {
+          "id": "rumor",
+          "speaker": "prof",
+          "lines": [
+            "요즘 숲 쪽 길에서 표지판이 자꾸 사라진다는 이야기가 들려.",
+            "가는 길에 이상한 점이 보이면 나루에게 알려 주렴."
+          ],
+          "input": "q.dialogue.set_page('bye');"
+        },
+        {
+          "id": "bye",
+          "speaker": "prof",
+          "lines": [
+            {
+              "type": "expression",
+              "expression": "'길은 걷는 사람이 있어야 이어진단다. 잘 다녀오렴, ' + q.player.username + '!'"
+            }
+          ],
+          "input": [
+            "q.player.run_command('cbvq depart');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "prof_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "prof",
+          "lines": [
+            "길은 걷는 사람이 있어야 이어진단다. 수첩에 좋은 기록이 많이 쌓이길 바랄게."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "prof_late_starter": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "prof",
+          "lines": [
+            "어라, 아직 길동무가 없구나. 이 몬스터볼을 받으렴.",
+            "어떤 아이가 너를 기다리고 있을지는 나도 모른단다."
+          ],
+          "input": [
+            "q.player.run_command('cbvq late_meet');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c1_police": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "police",
+          "lines": [
+            "아, 여행자구나! 마침 잘 왔다.",
+            "혹시 오는 길에 2번 도로 표지판을 못 봤니?"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "police",
+          "lines": [
+            "밤사이에 표지판이 뽑혀서 사라졌단다. 길을 잃고 되돌아온 여행자가 벌써 셋이야."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "누가 그런 걸까요?",
+                "value": "who",
+                "action": [
+                  "q.dialogue.set_page('who');"
+                ]
+              },
+              {
+                "text": "제가 찾아볼게요",
+                "value": "help",
+                "action": [
+                  "q.dialogue.set_page('ask');"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "who",
+          "speaker": "police",
+          "lines": [
+            "그걸 모르겠단다. 표지판은 무겁기만 하고 팔 데도 없는데 말이야.",
+            "그래서 더 이상한 일이지."
+          ],
+          "input": "q.dialogue.set_page('ask');"
+        },
+        {
+          "id": "ask",
+          "speaker": "police",
+          "lines": [
+            "은솔숲 관리소의 나루가 숲길을 살피고 있을 거야.",
+            "동쪽 2번 도로 들머리에 관리소가 있으니, 가는 길에 이 이야기를 전해 주겠니?"
+          ],
+          "input": [
+            "q.player.run_command('cbvq accept');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c1_police_wait": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "police",
+          "lines": [
+            "관리소는 시티 동쪽이야. 나루에게 안부도 전해 주렴."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_naru_meet": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "naru",
+          "lines": [
+            "어서 오세요, 은솔숲 관리소예요. 저는 레인저 나루예요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "naru",
+          "lines": [
+            "어, 그건 다솜 박사님의 여행 수첩 견본이네요! 기다리고 있었어요. 여기까지 가져다줘서 고마워요."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "naru",
+          "lines": [
+            "표지판 이야기도 들었군요. 네, 오늘 아침에도 두 개가 없어졌어요.",
+            "뽑힌 자리 근처에서 회색 옷을 입은 사람들을 봤다는 여행자가 있었어요."
+          ],
+          "input": "q.dialogue.set_page('d');"
+        },
+        {
+          "id": "d",
+          "speaker": "naru",
+          "lines": [
+            "저는 관리소를 비울 수가 없어서요. 2번 도로 풀숲 쪽을 살펴봐 줄래요?",
+            "위험해 보이면 바로 돌아와요. 약속이에요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq go');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c1_naru_wait": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "naru",
+          "lines": [
+            "2번 도로는 관리소 동쪽으로 쭉 이어져요. 길에서 조금 벗어난 풀숲을 잘 살펴봐요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_goyo_a": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쉿. 조용히 해. 풀이 자라는 소리 안 들려?"
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "표지판? 그런 게 서 있으니까 사람들이 몰려와서 숲이 시끄러워지는 거야."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "표지판을 돌려주세요",
+                "value": "fight",
+                "action": [
+                  "q.dialogue.set_page('c');"
+                ]
+              },
+              {
+                "text": "(조용히 물러난다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "c",
+          "speaker": "goyo",
+          "lines": [
+            "싫다면? 우리 고요단은 길을 지운다. 방해하지 마!"
+          ],
+          "input": [
+            "q.player.run_command('cbvq fight_a');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c1_goyo_a_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "졌다. 알았어, 표지판은 저쪽 풀숲에 있어. 가져가."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "하지만 기억해 둬. 길을 지우면 숲이 돌아와."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_goyo_a_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "표지판은 돌려줬잖아. 이제 좀 조용히 있게 해 줘."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_goyo_b": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "누구야? 아, 꼬마 여행자네."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "이 표지판? 주운 거야. 길 같은 건 없는 편이 숲한테 좋거든."
+          ],
+          "input": {
+            "type": "option",
+            "vertical": true,
+            "options": [
+              {
+                "text": "그건 모두의 표지판이에요",
+                "value": "fight",
+                "action": [
+                  "q.dialogue.set_page('c');"
+                ]
+              },
+              {
+                "text": "(조용히 물러난다)",
+                "value": "leave",
+                "action": [
+                  "q.dialogue.close();"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "c",
+          "speaker": "goyo",
+          "lines": [
+            "모두의 것이라. 그럼 숲은 누구 거지? 말로는 안 되겠네!"
+          ],
+          "input": [
+            "q.player.run_command('cbvq fight_b');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c1_goyo_b_won": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "쳇, 꼬마인 줄 알고 얕봤네."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "goyo",
+          "lines": [
+            "표지판은 두고 갈게. 대장이 들으면 실망하겠지만."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_goyo_b_done": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "또 너야? 오늘은 그냥 풀 구경만 하는 거야. 정말이야."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_goyo_lost": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "거봐. 다치기 전에 조용히 돌아가."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_goyo_idle": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "goyo",
+          "lines": [
+            "조용히 좀 해 줄래? 풀이 자라는 소리를 듣는 중이야."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_naru_return": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "naru",
+          "lines": [
+            "표지판을 둘 다 찾았어요? 정말 고마워요! 이제 여행자들이 길을 잃지 않겠어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "naru",
+          "lines": [
+            "'길을 지우면 숲이 돌아온다.' 그 사람들이 정말 그렇게 말했어요?",
+            "그 말, 어디선가 들어 본 것 같은데. 아니에요, 제가 더 알아볼게요."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "naru",
+          "lines": [
+            "표지판은 제가 다시 세울게요. 솔숲 버스 정류장 노선표에도 은솔숲 방면을 다시 붙여 둘 거예요."
+          ],
+          "input": "q.dialogue.set_page('d');"
+        },
+        {
+          "id": "d",
+          "speaker": "naru",
+          "lines": [
+            "이건 고마움의 표시예요. 숲을 지나면 돌담시티가 나와요.",
+            "관장 석담 씨는 무뚝뚝해도 길을 아끼는 분이니, 꼭 도전해 봐요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq thanks');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    },
+    "c1_naru_gym": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "naru",
+          "lines": [
+            "돌담시티는 은솔숲을 지나 동쪽 끝이에요. 숲에서는 표지판을 따라가요. 이제 제자리에 있으니까요."
+          ],
+          "input": "q.dialogue.close();"
+        }
+      ]
+    },
+    "c1_guide": {
+      "escapeAction": "q.dialogue.close();",
+      "speakers": {
+        "prof": {
+          "name": "다솜 박사"
+        },
+        "saerom": {
+          "name": "새롬"
+        },
+        "police": {
+          "name": "솔숲 경찰관"
+        },
+        "naru": {
+          "name": "레인저 나루"
+        },
+        "goyo": {
+          "name": "고요단 단원"
+        },
+        "guide": {
+          "name": "체육관 안내원"
+        },
+        "player": {
+          "name": {
+            "expression": "q.player.username",
+            "type": "expression"
+          }
+        }
+      },
+      "pages": [
+        {
+          "id": "a",
+          "speaker": "guide",
+          "lines": [
+            "첫 배지를 땄군요, 축하해요! 아, 관장님이 전해 달라고 하신 말이 있어요."
+          ],
+          "input": "q.dialogue.set_page('b');"
+        },
+        {
+          "id": "b",
+          "speaker": "guide",
+          "lines": [
+            "'3번 도로 개울 다리가 물에 잠겼다더라. 길을 아끼는 여행자라면 가서 봐 주면 좋겠다.'",
+            "관장님 말투 그대로예요."
+          ],
+          "input": "q.dialogue.set_page('c');"
+        },
+        {
+          "id": "c",
+          "speaker": "guide",
+          "lines": [
+            "3번 도로는 물보라시티로 가는 길이에요. 조심해서 다녀오세요."
+          ],
+          "input": [
+            "q.player.run_command('cbvq heard');",
+            "q.dialogue.close();"
+          ]
+        }
+      ]
+    }
+  }
+}
