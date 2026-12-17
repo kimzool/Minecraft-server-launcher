@@ -1,0 +1,17 @@
+{
+  "_설명": "고르기 화면. 채팅 [버튼]으로 /trigger 를 치던 선택을 상자 화면으로 바꿔요. 함수에서 'cbvchoice open <이름> @s' 로 엽니다. 버튼의 action 은 menu.json 과 같아요 (score, function, command, choice, close 등). show_if 로 조건(점수 범위, 태그)을 걸 수 있고, 안 맞으면 회색으로 보이거나(hide_locked: true 면 숨김) 눌리지 않아요. 고친 뒤 /cbvcore reload",
+  "_예시": {
+    "bus_example": {
+      "title": "§6§l버스 정류장 §r§8· §0행선지",
+      "rows": 3,
+      "info": { "slot": 4, "item": "minecraft:minecart", "name": "뱃고동항 정류장", "color": "gold", "lore": ["가는 곳을 고르세요"] },
+      "options": [
+        { "slot": 13, "item": "minecraft:sea_lantern", "name": "네온시티", "color": "aqua", "lore": ["네온시티 정류장으로 가요"], "hint": "▶ 클릭해서 타기",
+          "action": { "type": "score", "objective": "cbv.bus", "value": 2 },
+          "show_if": { "objective": "cbv.badges", "min": 3 }, "locked_lore": ["배지 3개를 모은 뒤에 갈 수 있어요"] }
+      ],
+      "close_slot": 22
+    }
+  },
+  "choices": {}
+}
