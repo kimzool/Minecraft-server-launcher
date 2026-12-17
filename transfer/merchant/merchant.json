@@ -1,0 +1,285 @@
+{
+ "_설명": "떠돌이 상인 설정. mode: fixed 면 fixed_spot 자리에만, rotate 면 매일 rollover_hour 시(timezone 기준)에 spots 를 한 바퀴씩 돌아요. entity: 세울 개체의 SNBT (id 필수). slots: 그날 1종씩 나오는 칸 (price 는 칸 공통 값, items 안에 {item, price} 로 따로 줄 수 있음, discount 는 값에 곱하는 비율, limit 는 한 사람이 하루에 살 수 있는 개수). always: 늘 파는 물건. rumor: 여행 수첩 첫 화면에 오늘 자리를 알려 줘요. 고친 뒤 /cbvcore reload.",
+ "enabled": true,
+ "name": "보따리",
+ "region": "hanul",
+ "timezone": "Asia/Seoul",
+ "rollover_hour": 6,
+ "mode": "fixed",
+ "fixed_spot": "deulnyeok",
+ "rumor": false,
+ "spawn_radius": 48,
+ "seed": 20261217,
+ "badge_objective": "cbv.badges",
+ "entity": "여기에 들녘 보따리(cbv:h_dn_bo)를 세울 때 쓰던 SNBT 를 넣어 주세요. 예: {id:\"cobblemon:npc\", ...}",
+ "no_ai": true,
+ "spots": [
+  {
+   "id": "saebyeok",
+   "name": "새벽마을 해오름 광장",
+   "place": "새벽마을",
+   "dim": "cbv:hanul",
+   "pos": [
+    200,
+    71,
+    1117
+   ],
+   "yaw": 0,
+   "need_badges": 0,
+   "greet": [
+    "새벽마을은 공기가 달아. 여행은 늘 여기서 시작되지.",
+    "해 뜨는 걸 보면서 짐을 풀었어. 구경하고 가."
+   ]
+  },
+  {
+   "id": "solsup",
+   "name": "솔숲마을 소나무 광장",
+   "place": "솔숲마을",
+   "dim": "cbv:hanul",
+   "pos": [
+    204,
+    71,
+    794
+   ],
+   "yaw": 180,
+   "need_badges": 0,
+   "greet": [
+    "솔향기 맡으면서 장사하니 좋네. 뭐 필요한 거 있어?",
+    "숲길은 걸을 만했어? 오늘 물건 좋아."
+   ]
+  },
+  {
+   "id": "doldam",
+   "name": "돌담시티 돌탑 광장",
+   "place": "돌담시티",
+   "dim": "cbv:hanul",
+   "pos": [
+    560,
+    71,
+    805
+   ],
+   "yaw": 0,
+   "need_badges": 0,
+   "greet": [
+    "돌탑 옆이 명당이야. 지나가는 사람이 다 보고 가거든.",
+    "돌담 사람들은 흥정이 세. 너는 살살 해 줘."
+   ]
+  },
+  {
+   "id": "mulbora",
+   "name": "물보라시티 광장",
+   "place": "물보라시티",
+   "dim": "cbv:hanul",
+   "pos": [
+    954,
+    71,
+    836
+   ],
+   "yaw": 0,
+   "need_badges": 0,
+   "greet": [
+    "물소리 들으면서 쉬는 중이야. 보따리는 열려 있어.",
+    "물보라 바람에 짐이 다 젖을 뻔했네. 얼른 골라."
+   ]
+  },
+  {
+   "id": "batgodong",
+   "name": "뱃고동항 버스 정류장 앞",
+   "place": "뱃고동항",
+   "dim": "cbv:hanul",
+   "pos": [
+    1497,
+    71,
+    843
+   ],
+   "yaw": 0,
+   "need_badges": 0,
+   "greet": [
+    "배 들어오는 날엔 물건이 좋아. 오늘이 그날이야.",
+    "뱃고동 소리 들리지? 항구 장사는 타이밍이야."
+   ]
+  },
+  {
+   "id": "neon",
+   "name": "네온시티 꽃길 옆",
+   "place": "네온시티",
+   "dim": "cbv:hanul",
+   "pos": [
+    1464,
+    72,
+    355
+   ],
+   "yaw": 90,
+   "need_badges": 0,
+   "greet": [
+    "네온 불빛 아래선 뭐든 좋아 보이지. 물건은 진짜 좋은 거야.",
+    "도시는 눈이 바빠. 그래도 내 보따리는 한번 봐."
+   ]
+  },
+  {
+   "id": "deulnyeok",
+   "name": "들녘시티 장터 광장",
+   "place": "들녘시티",
+   "dim": "cbv:hanul",
+   "pos": [
+    1032,
+    72,
+    405
+   ],
+   "yaw": -90,
+   "need_badges": 4,
+   "greet": [
+    "들녘 장터는 내 단골 자리야. 어서 와.",
+    "장날 냄새 좋지? 오늘 보따리 구경해."
+   ]
+  }
+ ],
+ "slots": [
+  {
+   "id": "ball",
+   "name": "오늘의 특수 볼",
+   "price": 5000,
+   "limit": 5,
+   "items": [
+    "cobblemon:quick_ball",
+    "cobblemon:dusk_ball",
+    "cobblemon:timer_ball",
+    "cobblemon:net_ball",
+    "cobblemon:nest_ball",
+    "cobblemon:dive_ball",
+    "cobblemon:heal_ball",
+    "cobblemon:luxury_ball",
+    "cobblemon:repeat_ball",
+    "cobblemon:level_ball",
+    "cobblemon:lure_ball",
+    "cobblemon:moon_ball",
+    "cobblemon:friend_ball",
+    "cobblemon:love_ball",
+    "cobblemon:fast_ball",
+    "cobblemon:heavy_ball"
+   ]
+  },
+  {
+   "id": "mint",
+   "name": "오늘의 박하",
+   "price": 20000,
+   "limit": 1,
+   "items": [
+    "cobblemon:adamant_mint",
+    "cobblemon:bold_mint",
+    "cobblemon:brave_mint",
+    "cobblemon:calm_mint",
+    "cobblemon:careful_mint",
+    "cobblemon:gentle_mint",
+    "cobblemon:hasty_mint",
+    "cobblemon:impish_mint",
+    "cobblemon:jolly_mint",
+    "cobblemon:lax_mint",
+    "cobblemon:lonely_mint",
+    "cobblemon:mild_mint",
+    "cobblemon:modest_mint",
+    "cobblemon:naive_mint",
+    "cobblemon:naughty_mint",
+    "cobblemon:quiet_mint",
+    "cobblemon:rash_mint",
+    "cobblemon:relaxed_mint",
+    "cobblemon:sassy_mint",
+    "cobblemon:serious_mint",
+    "cobblemon:timid_mint"
+   ]
+  },
+  {
+   "id": "evo",
+   "name": "오늘의 진화 도구",
+   "price": 30000,
+   "limit": 1,
+   "items": [
+    "cobblemon:protector",
+    "cobblemon:upgrade",
+    "cobblemon:dubious_disc",
+    "cobblemon:reaper_cloth",
+    "cobblemon:kings_rock",
+    "cobblemon:razor_claw",
+    "cobblemon:razor_fang"
+   ]
+  },
+  {
+   "id": "sale",
+   "name": "오늘의 떨이 (30% 할인)",
+   "discount": 0.7,
+   "limit": 3,
+   "items": [
+    {
+     "item": "cobblemon:great_ball",
+     "price": 6000
+    },
+    {
+     "item": "cobblemon:ultra_ball",
+     "price": 8000
+    },
+    {
+     "item": "cobblemon:super_potion",
+     "price": 7000
+    },
+    {
+     "item": "cobblemon:hyper_potion",
+     "price": 12000
+    },
+    {
+     "item": "cobblemon:full_heal",
+     "price": 4000
+    },
+    {
+     "item": "cobblemon:revive",
+     "price": 20000
+    },
+    {
+     "item": "cobblemon:exp_candy_s",
+     "price": 4000
+    },
+    {
+     "item": "cobblemon:exp_candy_m",
+     "price": 15000
+    },
+    {
+     "item": "cobblemon:oran_berry",
+     "price": 1000
+    },
+    {
+     "item": "cobblemon:sitrus_berry",
+     "price": 3000
+    },
+    {
+     "item": "cobblemon:lum_berry",
+     "price": 5000
+    }
+   ]
+  }
+ ],
+ "always": [
+  {
+   "item": "minecraft:spyglass",
+   "price": 4000
+  },
+  {
+   "item": "minecraft:compass",
+   "price": 2000
+  },
+  {
+   "item": "minecraft:lantern",
+   "price": 1200
+  }
+ ],
+ "texts": {
+  "greet": "어서 와. 오늘 보따리엔 이런 게 들었어.",
+  "limit": "그건 오늘 팔 만큼 다 팔았어. 내일 또 와.",
+  "poor": "돈이 모자라네. {price} 있어야 해.",
+  "sold_out": "그건 어제 물건이야. 보따리를 다시 열어 봐.",
+  "no_money_mod": "지금은 돈을 받을 수가 없네. 관리자에게 알려 줘.",
+  "journal_first": "떠돌이 상인 보따리를 {place}에서 처음 만났다.",
+  "journal_spot": "{place}에서 보따리의 짐을 구경했다.",
+  "journal_buy": "보따리와 첫 거래를 했다. 산 물건은 {pokemon}.",
+  "reunion_tag": "cbv.q.bo",
+  "journal_reunion": "{place}에서 보따리를 다시 만났다. 길은 정말 이어져 있었다."
+ }
+}
