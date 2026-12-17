@@ -8,7 +8,7 @@ def page(id, speaker, lines, nxt=None, inp=None):
     return p
 def ev(e, then="q.dialogue.close();"): return ["q.player.run_command('cbvq %s');" % e, then]
 def expr(s): return {"type": "expression", "expression": s}
-speakers = {"prof": sp("다솜 박사"), "saerom": sp("새롬"), "police": sp("솔숲 경찰관"), "naru": sp("레인저 나루"), "goyo": sp("고요단 단원"), "guide": sp("체육관 안내원"), "gate": sp("관리소 직원"), "maru": sp("마루"), "kid": sp("광장의 꼬마"), "scare": sp("허수아비 지기"), "grandpa": sp("약방 할아버지"), "farmer": sp("들녘 농부"), "toll": sp("요금소 직원"), "danbi": sp("야시장 상인 단비"), "hangyeol": sp("한결"), "police4": sp("네온 경찰관"), "keeper": sp("등대지기"), "keeper2": sp("곶 등대지기"), "ara": sp("아라"), "player": {"name": NAME}}
+speakers = {"prof": sp("다솜 박사"), "saerom": sp("새롬"), "police": sp("솔숲 경찰관"), "naru": sp("레인저 나루"), "goyo": sp("고요단 단원"), "guide": sp("체육관 안내원"), "gate": sp("관리소 직원"), "maru": sp("마루"), "kid": sp("광장의 꼬마"), "daon": sp("게이트 직원 다온"), "eunha": sp("전망대 안내원 은하"), "scare": sp("허수아비 지기"), "grandpa": sp("약방 할아버지"), "farmer": sp("들녘 농부"), "toll": sp("요금소 직원"), "danbi": sp("야시장 상인 단비"), "hangyeol": sp("한결"), "police4": sp("네온 경찰관"), "keeper": sp("등대지기"), "keeper2": sp("곶 등대지기"), "ara": sp("아라"), "player": {"name": NAME}}
 ESC = "q.dialogue.close();"
 
 def intro(has):
@@ -586,7 +586,7 @@ dialogues.update({
         page("b", "farmer", ["이건 들녘 농부들이 모은 걸세. 체육관의 가시 관장한테도 가 보게. 무뚝뚝해도 들녘 일이라면 귀를 기울이는 사람이야."], inp=ev("c5_thanks"))),
     "c5_guide": dlg(
         page("a", "guide", ["다섯 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
-        page("b", "guide", ["'허수아비 일은 들었다. 길을 잇는 쪽이 꼭 옳은지는, 더 걸어 보고 답해라.'", "'다음 길은 아직 닦는 중이다. 길이 열리면 그때 다시 보자.'"], "c"),
+        page("b", "guide", ["'허수아비 일은 들었다. 길을 잇는 쪽이 꼭 옳은지는, 더 걸어 보고 답해라.'", "'북쪽 본사 보안 게이트에 방문 등록을 해 뒀다. 하늘타워에서 별이나 보고 와라.'"], "c"),
         page("c", "guide", ["관장님이 저렇게 길게 말씀하신 건 처음이에요. 마음에 드셨나 봐요."], inp=ev("c5_heard"))),
 })
 NOTE_TEXTS = {"hangyeol": "허수아비 밑에서 찾은 낡은 레인저 수첩을 한결 씨에게 부쳤다. 주인에게 돌아가는 게 맞다고 생각했다.",
@@ -630,7 +630,7 @@ CH5 = {
         {"id": "gym5", "goal": "들녘 체육관에 도전하자", "at": {"dim": "cbv:hanul", "pos": [1044.5, 72, 458.5]}, "auto": {"badges": 5}, "talk": {"saerom5": "c5_saerom_after"}, "on": {"badges": [{"do": "next"}]}},
         {"id": "after_gym5", "goal": "들녘 체육관 안내원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1044.5, 72, 458.5]},
          "talk": {"g5guide": "c5_guide"},
-         "on": {"c5_heard": [{"do": "journal", "type": "story", "key": "c5_end", "text": "들녘 체육관에서 다섯 번째 배지를 얻었다. 가시 관장님은 더 걸어 보고 답하라고 했다. 다음 길은 아직 닦는 중이다."}, {"do": "next"}]}}
+         "on": {"c5_heard": [{"do": "journal", "type": "story", "key": "c5_end", "text": "들녘 체육관에서 다섯 번째 배지를 얻었다. 가시 관장님은 더 걸어 보고 답하라고 했다. 북쪽 게이트 너머가 하늘타워시티다."}, {"do": "next"}]}}
     ],
     "complete": []
 }
@@ -645,6 +645,102 @@ C5_NPCS = {
     "farmer5": {"tag": "cbv.q.farmer5"},
     "g5guide": {"tag": "cbv.q.g5guide"},
 }
+
+dialogues.update({
+    "c6_daon": dlg(page("a", "daon", ["7번 도로 끝이 하늘타워시티예요. 별을 보러 오는 분들이 많죠.", "그런데 요즘은 밤마다 타워 옥상 망원경에 검은 천이 씌워진대요. 안내원 은하 씨가 속상해하더라고요."], inp=ESC)),
+    "c6_eunha": dlg(
+        page("a", "eunha", ["어서 오세요, 하늘타워예요. 라고 반갑게 말하고 싶은데, 요즘 일이 좀 있어요."], "b"),
+        page("b", "eunha", ["밤마다 누가 옥상 망원경에 검은 천을 씌우고, 광장 별자리 등불도 가려 놓아요.", "천 귀퉁이에는 초승달 무늬가 있었고요. 별을 못 본 아이들이 울면서 돌아갔어요."], "c"),
+        page("c", "eunha", ["낮에는 검은 겉옷 입은 사람들이 서쪽 길, 동쪽 길, 체육관 앞길에서 서성여요.", "저는 타워를 비울 수가 없어요. 혹시 살펴봐 주실 수 있나요?"], inp=opts(
+            ("제가 살펴볼게요", "yes", goto("d")), ("(조금 뒤에 다시 온다)", "no", [ESC]))),
+        page("d", "eunha", ["고마워요! 조심하세요. 저는 옥상 계단을 지키고 있을게요."], inp=ev("c6_accept"))),
+    "c6_eunha_wait": dlg(page("a", "eunha", ["서쪽 길, 동쪽 길, 체육관 앞길이에요. 무리하지 마세요."], inp=ESC)),
+    "c6_eunha_roof": dlg(page("a", "eunha", ["방금 누가 옥상으로 올라갔어요! 계단은 왼쪽이에요. 조심하세요."], inp=ESC)),
+    "c6_eunha_thanks": dlg(
+        page("a", "eunha", ["망원경 덮개가 벗겨졌어요! 오늘 밤에는 아이들이 별을 볼 수 있겠어요."], "b"),
+        page("b", "eunha", ["이건 타워에서 드리는 감사 인사예요. 별하 관장님께도 꼭 들러 보세요.", "관장님은 별을 읽는 분이라, 여행자님 이야기를 벌써 알고 계실지도 몰라요."], inp=ev("c6_thanks"))),
+    "c6_eunha_done": dlg(page("a", "eunha", ["오늘 밤도 별이 잘 보이겠어요. 옥상까지는 계단이에요. 천천히 올라가면서 창밖도 보세요."], inp=ESC)),
+    "c6_goyo": dlg(
+        page("a", "goyo", ["쉿. 별은 조용한 밤에만 제대로 보여. 그런데 이 도시는 밤새 불을 켜 놓잖아."], "b"),
+        page("b", "goyo", ["그래서 가리는 거야. 불빛도, 망원경도. 다들 일찍 자면 하늘은 다시 하늘 것이 돼."], inp=opts(
+            ("별은 모두가 보는 거예요", "fight", ev("c6_fight")), ("(조용히 물러난다)", "leave", [ESC])))),
+    "c6_goyo_won": dlg(page("a", "goyo", ["졌어. 천은 치울게.", "그래도 한번 생각해 봐. 깜깜한 하늘을 마지막으로 본 게 언제야?"], inp=ESC)),
+    "c6_goyo_done": dlg(page("a", "goyo", ["치웠어, 치웠다고. 나는 그냥 해 지는 거나 볼래."], inp=ESC)),
+    "c6_goyo_lost": dlg(page("a", "goyo", ["거봐. 오늘 밤도 조용하겠네."], inp=ESC)),
+    "c6_goyo_idle": dlg(page("a", "goyo", ["쉿. 하늘 보는 중이야."], inp=ESC)),
+    "c6_ara": dlg(
+        page("a", "ara", ["세 번째네. 등대, 논, 그리고 여기."], "b"),
+        page("b", "ara", ["여기는 한울에서 하늘에 제일 가까운 곳이야. 대장은 여기서 보는 밤하늘을 제일 좋아했어.", "길이 놓이고 불이 켜지기 전에는 말이야."], "c"),
+        page("c", "ara", ["나는 그 하늘을 돌려드리고 싶을 뿐이야. 막을 거면 이번에도 실력으로 해."], inp=opts(
+            ("덮개를 벗겨 주세요", "fight", ev("c6_fight_ara")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c6_ara_won": dlg(
+        page("a", "ara", ["세 번 다 졌네. 이제는 인정할게. 너는 강해."], "b"),
+        page("b", "ara", ["하나만 알려 줄게. 대장은 바다 다리 너머에서 너를 기다릴 거야.", "그리고 대장은 네가 이미 만난 사람이야."], "c"),
+        narr("c", ["아라가 덮개를 걷어 내자 망원경 렌즈에 저녁 하늘이 비쳤다.", "첫 별 하나가 타워 위로 떠올랐다."], inp=ESC)),
+    "c6_ara_lost": dlg(page("a", "ara", ["내려가. 오늘 밤은 깜깜할 거야."], inp=ESC)),
+    "c6_ara_idle": dlg(page("a", "ara", ["조용히 해 줘. 하늘을 보는 중이야."], inp=ESC)),
+    "c6_ara_done": dlg(page("a", "ara", ["오늘은 그냥 별만 보다 갈게. 덮개는 안 건드려."], inp=ESC)),
+    "c6_guide": dlg(
+        page("a", "guide", ["여섯 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'별이 그러는데, 네 길은 바다를 건넌대. 서쪽 바다 다리 너머 불씨섬이야.'", "'다리는 아직 공사 중이니까, 열릴 때까지 별이나 실컷 보고 가.'"], inp=ev("c6_heard"))),
+})
+def c6_won(k):
+    y, z = [x for x in "abc" if x != k]
+    pr = lambda p, q: "c6_" + "".join(sorted([p, q]))
+    w = {"var": pr(y, z), "is": "won"}
+    return [{"do": "set", "key": "c6_" + k, "value": "won"},
+            {"do": "set", "key": pr(k, y), "value": "won", "when": {"var": "c6_" + y, "is": "won"}},
+            {"do": "set", "key": pr(k, z), "value": "won", "when": {"var": "c6_" + z, "is": "won"}},
+            {"do": "dialogue", "id": "c6_goyo_won", "delay": 60},
+            {"do": "set", "key": "c6_cloths", "value": "won", "when": w},
+            {"do": "journal", "type": "story", "key": "c6_cloths", "text": "하늘타워시티의 별자리 등불을 가리던 사람들을 막았다. 누군가 타워 옥상으로 올라갔다고 한다.", "when": w},
+            {"do": "next", "when": w}]
+c6_on = {"c6_lost": [{"do": "heal"}, {"do": "dialogue", "id": "c6_goyo_lost", "delay": 60}]}
+C6_SPOTS = {"a": [977.5, 72, -59.5], "b": [1100.5, 72, -93.5], "c": [1040.5, 72, -125.5]}
+for k in "abc":
+    c6_on["c6_fight_" + k] = [{"do": "battle", "tag": "cbv.q.goyo6" + k, "trainer": "goyo_c6_" + k, "win": "c6_won_" + k, "lose": "c6_lost", "delay": 10}]
+    c6_on["c6_won_" + k] = c6_won(k)
+    dialogues["c6_goyo_" + k] = json.loads(json.dumps(dialogues["c6_goyo"]).replace("cbvq c6_fight", "cbvq c6_fight_" + k))
+dialogues.pop("c6_goyo")
+C6_REWARD = [{"do": "money", "amount": 6000}, {"do": "give", "item": "cobblemon:max_potion", "count": 3}]
+TOWER1 = {"dim": "cbv:hanul", "pos": [1035.5, 80, -50.5]}
+CH6 = {
+    "id": "c6", "name": "가려진 별", "need_badges": 5, "skip_badges": 7,
+    "recap": ["별을 보는 도시 하늘타워시티에서", "별자리 등불과 망원경을 가리던 고요단 단원 셋을 막고,", "타워 옥상에서 아라와 세 번째로 겨뤄 별빛을 되찾았다.", "별하 체육관에서 여섯 번째 배지를 얻었다."],
+    "skipped": C6_REWARD,
+    "steps": [
+        {"id": "sky", "goal": "들녘 북쪽 본사 보안 게이트를 지나 7번 도로로 하늘타워시티에 가 보자", "at": {"dim": "cbv:hanul", "pos": [1040.5, 72, 61.5]},
+         "auto": {"arrive": 16}, "talk": {"daon": "c6_daon"}, "on": {"arrive": [{"do": "next"}]}},
+        {"id": "tower", "goal": "하늘타워 1층의 안내원에게 말을 걸어 보자", "at": TOWER1,
+         "talk": {"eunha": "c6_eunha"}, "on": {"c6_accept": [{"do": "journal", "type": "story", "key": "c6_tower", "text": "하늘타워의 망원경과 별자리 등불이 밤마다 검은 천에 가려진다고 한다. 은하 씨 대신 세 곳을 살펴보기로 했다."}, {"do": "next"}]}},
+        {"id": "cloths", "goal": "검은 겉옷을 입은 세 사람을 찾자 (타워 서쪽 길 · 동쪽 길 · 체육관 앞길)", "at": {"dim": "cbv:hanul", "pos": C6_SPOTS["c"]},
+         "at_any": [{"pos": C6_SPOTS[k], "when": {"var": "c6_" + k, "not": "won"}} for k in "abc"],
+         "talk": dict([("eunha", "c6_eunha_wait")] + [("goyo6" + k, [{"when": {"var": "c6_" + k, "is": "won"}, "dialogue": "c6_goyo_done"}, {"dialogue": "c6_goyo_" + k}]) for k in "abc"]),
+         "on": c6_on},
+        {"id": "roof", "goal": "하늘타워 옥상으로 올라가자", "at": {"dim": "cbv:hanul", "pos": [1040.5, 170, -51.5]},
+         "talk": {"ara6": "c6_ara", "eunha": "c6_eunha_roof"},
+         "on": {"c6_fight_ara": [{"do": "battle", "tag": "cbv.q.ara6", "trainer": "goyo_ara_c6", "win": "c6_won_ara", "lose": "c6_lost_ara", "delay": 10}],
+                "c6_won_ara": [{"do": "set", "key": "c6_ara", "value": "won"},
+                               {"do": "journal", "type": "story", "key": "c6_stars", "text": "하늘타워 옥상의 망원경 덮개가 벗겨졌다. 아라는 대장이 내가 이미 만난 사람이라고 했다."},
+                               {"do": "dialogue", "id": "c6_ara_won", "delay": 60}, {"do": "next"}],
+                "c6_lost_ara": [{"do": "heal"}, {"do": "dialogue", "id": "c6_ara_lost", "delay": 60}]}},
+        {"id": "report", "goal": "1층의 안내원 은하에게 소식을 전하자", "at": TOWER1, "talk": {"eunha": "c6_eunha_thanks"},
+         "on": {"c6_thanks": C6_REWARD + [{"do": "set", "key": "c6_done", "value": "yes"}, {"do": "sound", "id": "minecraft:entity.experience_orb.pickup", "volume": 0.7, "pitch": 1.0}, {"do": "next"}]}},
+        {"id": "gym6", "goal": "별하 체육관에 도전하자", "at": {"dim": "cbv:hanul", "pos": [1036.5, 72, -162.5]}, "auto": {"badges": 6}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym6", "goal": "별하 체육관 안내원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1036.5, 72, -162.5]},
+         "talk": {"g6guide": "c6_guide"},
+         "on": {"c6_heard": [{"do": "journal", "type": "story", "key": "c6_end", "text": "별하 체육관에서 여섯 번째 배지를 얻었다. 다음 길은 서쪽 바다 다리 너머 불씨섬이다. 다리는 아직 공사 중이다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C6_NPCS = {
+    "daon": {"tag": "cbv.q.daon"},
+    "eunha": {"tag": "cbv.q.eunha", "rules": [{"when": {"var": "c6_done", "is": "yes"}, "dialogue": "c6_eunha_done"}]},
+    "ara6": {"tag": "cbv.q.ara6", "idle": "c6_ara_idle", "rules": [{"when": {"var": "c6_ara", "is": "won"}, "dialogue": "c6_ara_done"}]},
+    "g6guide": {"tag": "cbv.q.g6guide"},
+}
+for k in "abc":
+    C6_NPCS["goyo6" + k] = {"tag": "cbv.q.goyo6" + k, "idle": "c6_goyo_idle", "rules": [{"when": {"var": "c6_" + k, "is": "won"}, "dialogue": "c6_goyo_done"}]}
 
 quest = {
     "_설명": "메인 퀘스트. 플레이어마다 따로 진행돼요. chapters 의 단계(steps)를 위에서부터 차례로 밟아요. 단계의 talk 는 '인물 → 대화'(조건별로 나누려면 [{when,dialogue}] 목록), on 은 '사건 → 동작 목록'. 동작(do): next(다음 단계), goto(step), set(key,value), starter(by,texts), give(item,count), money(amount), journal(key,text 또는 by+texts), run(command), dialogue(id), battle(tag,trainer,win,lose), title, sound, tag(add/remove), heal. 모든 동작에 when{var,is,not,has_starter,tag,not_tag} 과 delay(틱)를 붙일 수 있어요. 인물은 개체에 붙인 태그로 알아봐요. 관리자: /cbvquest status|event|advance|set|reset|dialogue. 고친 뒤 /cbvcore reload",
@@ -717,4 +813,9 @@ if "--c5" in sys.argv:
     quest["npcs"].update(C5_NPCS)
 else:
     [dialogues.pop(k) for k in list(dialogues) if k.startswith("c5_")]
+if "--c6" in sys.argv:
+    quest["chapters"].append(CH6)
+    quest["npcs"].update(C6_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c6_")]
 json.dump(quest, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=2)
