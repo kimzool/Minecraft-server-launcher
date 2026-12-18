@@ -1,5 +1,5 @@
 {
- "_설명": "titles.json 의 titles 에 더할 알비아 칭호 6개 (숨은 칭호 2개). albia_stamp5 의 키 이름(adv:태그)은 cbvcore 가 태그 스탬프를 기록하는 키와 맞는지 확인이 필요해요. 지방 전체(all) 칭호와 배지 칭호는 체육관과 나머지 시티를 만든 뒤 추가해요.",
+ "_설명": "titles.json 의 titles 에 더할 알비아 칭호 6개 (숨은 칭호 2개). albia_stamp5 의 키는 cbvcore 1.8.3 Journal.java 의 key() 대로 tag:<태그> 예요. 지방 전체(all) 칭호와 배지 칭호는 체육관과 나머지 시티를 만든 뒤 추가해요.",
  "titles": [
   {
    "id": "albia_first_step",
@@ -39,11 +39,11 @@
    "condition": {
     "type": "keys",
     "keys": [
-     "adv:cbv.stamp.albia.heatherbrook",
-     "adv:cbv.stamp.albia.millbridge",
-     "adv:cbv.stamp.albia.saltcliff",
-     "adv:cbv.stamp.albia.coppergate",
-     "adv:cbv.stamp.albia.oxwell"
+     "tag:cbv.stamp.albia.heatherbrook",
+     "tag:cbv.stamp.albia.millbridge",
+     "tag:cbv.stamp.albia.saltcliff",
+     "tag:cbv.stamp.albia.coppergate",
+     "tag:cbv.stamp.albia.oxwell"
     ]
    }
   },
