@@ -1,0 +1,137 @@
+{
+  "_설명": "메뉴 책 화면 배치. action type: score(데이터팩 trigger 점수), function, command, pc, regions, badges, menu, close, noop. 고친 뒤 /cbvcore reload",
+  "title": "§6§l김줄몬 §r§8· §0여행 메뉴",
+  "rows": 5,
+  "filler": "minecraft:black_stained_glass_pane",
+  "items": [
+    {
+      "slot": 4,
+      "item": "minecraft:nether_star",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"김줄몬 여행 메뉴\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"가고 싶은 곳을 클릭하세요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ]
+      },
+      "action": {
+        "type": "noop"
+      }
+    },
+    {
+      "slot": 11,
+      "item": "minecraft:compass",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"스폰\", \"color\": \"yellow\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"상점가·은행·포켓몬센터가 있는\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"허브 광장으로 이동해요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"▶ 클릭해서 이동\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+        ]
+      },
+      "action": {
+        "type": "score",
+        "objective": "hub",
+        "value": 1
+      }
+    },
+    {
+      "slot": 13,
+      "item": "minecraft:oak_sapling",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"야생\", \"color\": \"green\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"바이옴마다 다른 포켓몬이 사는 생존 월드\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"마지막으로 있던 곳으로 이동해요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"▶ 클릭해서 이동\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+        ]
+      },
+      "action": {
+        "type": "score",
+        "objective": "wild",
+        "value": 1
+      }
+    },
+    {
+      "slot": 15,
+      "item": "minecraft:filled_map",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"여행할 지방\", \"color\": \"aqua\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"포켓몬 여행을 떠날 지방을 골라요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"한울지방 · 알비아지방(준비 중)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"▶ 클릭해서 지방 고르기\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+        ]
+      },
+      "action": {
+        "type": "regions"
+      }
+    },
+    {
+      "slot": 21,
+      "item": "minecraft:red_bed",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"내 집\", \"color\": \"red\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"저장한 집 목록을 채팅창에 보여 줘요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"[이동]을 누르면 3초 뒤 집으로 가요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"저장: /sethome 이름\", \"color\": \"yellow\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"▶ 클릭해서 보기\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+        ]
+      },
+      "action": {
+        "type": "command",
+        "command": "homes",
+        "as_op": false
+      }
+    },
+    {
+      "slot": 23,
+      "item": "cobblemon:pc",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"PC 열기\", \"color\": \"aqua\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"어디서든 포켓몬 PC 상자를 열어요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"배틀 중·체육관 안에서는 열리지 않아요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"명령어: /pc\", \"color\": \"yellow\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"▶ 클릭해서 열기\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+        ]
+      },
+      "action": {
+        "type": "pc"
+      }
+    },
+    {
+      "slot": 32,
+      "item": "minecraft:knowledge_book",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"정보\", \"color\": \"white\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"내 배지·다음 목표·명령어 안내를\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"채팅창에 보여 줘요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"▶ 클릭해서 보기\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+        ]
+      },
+      "action": {
+        "type": "function",
+        "id": "cbv:menu/info"
+      }
+    },
+    {
+      "slot": 40,
+      "item": "minecraft:barrier",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"닫기\", \"color\": \"red\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": []
+      },
+      "action": {
+        "type": "close"
+      }
+    }
+  ]
+}

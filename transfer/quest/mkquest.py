@@ -969,6 +969,140 @@ C8_NPCS = {
 for k in "abc":
     C8_NPCS["goyo8" + k] = {"tag": "cbv.q.goyo8" + k, "idle": "c8_goyo_idle", "rules": [{"when": {"var": "c8_" + k, "is": "won"}, "dialogue": "c8_goyo_done"}]}
 
+dialogues.update({
+    "c9_saerom_a": dlg(
+        page("a", "saerom", ["왔구나! 배지 여덟 개, 진짜로 다 모았네. 나도 방금 여덟 번째를 땄어."], "b"),
+        page("b", "saerom", ["저 굴이 승리의 길이래. 그런데 안에서 검은 겉옷을 봤다는 사람이 있어. 고요단 대장이 길을 막고 있대."], "c"),
+        page("c", "saerom", ["나는 여기서 숨 좀 돌리고 따라갈게. 꼭대기 리그 정문에서 만나자.", "거기서 마지막으로 한 판 하는 거야. 약속!"], inp=ev("c9_go"))),
+    "c9_saerom_a_idle": dlg(page("a", "saerom", ["먼저 가. 정문에서 봐!"], inp=ESC)),
+    "c9_goyo": dlg(
+        page("a", "goyo", ["여기까지 왔네. 대장은 이 위 둥근 굴방에 계셔."], "b"),
+        page("b", "goyo", ["우리는 마지막까지 남은 둘이야. 그냥 보내 줄 수는 없어."], inp=opts(
+            ("지나갈게요", "fight", ev("c9_fight")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c9_goyo_won": dlg(page("a", "goyo", ["…졌다. 올라가.", "대장한테 전해 줘. 우리는 끝까지 있었다고."], inp=ESC)),
+    "c9_goyo_done": dlg(page("a", "goyo", ["호수가 조용하네. 이런 조용함이면 나도 좋아."], inp=ESC)),
+    "c9_goyo_lost": dlg(page("a", "goyo", ["돌아가. 여기는 마지막 길이야."], inp=ESC)),
+    "c9_goyo_idle": dlg(page("a", "goyo", ["쉿. 물소리 듣는 중이야."], inp=ESC)),
+    "c9_gasi": dlg(
+        page("a", "gasi", ["왔군. 약속대로 배지 여덟 개를 들고."], "b"),
+        page("b", "gasi", ["이 산길은 한모와 내가 젊을 때 닦았다. 그때는 길이 사람을 데려오는 게 좋은 일인 줄만 알았지.", "길이 넓어질수록 숲은 시끄러워지고, 포켓몬은 더 깊이 숨었다. 그래서 닫기로 했다. 내가 연 길이니 내가 닫는다."], "c"),
+        page("c", "gasi", ["너는 여덟 도시를 걸어서 여기까지 왔다. 마지막으로 묻자. 길은 왜 있어야 하지?"], inp=opts(
+            ("걷는 사람이 지키면 돼요", "walk", ev("c9_say_walk")), ("조용한 산도 같이 지킬게요", "quiet", ev("c9_say_quiet"))))),
+    "c9_gasi_fight": dlg(
+        page("a", "gasi", ["말은 들었다. 이제 그 말이 얼마나 무거운지 보자.", "고요단 대장 가시, 전력으로 간다."], inp=opts(
+            ("받아들일게요", "fight", ev("c9_fight_gasi")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c9_gasi_lost": dlg(page("a", "gasi", ["아직 가볍다. 다시 와라. 나는 여기 있다."], inp=ESC)),
+    "c9_gasi_idle": dlg(page("a", "gasi", ["…굴 안은 조용하군."], inp=ESC)),
+    "c9_gasi_won_walk": dlg(
+        page("a", "gasi", ["…졌다. 여덟 도시에서 한 번도 이기지 못했는데, 여기서도 지는군."], "b"),
+        page("b", "gasi", ["걷는 사람이 지킨다. 한모가 늘 하던 말이다. 그 녀석 말이 맞았는지도 모르겠다."], "end")),
+    "c9_gasi_won_quiet": dlg(
+        page("a", "gasi", ["…졌다. 여덟 도시에서 한 번도 이기지 못했는데, 여기서도 지는군."], "b"),
+        page("b", "gasi", ["조용한 산도 같이 지킨다고 했나. 그 말을 길을 걷는 쪽에서 듣게 될 줄은 몰랐다."], "end")),
+    "c9_end_join": dlg(
+        narr("a", ["굴 입구 쪽에서 발소리가 났다. 아라였다."], "b"),
+        page("b", "ara", ["대장. 저는 같이 길을 지키기로 했어요. 닫는 게 아니라 돌보는 쪽으로요.", "마루도 아래에서 기다려요. 같이 내려가요."], "c"),
+        page("c", "gasi", ["…그래. 고요단은 오늘로 끝이다.", "가라. 길은 열려 있다. 꼭대기에서 네 답을 끝까지 보여 줘라."], inp=ESC)),
+    "c9_end_self": dlg(
+        narr("a", ["가시는 품에서 접힌 편지 한 장을 꺼냈다. 아라의 글씨였다."], "b"),
+        page("b", "gasi", ["'스스로 정했어요. 저는 바위골에서 종을 지키며 살래요.' 라고 적혀 있더군.", "제 길을 제가 정한 거다. 나도 그래야겠지."], "c"),
+        page("c", "gasi", ["고요단은 오늘로 끝이다. 나는 한모에게 내려가 보마.", "가라. 길은 열려 있다. 꼭대기에서 네 답을 끝까지 보여 줘라."], inp=ESC)),
+    "c9_gasi_after": dlg(page("a", "gasi", ["먼저 올라가라. 나는 이 굴을 한 번 더 보고 내려가겠다."], inp=ESC)),
+    "c9_saerom_b": dlg(
+        page("a", "saerom", ["왔다! 굴에서 무슨 일이 있었는지 다 들었어. 대장을 이겼다며?"], "b"),
+        page("b", "saerom", ["새벽마을에서 처음 싸웠을 때 기억나? 그때부터 나는 계속 네 뒤를 쫓았어.", "이제 리그야. 들어가기 전에 약속대로 마지막 한 판. 봐주기 없기야!"], inp=opts(
+            ("좋아, 하자!", "fight", ev("c9_fight_saerom")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c9_saerom_won": dlg(
+        page("a", "saerom", ["아, 졌다! 그래도 이번이 제일 재미있었어."], "b"),
+        page("b", "saerom", ["먼저 들어가. 사천왕 넷에 챔피언까지 다섯 번을 쉬지 않고 이겨야 한대.", "나도 곧 따라갈 거야. 한울에서 제일 먼저 챔피언이 되는 건 양보할게!"], inp=ESC)),
+    "c9_saerom_lost": dlg(page("a", "saerom", ["이겼다! 그런데 이대로 리그에 가면 안 되지. 다시 준비해서 와, 기다릴게."], inp=ESC)),
+    "c9_saerom_b_idle": dlg(page("a", "saerom", ["여기 바람 진짜 좋다. 한울이 다 보여."], inp=ESC)),
+    "c9_saerom_b_done": dlg(page("a", "saerom", ["본관은 저쪽이야. 다섯 번 연속이래. 힘내!"], inp=ESC)),
+    "c9_guide": dlg(page("a", "guide", ["한울 포켓몬리그에 오신 것을 환영해요. 서쪽 하늘색 발판에 서면 도전이 시작돼요.", "사천왕 네 분과 챔피언까지, 중간에 쉬는 곳은 없어요. 준비는 포켓몬센터에서 해 주세요."], inp=ESC)),
+    "c9_guide_champ": dlg(
+        page("a", "guide", ["챔피언 누리 님을 이기셨군요! 전당에 이름을 올려 드릴게요."], "b"),
+        narr("b", ["본관 서쪽 벽, 금테 안에 새 이름이 새겨졌다.", "새벽마을에서 시작한 길이 여기까지 이어졌다."], inp=ev("c9_champion"))),
+    "c9_epilogue": dlg(
+        narr("a", ["정상고원에서 내려다본 한울은 조용했고, 길마다 사람이 걷고 있었다."], "b"),
+        page("b", "saerom", ["축하해, 챔피언! 다음에는 내가 도전자야. 각오해."], "c"),
+        narr("c", ["한울의 이야기는 여기까지. 하지만 길은 다른 지방으로도 이어져 있다."], inp=ESC)),
+    "c9_guide_done": dlg(page("a", "guide", ["전당의 이름은 지워지지 않아요. 언제든 다시 도전하러 오세요."], inp=ESC)),
+})
+for _d in ("c9_gasi_won_walk", "c9_gasi_won_quiet"):
+    dialogues[_d]["pages"][-1]["input"] = ev("c9_gasi_end")
+C9_SPOTS = {"a": [239.5, 101, 573.5], "b": [313.5, 103, 606.5]}
+def c9_won(k):
+    o = "b" if k == "a" else "a"
+    w = {"var": "c9_" + o, "is": "won"}
+    return [{"do": "set", "key": "c9_" + k, "value": "won"},
+            {"do": "dialogue", "id": "c9_goyo_won", "delay": 60},
+            {"do": "journal", "type": "story", "key": "c9_lake", "text": "승리의 길 지하 호수에서 마지막까지 남은 고요단 단원 둘을 이겼다. 대장 가시는 위쪽 둥근 굴방에 있다.", "when": w},
+            {"do": "next", "when": w}]
+c9_on = {"c9_lost": [{"do": "heal"}, {"do": "dialogue", "id": "c9_goyo_lost", "delay": 60}]}
+for k in "ab":
+    c9_on["c9_fight_" + k] = [{"do": "battle", "tag": "cbv.q.goyo9" + k, "trainer": "goyo_c9_" + k, "win": "c9_won_" + k, "lose": "c9_lost", "delay": 10}]
+    c9_on["c9_won_" + k] = c9_won(k)
+    dialogues["c9_goyo_" + k] = json.loads(json.dumps(dialogues["c9_goyo"]).replace("cbvq c9_fight", "cbvq c9_fight_" + k))
+dialogues.pop("c9_goyo")
+C9_REWARD = [{"do": "money", "amount": 15000}, {"do": "give", "item": "cobblemon:rare_candy", "count": 5}]
+SHELTER9 = {"dim": "cbv:hanul", "pos": [202.5, 72, 716.5]}
+ROUND9 = {"dim": "cbv:hanul", "pos": [302.5, 107, 619.5]}
+GATE9 = {"dim": "cbv:hanul", "pos": [247.5, 119, 584.5]}
+HALL9 = {"dim": "cbv:hanul", "pos": [202.5, 119, 582.5]}
+def c9_say(v): return [{"do": "set", "key": "c9_choice", "value": v}, {"do": "dialogue", "id": "c9_gasi_fight", "delay": 10}]
+CH9 = {
+    "id": "c9", "name": "마지막 길", "need_badges": 8, "skip_badges": 99,
+    "recap": ["승리의 길 쉼터에서 새롬과 리그 정문에서 만나기로 약속했다.", "지하 호수의 고요단을 지나 둥근 굴방에서 대장 가시와 마지막 승부를 겨뤘다.", "정상고원 정문에서 새롬과 겨루고,", "사천왕과 챔피언을 이겨 한울 포켓몬리그의 전당에 이름을 올렸다."],
+    "skipped": C9_REWARD,
+    "steps": [
+        {"id": "shelter", "goal": "솔숲시티 북쪽 검문소를 지나 승리의 길 쉼터로 가자", "at": SHELTER9,
+         "auto": {"arrive": 12}, "on": {"arrive": [{"do": "next"}]}},
+        {"id": "saerom", "goal": "쉼터에 있는 새롬에게 말을 걸어 보자", "at": SHELTER9,
+         "talk": {"saerom9a": "c9_saerom_a"},
+         "on": {"c9_go": [{"do": "journal", "type": "story", "key": "c9_start", "text": "승리의 길 쉼터에서 새롬을 만났다. 리그 정문에서 마지막 승부를 하기로 약속했다. 굴 안에는 고요단 대장이 있다고 한다."}, {"do": "next"}]}},
+        {"id": "lake", "goal": "승리의 길 굴로 들어가 지하 호수의 고요단 둘을 찾자", "at": {"dim": "cbv:hanul", "pos": C9_SPOTS["a"]},
+         "at_any": [{"pos": C9_SPOTS[k], "when": {"var": "c9_" + k, "not": "won"}} for k in "ab"],
+         "talk": dict([("saerom9a", "c9_saerom_a_idle")] + [("goyo9" + k, [{"when": {"var": "c9_" + k, "is": "won"}, "dialogue": "c9_goyo_done"}, {"dialogue": "c9_goyo_" + k}]) for k in "ab"]),
+         "on": c9_on},
+        {"id": "round", "goal": "호수 위쪽 둥근 굴방에서 가시를 만나자", "at": ROUND9,
+         "talk": {"gasi9": [{"when": {"var": "c9_choice", "is": ""}, "dialogue": "c9_gasi"}, {"dialogue": "c9_gasi_fight"}]},
+         "on": {"c9_say_walk": c9_say("walk"), "c9_say_quiet": c9_say("quiet"),
+                "c9_fight_gasi": [{"do": "battle", "tag": "cbv.q.gasi9", "trainer": "goyo_boss_c9", "win": "c9_won_gasi", "lose": "c9_lost_gasi", "delay": 10}],
+                "c9_won_gasi": [{"do": "set", "key": "c9_gasi", "value": "won"},
+                                {"do": "dialogue", "id": "c9_gasi_won_walk", "delay": 60, "when": {"var": "c9_choice", "is": "walk"}},
+                                {"do": "dialogue", "id": "c9_gasi_won_quiet", "delay": 60, "when": {"var": "c9_choice", "not": "walk"}}],
+                "c9_gasi_end": [{"do": "dialogue", "id": "c9_end_join", "delay": 10, "when": {"var": "c8_choice", "is": "join"}},
+                                {"do": "dialogue", "id": "c9_end_self", "delay": 10, "when": {"var": "c8_choice", "not": "join"}},
+                                {"do": "journal", "type": "story", "key": "c9_gasi", "text": "승리의 길 둥근 굴방에서 고요단 대장 가시를 이겼다. 가시는 고요단을 끝내고 길을 열어 두기로 했다."},
+                                {"do": "next"}],
+                "c9_lost_gasi": [{"do": "heal"}, {"do": "dialogue", "id": "c9_gasi_lost", "delay": 60}]}},
+        {"id": "gate", "goal": "윗굴을 지나 정상고원 리그 정문에서 새롬을 만나자", "at": GATE9,
+         "talk": {"saerom9b": "c9_saerom_b", "gasi9": "c9_gasi_after"},
+         "on": {"c9_fight_saerom": [{"do": "battle", "tag": "cbv.q.saerom9b", "trainer": "saerom9_{rival}", "win": "c9_won_saerom", "lose": "c9_lost_saerom", "delay": 10}],
+                "c9_won_saerom": [{"do": "set", "key": "c9_saerom", "value": "won"},
+                                  {"do": "journal", "type": "story", "key": "c9_gate", "text": "정상고원 리그 정문에서 새롬과 마지막 승부를 겨뤄 이겼다. 이제 포켓몬리그다."},
+                                  {"do": "dialogue", "id": "c9_saerom_won", "delay": 60}, {"do": "next"}],
+                "c9_lost_saerom": [{"do": "heal"}, {"do": "dialogue", "id": "c9_saerom_lost", "delay": 60}]}},
+        {"id": "league", "goal": "포켓몬리그에 도전해 챔피언이 되고, 본관 안내원에게 말을 걸자", "at": HALL9,
+         "talk": {"lgguide": [{"when": {"tag": "cbv.lg.champ"}, "dialogue": "c9_guide_champ"}, {"dialogue": "c9_guide"}], "saerom9b": "c9_saerom_b_done", "gasi9": "c9_gasi_after"},
+         "on": {"c9_champion": C9_REWARD + [
+                    {"do": "set", "key": "c9_done", "value": "yes"},
+                    {"do": "journal", "type": "story", "key": "hanul_hof", "text": "한울 포켓몬리그에서 사천왕과 챔피언 누리를 이기고 전당에 이름을 올렸다."},
+                    {"do": "journal", "type": "story", "key": "hanul_story_end", "text": "새벽마을에서 시작한 한울의 여행을 끝까지 걸었다. 길은 걷는 사람이 지킨다."},
+                    {"do": "sound", "id": "minecraft:ui.toast.challenge_complete", "volume": 0.8, "pitch": 1.0},
+                    {"do": "dialogue", "id": "c9_epilogue", "delay": 40}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C9_NPCS = {
+    "saerom9a": {"tag": "cbv.q.saerom9a", "idle": "c9_saerom_a_idle"},
+    "gasi9": {"tag": "cbv.q.gasi9", "idle": "c9_gasi_idle", "rules": [{"when": {"var": "c9_gasi", "is": "won"}, "dialogue": "c9_gasi_after"}]},
+    "saerom9b": {"tag": "cbv.q.saerom9b", "idle": "c9_saerom_b_idle", "rules": [{"when": {"var": "c9_saerom", "is": "won"}, "dialogue": "c9_saerom_b_done"}]},
+    "lgguide": {"tag": "cbv.q.lgguide", "idle": "c9_guide", "rules": [{"when": {"var": "c9_done", "is": "yes"}, "dialogue": "c9_guide_done"}]},
+}
+for k in "ab":
+    C9_NPCS["goyo9" + k] = {"tag": "cbv.q.goyo9" + k, "idle": "c9_goyo_idle", "rules": [{"when": {"var": "c9_" + k, "is": "won"}, "dialogue": "c9_goyo_done"}]}
+
 quest = {
     "_설명": "메인 퀘스트. 플레이어마다 따로 진행돼요. chapters 의 단계(steps)를 위에서부터 차례로 밟아요. 단계의 talk 는 '인물 → 대화'(조건별로 나누려면 [{when,dialogue}] 목록), on 은 '사건 → 동작 목록'. 동작(do): next(다음 단계), goto(step), set(key,value), starter(by,texts), give(item,count), money(amount), journal(key,text 또는 by+texts), run(command), dialogue(id), battle(tag,trainer,win,lose), title, sound, tag(add/remove), heal. 모든 동작에 when{var,is,not,has_starter,tag,not_tag} 과 delay(틱)를 붙일 수 있어요. 인물은 개체에 붙인 태그로 알아봐요. 관리자: /cbvquest status|event|advance|set|reset|dialogue. 고친 뒤 /cbvcore reload",
     "enabled": False,
@@ -1055,4 +1189,9 @@ if "--c8" in sys.argv:
     quest["npcs"].update(C8_NPCS)
 else:
     [dialogues.pop(k) for k in list(dialogues) if k.startswith("c8_")]
+if "--c9" in sys.argv:
+    quest["chapters"].append(CH9)
+    quest["npcs"].update(C9_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c9_")]
 json.dump(quest, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=2)
