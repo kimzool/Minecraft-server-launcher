@@ -9,7 +9,7 @@ import { AddressInfo } from 'node:net';
 export const CLIENT_ID = 'aee64027-ca04-4ee1-9152-6c1782cbb041';
 const AUTHORITY = 'https://login.microsoftonline.com/consumers/oauth2/v2.0';
 const SCOPE = 'XboxLive.signin offline_access';
-const UA = 'KimzoolmonLauncher/0.2';
+const UA = 'KimzoolmonLauncher/0.2.3';
 
 /** 사용자에게 보여 줄 한국어 오류 */
 export class AuthError extends Error {
@@ -62,7 +62,13 @@ function tokensFrom(json: any): MsTokens {
  * 127.0.0.1 의 임시 포트로 잠깐 서버를 열고, 기본 브라우저로 Microsoft 로그인 화면을 엽니다.
  * 로그인이 끝나면 브라우저가 http://localhost:<포트> 로 돌아오고, 그 코드를 토큰으로 바꿉니다.
  */
-export async function loginWithBrowser(openBrowser: (url: string) => Promise<void> | void, signal?: AbortSignal, timeoutMs = 5 * 60_000): Promise<MsTokens> {
+/**
+ * prompt: 'select_account' 는 브라우저에 로그인된 계정을 고르게 하고,
+ * 'login' 은 브라우저에 남은 Microsoft 로그인을 무시하고 이메일·비밀번호를 새로 받습니다.
+ * 이미 계정이 있을 때 [다른 계정 추가]는 'login' 을 써야, 브라우저가 첫 계정으로 자동 로그인해
+ * 같은 계정이 다시 등록되는 일이 없어요.
+ */
+export async function loginWithBrowser(openBrowser: (url: string) => Promise<void> | void, signal?: AbortSignal, timeoutMs = 5 * 60_000, prompt: 'select_account' | 'login' = 'select_account'): Promise<MsTokens> {
   const verifier = b64url(randomBytes(32));
   const challenge = b64url(createHash('sha256').update(verifier).digest());
   const state = b64url(randomBytes(16));
@@ -96,7 +102,7 @@ export async function loginWithBrowser(openBrowser: (url: string) => Promise<voi
 
     const authUrl = `${AUTHORITY}/authorize?` + new URLSearchParams({
       client_id: CLIENT_ID, response_type: 'code', redirect_uri: redirectUri, scope: SCOPE,
-      code_challenge: challenge, code_challenge_method: 'S256', state, prompt: 'select_account',
+      code_challenge: challenge, code_challenge_method: 'S256', state, prompt,
     });
     await openBrowser(authUrl);
     const code = await codePromise;

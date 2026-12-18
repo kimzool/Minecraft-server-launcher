@@ -18,7 +18,7 @@ function toast(msg) {
   t.textContent = msg;
   t.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+  toastTimer = setTimeout(() => t.classList.remove('show'), Math.max(2600, msg.length * 70));
 }
 const gb = mb => (mb / 1024).toFixed(mb % 1024 ? 1 : 0) + 'GB';
 const mbText = b => (b / 1048576).toFixed(b > 104857600 ? 0 : 1) + 'MB';
@@ -215,7 +215,8 @@ async function openLogin(mode, thenContinue = false) {
   if (r.ok) {
     $('#login-modal').classList.add('hidden');
     await refreshAccounts();
-    toast(`${r.account.name} 님, 환영해요!`);
+    if (r.account.existed && accounts.length > 1) toast(`${r.account.name} 계정은 이미 등록돼 있어요. 다른 계정을 추가하려면 Microsoft 로그인 화면에서 그 계정의 이메일로 로그인해 주세요.`);
+    else toast(`${r.account.name} 님, 환영해요!`);
     if (continueAfterLogin) { continueAfterLogin = false; setMsg(''); startJourney(); }
   } else if (r.code !== 'cancelled') showLoginError(r);
 }

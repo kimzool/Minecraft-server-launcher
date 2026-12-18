@@ -236,9 +236,11 @@ function registerIpc() {
     try {
       const ms = mode === 'device'
         ? await loginWithDeviceCode(info => win?.webContents.send('auth:device-code', info), signal)
-        : await loginWithBrowser(url => shell.openExternal(url), signal);
+        : await loginWithBrowser(url => shell.openExternal(url), signal, undefined,
+            // 계정이 이미 있으면 [다른 계정 추가]: 브라우저에 남은 첫 계정으로 자동 로그인되지 않게 새로 입력받기
+            (await listAccounts(paths)).length ? 'login' : 'select_account');
       const acc = await addAccount(paths, ms);
-      log('INFO', `로그인: ${acc.name}`);
+      log('INFO', `로그인: ${acc.name}${acc.existed ? ' (이미 등록된 계정)' : ''}`);
       win?.show(); win?.focus();
       return { ok: true, account: acc };
     } catch (e) {
