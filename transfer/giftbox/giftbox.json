@@ -1,0 +1,35 @@
+{
+  "_설명": "랜덤 포켓몬 보상 상자. 관리자: /cbvbox give <플레이어> <상자id> [개수], /cbvbox test <상자id> [횟수] (뽑기 시험, 지급 안 함), /cbvbox pool <상자id>. base_only: true 면 진화 전 단계만. 종족값 high_bst_min 이상은 다른 포켓몬보다 high_bst_weight 배 확률(0.1 = 10분의 1). 들고 우클릭하면 하나가 열려 포켓몬이 파티(가득 차면 PC)로 가요. 고친 뒤 /cbvcore reload.",
+  "enabled": true,
+  "boxes": {
+    "prereg": {
+      "name": "사전예약 보상 상자",
+      "item": "cobblemon:gilded_chest",
+      "lore": ["김줄몬 사전예약에 감사드려요!", "우클릭하면 랜덤 포켓몬 한 마리를 만나요.", "아주 낮은 확률로 준전설이 나와요."],
+      "level": 10,
+      "extra": "",
+      "base_only": false,
+      "high_bst_min": 550,
+      "high_bst_weight": 0.1,
+      "sub_legend_chance": 0.003,
+      "announce_sub_legend": true,
+      "exclude_labels": ["restricted", "mythical", "ultra_beast", "paradox"],
+      "exclude_species": [
+        "mewtwo", "lugia", "hooh", "kyogre", "groudon", "rayquaza", "dialga", "palkia", "giratina", "reshiram", "zekrom", "kyurem",
+        "xerneas", "yveltal", "zygarde", "cosmog", "cosmoem", "solgaleo", "lunala", "necrozma", "zacian", "zamazenta", "eternatus",
+        "calyrex", "koraidon", "miraidon", "terapagos",
+        "mew", "celebi", "jirachi", "deoxys", "phione", "manaphy", "darkrai", "shaymin", "arceus", "victini", "keldeo", "meloetta",
+        "genesect", "diancie", "hoopa", "volcanion", "magearna", "marshadow", "zeraora", "meltan", "melmetal", "zarude", "pecharunt",
+        "nihilego", "buzzwole", "pheromosa", "xurkitree", "celesteela", "kartana", "guzzlord", "poipole", "naganadel", "stakataka", "blacephalon",
+        "greattusk", "screamtail", "brutebonnet", "fluttermane", "slitherwing", "sandyshocks", "roaringmoon", "walkingwake", "gougingfire", "ragingbolt",
+        "irontreads", "ironbundle", "ironhands", "ironjugulis", "ironmoth", "ironthorns", "ironvaliant", "ironleaves", "ironboulder", "ironcrown"
+      ],
+      "sub_legend_species": [
+        "articuno", "zapdos", "moltres", "raikou", "entei", "suicune", "regirock", "regice", "registeel", "latias", "latios",
+        "uxie", "mesprit", "azelf", "heatran", "regigigas", "cresselia", "cobalion", "terrakion", "virizion", "tornadus", "thundurus", "landorus",
+        "typenull", "silvally", "tapukoko", "tapulele", "tapubulu", "tapufini", "kubfu", "urshifu", "regieleki", "regidrago", "glastrier", "spectrier",
+        "enamorus", "wochien", "chienpao", "tinglu", "chiyu", "okidogi", "munkidori", "fezandipiti", "ogerpon"
+      ]
+    }
+  }
+}
