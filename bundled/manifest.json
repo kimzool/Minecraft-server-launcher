@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "2026.12.16-1",
-  "generatedAt": "2026-12-16T13:23:28.559Z",
+  "packVersion": "2026.12.18-1",
+  "generatedAt": "2026-12-18T11:20:35.000Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "fabric",
@@ -345,6 +345,24 @@
       },
       "downloads": [
         "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
+      ]
+    },
+    {
+      "path": "mods/modccc-1.8.4.jar",
+      "size": 9843493,
+      "hashes": {
+        "sha1": "b48f4146d5eaa18f5785c0388ec6af7c876dc7d9",
+        "sha512": "48c548cf50969b521dd6b2ee73a870ae2483944019131070e1e36c3976ebcca2c3e221a38e80e4feff00508f52536ebc4288cb83b6091341b40c59cf89857150"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "qoL4kNxC",
+        "versionId": "rWyUftCW"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/qoL4kNxC/versions/rWyUftCW/modccc-1.8.4.jar"
       ]
     },
     {
