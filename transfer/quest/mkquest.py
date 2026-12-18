@@ -682,7 +682,7 @@ dialogues.update({
     "c6_ara_done": dlg(page("a", "ara", ["오늘은 그냥 별만 보다 갈게. 덮개는 안 건드려."], inp=ESC)),
     "c6_guide": dlg(
         page("a", "guide", ["여섯 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
-        page("b", "guide", ["'별이 그러는데, 네 길은 바다를 건넌대. 서쪽 바다 다리 너머 불씨섬이야.'", "'다리는 아직 공사 중이니까, 열릴 때까지 별이나 실컷 보고 가.'"], inp=ev("c6_heard"))),
+        page("b", "guide", ["'별이 그러는데, 네 길은 바다를 건넌대. 서쪽 바다 다리 너머 불씨섬이야.'", "'검문소에는 말해 뒀어. 배지 여섯 개면 다리를 건널 수 있을 거야.'"], inp=ev("c6_heard"))),
 })
 def c6_won(k):
     y, z = [x for x in "abc" if x != k]
@@ -729,7 +729,7 @@ CH6 = {
         {"id": "gym6", "goal": "별하 체육관에 도전하자", "at": {"dim": "cbv:hanul", "pos": [1036.5, 72, -162.5]}, "auto": {"badges": 6}, "on": {"badges": [{"do": "next"}]}},
         {"id": "after_gym6", "goal": "별하 체육관 안내원에게 말을 걸어 보자", "at": {"dim": "cbv:hanul", "pos": [1036.5, 72, -162.5]},
          "talk": {"g6guide": "c6_guide"},
-         "on": {"c6_heard": [{"do": "journal", "type": "story", "key": "c6_end", "text": "별하 체육관에서 여섯 번째 배지를 얻었다. 다음 길은 서쪽 바다 다리 너머 불씨섬이다. 다리는 아직 공사 중이다."}, {"do": "next"}]}}
+         "on": {"c6_heard": [{"do": "journal", "type": "story", "key": "c6_end", "text": "별하 체육관에서 여섯 번째 배지를 얻었다. 다음 길은 서쪽 바다 다리 너머 불씨섬이다."}, {"do": "next"}]}}
     ],
     "complete": []
 }
@@ -741,6 +741,126 @@ C6_NPCS = {
 }
 for k in "abc":
     C6_NPCS["goyo6" + k] = {"tag": "cbv.q.goyo6" + k, "idle": "c6_goyo_idle", "rules": [{"when": {"var": "c6_" + k, "is": "won"}, "dialogue": "c6_goyo_done"}]}
+
+speakers.update({"yongam": sp("화산 연구원 용암"), "gasi": sp("가시")})
+dialogues.update({
+    "c7_saerom": dlg(
+        page("a", "saerom", ["왔구나! 다리 진짜 길지? 나는 중간에 낚시 구경하다가 한참 걸렸어."], "b"),
+        page("b", "saerom", ["여기까지 왔으면 배지가 여섯 개라는 거잖아. 나도 그래!", "섬에 들어가기 전에 한 판 하자. 누가 더 컸는지 보게."], inp=opts(
+            ("좋아, 하자!", "fight", ev("c7_fight_s")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c7_saerom_won": dlg(
+        page("a", "saerom", ["와, 또 졌다. 너는 올 때마다 더 세지네."], "b"),
+        page("b", "saerom", ["그런데 있잖아, 아까 검은 겉옷 입은 사람들이 산 쪽으로 가는 걸 봤어.", "마을 남쪽에 화산 연구원이 있대. 그분한테 물어보면 뭔가 알지도 몰라."], inp=ESC)),
+    "c7_saerom_lost": dlg(page("a", "saerom", ["이겼다! 그래도 다시 하면 모르지. 준비되면 또 말 걸어 줘!"], inp=ESC)),
+    "c7_saerom_idle": dlg(page("a", "saerom", ["바다 냄새랑 유황 냄새가 같이 나. 신기한 섬이야."], inp=ESC)),
+    "c7_saerom_done": dlg(page("a", "saerom", ["나는 온천부터 갈래. 너는 체육관 먼저지? 노을 관장님 엄청 뜨겁대!"], inp=ESC)),
+    "c7_yongam": dlg(
+        page("a", "yongam", ["아, 여행자님. 마침 잘 왔어요. 불씨산 등산로에 세워 둔 길잡이 깃발이 자꾸 뽑혀요."], "b"),
+        page("b", "yongam", ["깃발이 없으면 안개 낀 날에 길을 잃기 쉬워요. 그런데 검은 겉옷을 입은 사람들이 '산을 재운다'면서 뽑고 다닌대요.", "산 밑, 마을 남쪽 길, 마을 동쪽 길에서 봤다는 사람이 있어요."], "c"),
+        page("c", "yongam", ["나는 관측 기록을 지켜야 해서 자리를 못 떠요. 대신 살펴봐 줄 수 있을까요?"], inp=opts(
+            ("제가 가 볼게요", "yes", ev("c7_accept")), ("(조금 있다가 온다)", "no", [ESC])))),
+    "c7_yongam_wait": dlg(page("a", "yongam", ["산 밑, 마을 남쪽 길, 마을 동쪽 길이에요. 뜨거운 데는 조심하고요."], inp=ESC)),
+    "c7_yongam_crater": dlg(page("a", "yongam", ["방금 누가 전망대 쪽으로 올라갔어요. 등산로는 산 남쪽이에요. 천천히 올라가요."], inp=ESC)),
+    "c7_yongam_thanks": dlg(
+        page("a", "yongam", ["깃발이 다 제자리로 돌아왔어요! 정말 고마워요."], "b"),
+        page("b", "yongam", ["분화구에서 누구를 만났다고요? 그 사람이… 그렇군요.", "불씨산은 잠든 거지 꺼진 게 아니에요. 사람 마음도 그럴지 모르지요."], "c"),
+        page("c", "yongam", ["이건 연구소에서 드리는 감사 인사예요. 노을 관장님께도 들러 보세요."], inp=ev("c7_thanks"))),
+    "c7_yongam_done": dlg(page("a", "yongam", ["오늘 불씨산은 아주 조용히 숨 쉬고 있어요. 전망대에서 보는 노을이 좋을 거예요."], inp=ESC)),
+    "c7_goyo": dlg(
+        page("a", "goyo", ["쉿. 이 산은 자고 있어. 사람들이 오르내리니까 자꾸 뒤척이는 거야."], "b"),
+        page("b", "goyo", ["깃발이 없으면 아무도 안 올라와. 그러면 산도 푹 자겠지."], inp=opts(
+            ("길을 잃는 사람이 생겨요", "fight", ev("c7_fight")), ("(조용히 물러난다)", "leave", [ESC])))),
+    "c7_goyo_won": dlg(page("a", "goyo", ["졌어. 깃발은 다시 꽂아 둘게.", "대장은 벌써 위에 올라가 계셔. 네가 올 줄 아시더라."], inp=ESC)),
+    "c7_goyo_done": dlg(page("a", "goyo", ["꽂았어, 꽂았다고. 나는 온천에나 갈래."], inp=ESC)),
+    "c7_goyo_lost": dlg(page("a", "goyo", ["거봐. 산은 조용한 게 좋아."], inp=ESC)),
+    "c7_goyo_idle": dlg(page("a", "goyo", ["쉿. 산이 숨 쉬는 소리 듣는 중이야."], inp=ESC)),
+    "c7_gasi": dlg(
+        page("a", "gasi", ["왔구나. 더 걸어 보고 답하라고 했지."], "b"),
+        narr("b", ["분화구 가장자리에 서 있는 사람은 들녘 체육관의 관장, 가시였다."], "c"),
+        page("c", "gasi", ["그래. 고요단은 내가 만들었다.", "길이 놓이기 전의 한울을 기억하나? 밤은 깜깜했고, 숲은 숲의 것이었다."], "d"),
+        page("d", "gasi", ["표지판, 등대, 등불, 허수아비, 별. 너는 전부 되돌려 놓았지.", "그래서 묻는다. 길을 잇는 쪽이 정말 옳으냐?"], inp=opts(
+            ("길은 사람과 포켓몬을 이어요", "link", ev("c7_say_link")), ("아직 모르겠어요. 그래도 걸어 볼래요", "walk", ev("c7_say_walk"))))),
+    "c7_gasi_fight": dlg(
+        page("a", "gasi", ["말은 들었다. 이제 네 포켓몬에게 듣겠다.", "관장이 아니라 고요단의 대장으로 상대하마."], inp=opts(
+            ("받아들일게요", "fight", ev("c7_fight_gasi")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c7_gasi_won": dlg(
+        page("a", "gasi", ["…강하구나. 포켓몬들이 너를 믿고 있어."], "b"),
+        page("b", "gasi", ["오늘은 물러나마. 깃발도 그대로 두겠다.", "하지만 내 답은 아직 안 바뀌었다. 배지 여덟 개를 모아서 승리의 길로 와라. 거기서 끝을 내자."], "c"),
+        narr("c", ["가시는 분화구를 한 번 내려다보고는 등산로를 따라 내려갔다.", "잠든 화산 위로 노을이 번졌다."], inp=ESC)),
+    "c7_gasi_lost": dlg(page("a", "gasi", ["아직이다. 더 걸어 보고 다시 와라."], inp=ESC)),
+    "c7_gasi_idle": dlg(page("a", "gasi", ["…조용하군. 이 산은."], inp=ESC)),
+    "c7_guide": dlg(
+        page("a", "guide", ["일곱 번째 배지, 축하해요! 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'불은 꺼뜨리는 게 아니라 지키는 거야. 그 아저씨한테도 언젠가 전해 줘.'", "'마지막 체육관은 서쪽 바다 건너 바위골시티야. 서쪽 선착장에서 배가 뜰 거야.'"], inp=ev("c7_heard"))),
+})
+def c7_won(k):
+    y, z = [x for x in "abc" if x != k]
+    pr = lambda p, q: "c7_" + "".join(sorted([p, q]))
+    w = {"var": pr(y, z), "is": "won"}
+    return [{"do": "set", "key": "c7_" + k, "value": "won"},
+            {"do": "set", "key": pr(k, y), "value": "won", "when": {"var": "c7_" + y, "is": "won"}},
+            {"do": "set", "key": pr(k, z), "value": "won", "when": {"var": "c7_" + z, "is": "won"}},
+            {"do": "dialogue", "id": "c7_goyo_won", "delay": 60},
+            {"do": "set", "key": "c7_flags", "value": "won", "when": w},
+            {"do": "journal", "type": "story", "key": "c7_flags", "text": "불씨산 등산로의 길잡이 깃발을 뽑던 사람들을 막았다. 고요단의 대장이 분화구 전망대에 올라가 있다고 한다.", "when": w},
+            {"do": "next", "when": w}]
+c7_on = {"c7_lost": [{"do": "heal"}, {"do": "dialogue", "id": "c7_goyo_lost", "delay": 60}]}
+C7_SPOTS = {"a": [580.5, 72, 56.5], "b": [602.5, 72, 127.5], "c": [670.5, 72, 106.5]}
+for k in "abc":
+    c7_on["c7_fight_" + k] = [{"do": "battle", "tag": "cbv.q.goyo7" + k, "trainer": "goyo_c7_" + k, "win": "c7_won_" + k, "lose": "c7_lost", "delay": 10}]
+    c7_on["c7_won_" + k] = c7_won(k)
+    dialogues["c7_goyo_" + k] = json.loads(json.dumps(dialogues["c7_goyo"]).replace("cbvq c7_fight", "cbvq c7_fight_" + k))
+dialogues.pop("c7_goyo")
+C7_REWARD = [{"do": "money", "amount": 7500}, {"do": "give", "item": "cobblemon:full_restore", "count": 3}]
+YONGAM = {"dim": "cbv:hanul", "pos": [641.5, 72, 131.5]}
+DECK = {"dim": "cbv:hanul", "pos": [520.5, 141, 61.5]}
+GYM7 = {"dim": "cbv:hanul", "pos": [661.5, 72, 84.5]}
+def c7_say(v): return [{"do": "set", "key": "c7_choice", "value": v}, {"do": "dialogue", "id": "c7_gasi_fight", "delay": 10}]
+CH7 = {
+    "id": "c7", "name": "잠든 불씨", "need_badges": 6, "skip_badges": 8,
+    "recap": ["바다 다리를 건너 불씨섬에 닿아 새롬과 다시 겨뤘다.", "불씨산 등산로의 깃발을 뽑던 고요단 단원 셋을 막고,", "분화구 전망대에서 고요단의 대장 가시와 마주 섰다.", "불씨섬 체육관에서 일곱 번째 배지를 얻었다."],
+    "skipped": C7_REWARD,
+    "steps": [
+        {"id": "bridge", "goal": "하늘타워시티 서쪽 검문소에서 바다 다리를 건너 불씨섬에 가 보자", "at": {"dim": "cbv:hanul", "pos": [645.5, 72, -59.5]},
+         "auto": {"arrive": 16}, "on": {"arrive": [{"do": "next"}]}},
+        {"id": "saerom", "goal": "다리 끝 광장에서 기다리는 새롬과 이야기하자", "at": {"dim": "cbv:hanul", "pos": [628.5, 72, -59.5]},
+         "talk": {"saerom7": "c7_saerom"},
+         "on": {"c7_fight_s": [{"do": "starter", "when": {"var": "rival", "is": ""}},
+                               {"do": "battle", "tag": "cbv.q.saerom7", "trainer": "saerom7_{rival}", "win": "c7_won_s", "lose": "c7_lost_s", "delay": 10}],
+                "c7_won_s": [{"do": "set", "key": "c7_saerom", "value": "won"}, {"do": "journal", "type": "story", "key": "c7_saerom", "text": "불씨섬 다리 끝 광장에서 새롬과 네 번째로 겨뤘다. 검은 겉옷을 입은 사람들이 산 쪽으로 갔다고 한다."},
+                             {"do": "dialogue", "id": "c7_saerom_won", "delay": 60}, {"do": "next"}],
+                "c7_lost_s": [{"do": "heal"}, {"do": "dialogue", "id": "c7_saerom_lost", "delay": 60}]}},
+        {"id": "prof", "goal": "마을 남쪽의 화산 연구원 용암에게 말을 걸어 보자", "at": YONGAM,
+         "talk": {"yongam": "c7_yongam"}, "on": {"c7_accept": [{"do": "journal", "type": "story", "key": "c7_island", "text": "불씨산 등산로의 길잡이 깃발이 자꾸 뽑힌다고 한다. 연구원 용암 씨 대신 세 곳을 살펴보기로 했다."}, {"do": "next"}]}},
+        {"id": "flags", "goal": "검은 겉옷을 입은 세 사람을 찾자 (산 밑 등산로 입구 쪽 · 마을 남쪽 길 · 마을 동쪽 길)", "at": {"dim": "cbv:hanul", "pos": C7_SPOTS["a"]},
+         "at_any": [{"pos": C7_SPOTS[k], "when": {"var": "c7_" + k, "not": "won"}} for k in "abc"],
+         "talk": dict([("yongam", "c7_yongam_wait")] + [("goyo7" + k, [{"when": {"var": "c7_" + k, "is": "won"}, "dialogue": "c7_goyo_done"}, {"dialogue": "c7_goyo_" + k}]) for k in "abc"]),
+         "on": c7_on},
+        {"id": "crater", "goal": "불씨산 분화구 전망대로 올라가 보자", "at": DECK,
+         "talk": {"gasi7": [{"when": {"var": "c7_choice", "is": ""}, "dialogue": "c7_gasi"}, {"dialogue": "c7_gasi_fight"}], "yongam": "c7_yongam_crater"},
+         "on": {"c7_say_link": c7_say("link"), "c7_say_walk": c7_say("walk"),
+                "c7_fight_gasi": [{"do": "battle", "tag": "cbv.q.gasi7", "trainer": "goyo_boss_c7", "win": "c7_won_gasi", "lose": "c7_lost_gasi", "delay": 10}],
+                "c7_won_gasi": [{"do": "set", "key": "c7_gasi", "value": "won"},
+                                {"do": "journal", "type": "story", "key": "c7_crater", "text": "불씨산 분화구에서 고요단의 대장을 만났다. 들녘 체육관의 관장 가시였다. 가시는 배지 여덟 개를 모아 승리의 길로 오라고 했다."},
+                                {"do": "dialogue", "id": "c7_gasi_won", "delay": 60}, {"do": "next"}],
+                "c7_lost_gasi": [{"do": "heal"}, {"do": "dialogue", "id": "c7_gasi_lost", "delay": 60}]}},
+        {"id": "report", "goal": "화산 연구원 용암에게 소식을 전하자", "at": YONGAM, "talk": {"yongam": "c7_yongam_thanks"},
+         "on": {"c7_thanks": C7_REWARD + [{"do": "set", "key": "c7_done", "value": "yes"}, {"do": "sound", "id": "minecraft:entity.experience_orb.pickup", "volume": 0.7, "pitch": 1.0}, {"do": "next"}]}},
+        {"id": "gym7", "goal": "불씨섬 체육관에 도전하자", "at": GYM7, "auto": {"badges": 7}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym7", "goal": "불씨섬 체육관 안내원에게 말을 걸어 보자", "at": GYM7,
+         "talk": {"g7guide": "c7_guide"},
+         "on": {"c7_heard": [{"do": "journal", "type": "story", "key": "c7_end", "text": "불씨섬 체육관에서 일곱 번째 배지를 얻었다. 마지막 체육관은 서쪽 바다 건너 바위골시티에 있다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C7_NPCS = {
+    "saerom7": {"tag": "cbv.q.saerom7", "idle": "c7_saerom_idle", "rules": [{"when": {"var": "c7_saerom", "is": "won"}, "dialogue": "c7_saerom_done"}]},
+    "yongam": {"tag": "cbv.q.yongam", "rules": [{"when": {"var": "c7_done", "is": "yes"}, "dialogue": "c7_yongam_done"}]},
+    "gasi7": {"tag": "cbv.q.gasi7", "idle": "c7_gasi_idle"},
+    "g7guide": {"tag": "cbv.q.g7guide"},
+}
+for k in "abc":
+    C7_NPCS["goyo7" + k] = {"tag": "cbv.q.goyo7" + k, "idle": "c7_goyo_idle", "rules": [{"when": {"var": "c7_" + k, "is": "won"}, "dialogue": "c7_goyo_done"}]}
 
 quest = {
     "_설명": "메인 퀘스트. 플레이어마다 따로 진행돼요. chapters 의 단계(steps)를 위에서부터 차례로 밟아요. 단계의 talk 는 '인물 → 대화'(조건별로 나누려면 [{when,dialogue}] 목록), on 은 '사건 → 동작 목록'. 동작(do): next(다음 단계), goto(step), set(key,value), starter(by,texts), give(item,count), money(amount), journal(key,text 또는 by+texts), run(command), dialogue(id), battle(tag,trainer,win,lose), title, sound, tag(add/remove), heal. 모든 동작에 when{var,is,not,has_starter,tag,not_tag} 과 delay(틱)를 붙일 수 있어요. 인물은 개체에 붙인 태그로 알아봐요. 관리자: /cbvquest status|event|advance|set|reset|dialogue. 고친 뒤 /cbvcore reload",
@@ -818,4 +938,9 @@ if "--c6" in sys.argv:
     quest["npcs"].update(C6_NPCS)
 else:
     [dialogues.pop(k) for k in list(dialogues) if k.startswith("c6_")]
+if "--c7" in sys.argv:
+    quest["chapters"].append(CH7)
+    quest["npcs"].update(C7_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c7_")]
 json.dump(quest, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=2)
