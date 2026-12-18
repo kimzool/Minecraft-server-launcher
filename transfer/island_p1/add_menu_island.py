@@ -5,9 +5,9 @@ m = json.load(open(p, encoding="utf-8"))
 items = m.setdefault("items", [])
 if any(i.get("action", {}).get("type") == "island" for i in items):
     print("이미 '내 섬' 버튼이 있어요"); sys.exit(0)
-used = {i.get("slot") for i in items}
+used = {i.get("slot") for i in items} | {22, 30, 31}  # 수첩·칭호·퀘스트 칸은 코드가 넣어요
 rows = int(m.get("rows", 5))
-free = [s for s in [23, 31, 29, 33, 19, 25, 37, 43] + list(range(9, rows * 9)) if s not in used and s < rows * 9]
+free = [s for s in [29, 23, 33, 19, 25, 37, 43] + list(range(9, rows * 9)) if s not in used and s < rows * 9]
 if not free: print("빈 칸이 없어요"); sys.exit(1)
 L = lambda t, c="gray": json.dumps({"text": t, "color": c, "bold": False, "italic": False}, ensure_ascii=False)
 items.append({"slot": free[0], "item": "minecraft:grass_block",
