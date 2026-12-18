@@ -1,0 +1,47 @@
+[
+ {
+  "tag": "cbv.stamp.albia.heatherbrook",
+  "type": "stamp",
+  "region": "albia",
+  "name": "헤더브룩마을 스탬프",
+  "lines": [
+   "헤더브룩마을 스탬프대에서 양 도장을 찍었다."
+  ]
+ },
+ {
+  "tag": "cbv.stamp.albia.millbridge",
+  "type": "stamp",
+  "region": "albia",
+  "name": "밀브리지시티 스탬프",
+  "lines": [
+   "밀브리지시티 스탬프대에서 물레방아 도장을 찍었다."
+  ]
+ },
+ {
+  "tag": "cbv.stamp.albia.saltcliff",
+  "type": "stamp",
+  "region": "albia",
+  "name": "솔트클리프 스탬프",
+  "lines": [
+   "솔트클리프 스탬프대에서 등대 도장을 찍었다."
+  ]
+ },
+ {
+  "tag": "cbv.stamp.albia.coppergate",
+  "type": "stamp",
+  "region": "albia",
+  "name": "코퍼게이트시티 스탬프",
+  "lines": [
+   "코퍼게이트시티 스탬프대에서 구리 철교 도장을 찍었다."
+  ]
+ },
+ {
+  "tag": "cbv.stamp.albia.oxwell",
+  "type": "stamp",
+  "region": "albia",
+  "name": "옥스웰시티 스탬프",
+  "lines": [
+   "옥스웰시티 스탬프대에서 둥근 도서관 도장을 찍었다."
+  ]
+ }
+]
