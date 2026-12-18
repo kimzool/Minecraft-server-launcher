@@ -862,6 +862,113 @@ C7_NPCS = {
 for k in "abc":
     C7_NPCS["goyo7" + k] = {"tag": "cbv.q.goyo7" + k, "idle": "c7_goyo_idle", "rules": [{"when": {"var": "c7_" + k, "is": "won"}, "dialogue": "c7_goyo_done"}]}
 
+speakers.update({"moru": sp("항만 감독 모루")})
+dialogues.update({
+    "c8_moru": dlg(
+        page("a", "moru", ["배에서 내린 트레이너구먼. 바위골에 잘 왔네. 그런데 때가 좀 안 좋아."], "b"),
+        page("b", "moru", ["11번 도로에는 돌이 구르면 울리는 낙석 경보 종이 세 개 있어. 그게 어젯밤에 전부 없어졌지 뭔가.", "종이 없으면 길을 닫아야 해. 그러면 새벽마을로 가는 길이 끊겨."], "c"),
+        page("c", "moru", ["검은 겉옷 입은 자들이 종을 들고 시내로 들어오는 걸 봤다는 사람이 있어. 아랫단, 바위 광장, 윗단 남쪽이야.", "나는 부두를 비울 수가 없네. 자네가 좀 찾아봐 주겠나?"], inp=opts(
+            ("제가 찾아볼게요", "yes", ev("c8_accept")), ("(조금 있다가 온다)", "no", [ESC])))),
+    "c8_moru_wait": dlg(page("a", "moru", ["아랫단, 바위 광장, 윗단 남쪽이야. 계단이 많으니 천천히 다니게."], inp=ESC)),
+    "c8_moru_top": dlg(page("a", "moru", ["종은 돌아왔는데, 윗단 북쪽 전망 자리에 누가 서 있다더군. 조심하게."], inp=ESC)),
+    "c8_moru_thanks": dlg(
+        page("a", "moru", ["종 세 개가 다 제자리에 걸렸어! 이제 11번 도로를 닫지 않아도 돼."], "b"),
+        page("b", "moru", ["고요단이 흩어지고 있다고? 그래도 대장이라는 자는 아직 남았겠지.", "길은 누가 대신 지켜 주는 게 아니야. 걷는 사람이 지키는 거지."], "c"),
+        page("c", "moru", ["이건 항구 사람들이 모은 사례일세. 한모 관장한테도 들러 보게. 말은 없어도 다 보고 있는 양반이야."], inp=ev("c8_thanks"))),
+    "c8_moru_done": dlg(page("a", "moru", ["오늘은 종소리가 조용하구먼. 돌이 안 구른다는 뜻이지. 좋은 날이야."], inp=ESC)),
+    "c8_goyo": dlg(
+        page("a", "goyo", ["쉿. 이 종, 시끄럽잖아. 돌이 구를 때마다 골짜기가 다 울려."], "b"),
+        page("b", "goyo", ["종이 없으면 길이 닫혀. 길이 닫히면 산은 다시 조용해지지. 대장의 마지막 부탁이야."], inp=opts(
+            ("종을 돌려주세요", "fight", ev("c8_fight")), ("(조용히 물러난다)", "leave", [ESC])))),
+    "c8_goyo_won": dlg(page("a", "goyo", ["졌어. 종은 가져가.", "솔직히 나도 이제 잘 모르겠어. 길이 없어지면 나는 집에 어떻게 가지?"], inp=ESC)),
+    "c8_goyo_done": dlg(page("a", "goyo", ["종은 돌려줬잖아. 나는 배 시간이나 알아볼래."], inp=ESC)),
+    "c8_goyo_lost": dlg(page("a", "goyo", ["거봐. 골짜기는 조용한 게 좋아."], inp=ESC)),
+    "c8_goyo_idle": dlg(page("a", "goyo", ["쉿. 메아리 듣는 중이야."], inp=ESC)),
+    "c8_ara": dlg(
+        page("a", "ara", ["또 만났네. 이번에는 싸우러 온 게 아니야."], "b"),
+        page("b", "ara", ["대장이 누군지 이제 알지? 나는 그분이 옳다고 믿었어. 그런데 네가 되돌려 놓은 곳마다 사람들이 웃더라."], "c"),
+        page("c", "ara", ["마루는 끝까지 대장 곁에 있겠대. 나는… 모르겠어. 너라면 어떻게 할래?"], inp=opts(
+            ("같이 길을 지켜요", "join", ev("c8_say_join")), ("그건 스스로 정해야 해요", "self", ev("c8_say_self"))))),
+    "c8_ara_after": dlg(page("a", "ara", ["…고마워. 조금 더 생각해 볼게. 마루는 저기 있어. 말로는 안 비킬 거야."], inp=ESC)),
+    "c8_ara_idle": dlg(page("a", "ara", ["바위골 바다는 저녁에 구리색이 돼. 그건 좋더라."], inp=ESC)),
+    "c8_ara_end": dlg(page("a", "ara", ["나는 여기서 배를 기다릴게. 승리의 길에서는 네가 답을 들려줘."], inp=ESC)),
+    "c8_maru": dlg(
+        page("a", "maru", ["왔구나. 종은 다 찾았겠지. 그럴 줄 알았다."], "b"),
+        page("b", "maru", ["나는 대장을 따라 여기까지 왔다. 옳은지 그른지는 이제 상관없어. 끝까지 가는 게 내 길이다."], inp=opts(
+            ("그럼 승부로 정해요", "fight", ev("c8_fight_maru")), ("(준비하고 다시 온다)", "leave", [ESC])))),
+    "c8_maru_won": dlg(
+        page("a", "maru", ["…졌다. 깨끗하게 졌어."], "b"),
+        page("b", "maru", ["대장은 승리의 길 동굴에 계신다. 한울의 마지막 길을 직접 닫으시겠대.", "배지 여덟 개를 모아서 가라. 대장을 멈출 수 있는 건 이제 너뿐이다."], "c"),
+        narr("c", ["마루는 겉옷을 벗어 난간에 걸어 두고 계단을 내려갔다.", "골짜기 아래에서 종소리가 한 번 길게 울렸다."], inp=ESC)),
+    "c8_maru_lost": dlg(page("a", "maru", ["아직 멀었다. 다시 와라."], inp=ESC)),
+    "c8_maru_idle": dlg(page("a", "maru", ["…바람이 세군."], inp=ESC)),
+    "c8_guide": dlg(
+        page("a", "guide", ["여덟 번째 배지, 축하해요! 한울의 배지를 전부 모으셨네요. 관장님이 전해 달라고 하신 말이 있어요."], "b"),
+        page("b", "guide", ["'길은 걷는 놈이 지킨다. 솔숲시티 북쪽 승리의길 검문소로 가라.'", "'가시 그 친구, 예전에는 나랑 이 산길을 같이 닦았다. 데리고 내려와라.'"], inp=ev("c8_heard"))),
+})
+def c8_won(k):
+    y, z = [x for x in "abc" if x != k]
+    pr = lambda p, q: "c8_" + "".join(sorted([p, q]))
+    w = {"var": pr(y, z), "is": "won"}
+    return [{"do": "set", "key": "c8_" + k, "value": "won"},
+            {"do": "set", "key": pr(k, y), "value": "won", "when": {"var": "c8_" + y, "is": "won"}},
+            {"do": "set", "key": pr(k, z), "value": "won", "when": {"var": "c8_" + z, "is": "won"}},
+            {"do": "dialogue", "id": "c8_goyo_won", "delay": 60},
+            {"do": "set", "key": "c8_bells", "value": "won", "when": w},
+            {"do": "journal", "type": "story", "key": "c8_bells", "text": "바위골시티에서 11번 도로의 낙석 경보 종 세 개를 되찾았다. 윗단 북쪽 전망 자리에 누군가 서 있다고 한다.", "when": w},
+            {"do": "next", "when": w}]
+c8_on = {"c8_lost": [{"do": "heal"}, {"do": "dialogue", "id": "c8_goyo_lost", "delay": 60}]}
+C8_SPOTS = {"a": [-78.5, 79, 940.5], "b": [-63.5, 87, 952.5], "c": [-49.5, 95, 986.5]}
+for k in "abc":
+    c8_on["c8_fight_" + k] = [{"do": "battle", "tag": "cbv.q.goyo8" + k, "trainer": "goyo_c8_" + k, "win": "c8_won_" + k, "lose": "c8_lost", "delay": 10}]
+    c8_on["c8_won_" + k] = c8_won(k)
+    dialogues["c8_goyo_" + k] = json.loads(json.dumps(dialogues["c8_goyo"]).replace("cbvq c8_fight", "cbvq c8_fight_" + k))
+dialogues.pop("c8_goyo")
+C8_REWARD = [{"do": "money", "amount": 9000}, {"do": "give", "item": "cobblemon:max_revive", "count": 2}]
+MORU = {"dim": "cbv:hanul", "pos": [-104.5, 71, 957.5]}
+TOP8 = {"dim": "cbv:hanul", "pos": [-50.5, 95, 901.5]}
+GYM8 = {"dim": "cbv:hanul", "pos": [-46.5, 96, 948.5]}
+def c8_say(v): return [{"do": "set", "key": "c8_choice", "value": v}, {"do": "dialogue", "id": "c8_ara_after", "delay": 10}]
+CH8 = {
+    "id": "c8", "name": "사라진 종소리", "need_badges": 7, "skip_badges": 9,
+    "recap": ["배를 타고 절벽의 도시 바위골시티에 닿았다.", "11번 도로의 낙석 경보 종을 숨긴 고요단 단원 셋을 막고,", "전망 자리에서 망설이는 아라와 이야기하고 마루와 겨뤘다.", "바위골시티 체육관에서 여덟 번째 배지를 얻었다."],
+    "skipped": C8_REWARD,
+    "steps": [
+        {"id": "port", "goal": "불씨섬 서쪽 선착장에서 배를 타고 바위골시티에 가 보자", "at": {"dim": "cbv:hanul", "pos": [-109.5, 71, 950.5]},
+         "auto": {"arrive": 16}, "on": {"arrive": [{"do": "next"}]}},
+        {"id": "moru", "goal": "부두 앞의 항만 감독 모루에게 말을 걸어 보자", "at": MORU,
+         "talk": {"moru": "c8_moru"}, "on": {"c8_accept": [{"do": "journal", "type": "story", "key": "c8_city", "text": "바위골시티에서 11번 도로의 낙석 경보 종 세 개가 사라졌다고 한다. 항만 감독 모루 씨 대신 시내를 찾아보기로 했다."}, {"do": "next"}]}},
+        {"id": "bells", "goal": "검은 겉옷을 입은 세 사람을 찾자 (아랫단 · 가운뎃단 바위 광장 · 윗단 남쪽)", "at": {"dim": "cbv:hanul", "pos": C8_SPOTS["a"]},
+         "at_any": [{"pos": C8_SPOTS[k], "when": {"var": "c8_" + k, "not": "won"}} for k in "abc"],
+         "talk": dict([("moru", "c8_moru_wait")] + [("goyo8" + k, [{"when": {"var": "c8_" + k, "is": "won"}, "dialogue": "c8_goyo_done"}, {"dialogue": "c8_goyo_" + k}]) for k in "abc"]),
+         "on": c8_on},
+        {"id": "top", "goal": "윗단 북쪽 끝 전망 자리로 가 보자", "at": TOP8,
+         "talk": {"ara8": [{"when": {"var": "c8_choice", "is": ""}, "dialogue": "c8_ara"}, {"dialogue": "c8_ara_after"}],
+                  "maru8": [{"when": {"var": "c8_choice", "is": ""}, "dialogue": "c8_maru_idle"}, {"dialogue": "c8_maru"}], "moru": "c8_moru_top"},
+         "on": {"c8_say_join": c8_say("join"), "c8_say_self": c8_say("self"),
+                "c8_fight_maru": [{"do": "battle", "tag": "cbv.q.maru8", "trainer": "goyo_maru_c8", "win": "c8_won_maru", "lose": "c8_lost_maru", "delay": 10}],
+                "c8_won_maru": [{"do": "set", "key": "c8_maru", "value": "won"},
+                                {"do": "journal", "type": "story", "key": "c8_top", "text": "바위골 전망 자리에서 마루를 이겼다. 아라는 고요단을 떠날지 망설이고 있다. 가시는 승리의 길 동굴에서 한울의 마지막 길을 닫으려 한다."},
+                                {"do": "dialogue", "id": "c8_maru_won", "delay": 60}, {"do": "next"}],
+                "c8_lost_maru": [{"do": "heal"}, {"do": "dialogue", "id": "c8_maru_lost", "delay": 60}]}},
+        {"id": "report", "goal": "항만 감독 모루에게 소식을 전하자", "at": MORU, "talk": {"moru": "c8_moru_thanks"},
+         "on": {"c8_thanks": C8_REWARD + [{"do": "set", "key": "c8_done", "value": "yes"}, {"do": "sound", "id": "minecraft:entity.experience_orb.pickup", "volume": 0.7, "pitch": 1.0}, {"do": "next"}]}},
+        {"id": "gym8", "goal": "바위골시티 체육관에 도전하자", "at": GYM8, "auto": {"badges": 8}, "on": {"badges": [{"do": "next"}]}},
+        {"id": "after_gym8", "goal": "바위골시티 체육관 안내원에게 말을 걸어 보자", "at": GYM8,
+         "talk": {"g8guide": "c8_guide"},
+         "on": {"c8_heard": [{"do": "journal", "type": "story", "key": "c8_end", "text": "바위골시티 체육관에서 여덟 번째 배지를 얻었다. 한울의 배지를 모두 모았다. 가시는 솔숲시티 북쪽 승리의 길에 있다."}, {"do": "next"}]}}
+    ],
+    "complete": []
+}
+C8_NPCS = {
+    "moru": {"tag": "cbv.q.moru", "rules": [{"when": {"var": "c8_done", "is": "yes"}, "dialogue": "c8_moru_done"}]},
+    "ara8": {"tag": "cbv.q.ara8", "idle": "c8_ara_idle", "rules": [{"when": {"var": "c8_maru", "is": "won"}, "dialogue": "c8_ara_end"}]},
+    "maru8": {"tag": "cbv.q.maru8", "idle": "c8_maru_idle"},
+    "g8guide": {"tag": "cbv.q.g8guide"},
+}
+for k in "abc":
+    C8_NPCS["goyo8" + k] = {"tag": "cbv.q.goyo8" + k, "idle": "c8_goyo_idle", "rules": [{"when": {"var": "c8_" + k, "is": "won"}, "dialogue": "c8_goyo_done"}]}
+
 quest = {
     "_설명": "메인 퀘스트. 플레이어마다 따로 진행돼요. chapters 의 단계(steps)를 위에서부터 차례로 밟아요. 단계의 talk 는 '인물 → 대화'(조건별로 나누려면 [{when,dialogue}] 목록), on 은 '사건 → 동작 목록'. 동작(do): next(다음 단계), goto(step), set(key,value), starter(by,texts), give(item,count), money(amount), journal(key,text 또는 by+texts), run(command), dialogue(id), battle(tag,trainer,win,lose), title, sound, tag(add/remove), heal. 모든 동작에 when{var,is,not,has_starter,tag,not_tag} 과 delay(틱)를 붙일 수 있어요. 인물은 개체에 붙인 태그로 알아봐요. 관리자: /cbvquest status|event|advance|set|reset|dialogue. 고친 뒤 /cbvcore reload",
     "enabled": False,
@@ -943,4 +1050,9 @@ if "--c7" in sys.argv:
     quest["npcs"].update(C7_NPCS)
 else:
     [dialogues.pop(k) for k in list(dialogues) if k.startswith("c7_")]
+if "--c8" in sys.argv:
+    quest["chapters"].append(CH8)
+    quest["npcs"].update(C8_NPCS)
+else:
+    [dialogues.pop(k) for k in list(dialogues) if k.startswith("c8_")]
 json.dump(quest, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=2)
