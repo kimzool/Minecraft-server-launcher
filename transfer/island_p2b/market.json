@@ -1,5 +1,5 @@
 {
- "_설명": "섬 출하함·시장 설정. prices: 아이템 하나 값(돈). '이름*' 처럼 별표를 쓸 수 있고, 위에 있는 줄이 먼저예요. 출하함은 이름이 bin_name 인 통(barrel)이고, settle_minutes 분마다(60 = 매시 정각) 안의 물건이 팔려 섬 주인에게 돈이 들어가요. 하루 한도와 오늘의 시세는 매일 rollover_hour 시에 새로 시작해요. 시장 NPC(태그 cbv.market)는 바로 팔기(instant_rate 배)와 섬 상점을 열어요. 하루 한도: daily_full 까지는 제값, 넘으면 over_rate 배. 한 품목을 하루 item_soft_cap 개 넘게 팔면 그 뒤는 item_over_rate 배. 시세: featured_pool 에서 featured_count 개가 featured_bonus 배. featured_every 가 slot 이면 정산 구간마다(매시), day 면 장날마다 바뀌어요. 고친 뒤 /cbvcore reload.",
+ "_설명": "섬 출하함·시장 설정. prices: 아이템 하나 값(돈). '이름*' 처럼 별표를 쓸 수 있고, 위에 있는 줄이 먼저예요. 출하함은 이름이 bin_name 인 통(barrel)이고, 주인·일꾼이 출하함을 열면 그때부터 settle_minutes 분(기본 60) 뒤에 안의 물건이 팔려 섬 주인에게 돈이 들어가요. 하루 한도는 매일 rollover_hour 시에 새로 시작하고, 그때 열지 않고 넣은 출하함도 한 번 팔려요. 시장 NPC(태그 cbv.market)는 바로 팔기(instant_rate 배)와 섬 상점을 열어요. 하루 한도: daily_full 까지는 제값, 넘으면 over_rate 배. 한 품목을 하루 item_soft_cap 개 넘게 팔면 그 뒤는 item_over_rate 배. 시세: featured_pool 에서 featured_count 개가 featured_bonus 배. featured_every 가 slot 이면 바뀐 때부터 settle_minutes 분마다, day 면 장날마다 바뀌어요. 고친 뒤 /cbvcore reload.",
  "enabled": true,
  "currency": {
   "name": "돈",
