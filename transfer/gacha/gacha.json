@@ -1,0 +1,783 @@
+{
+ "_설명": "캡슐 뽑기. 태그 cbv.gacha 가 붙은 개체(뽑기 기계)를 우클릭하면 열려요(/cbvgacha open 으로도). currency: 뽑기 화폐(점수판 objective 에 저장, /빛조각 으로 확인, 관리자 /cbvshard give|take|set|get). buy: 다른 점수판 화폐(섬의 돈)로 빛조각 사기 — objective 가 있어야 버튼이 보여요, price 는 빛조각 1개 값, daily_limit 하루 한도. 캡슐: price(빛조각), pity(이 횟수 안에 rare 확정, 0=없음), exchange_cost(rare 아닌 게 나올 때마다 포인트 1, 이만큼 모으면 rare 하나 골라 교환, 0=없음). pool: item, count(숫자 또는 [최소,최대]), weight, rare(★), announce(서버 전체 알림), label(이름 바꾸기). 퀘스트 보상 동작 {\"do\":\"shards\",\"amount\":3}. 확률 확인: /cbvgacha status, /cbvgacha sim <캡슐> 10000. 고친 뒤 /cbvcore reload",
+ "enabled": false,
+ "open_anywhere": false,
+ "machine_tag": "cbv.gacha",
+ "currency": {
+  "name": "빛조각",
+  "unit": "개",
+  "objective": "cbv.shard",
+  "color": "light_purple"
+ },
+ "buy": {
+  "name": "돈",
+  "objective": "",
+  "price": 5000,
+  "daily_limit": 10,
+  "amounts": [
+   1,
+   5,
+   10
+  ]
+ },
+ "capsules": [
+  {
+   "id": "mega",
+   "name": "메가 캡슐",
+   "color": "light_purple",
+   "icon": "mega_showdown:keystone",
+   "price": 5,
+   "pity": 40,
+   "exchange_cost": 30,
+   "desc": [
+    "메가스톤이 약 5% 확률로 나와요",
+    "전설·환상 메가스톤은 나오지 않아요"
+   ],
+   "pool": [
+    {
+     "item": "cobblemon:exp_candy_s",
+     "count": [
+      2,
+      4
+     ],
+     "weight": 30
+    },
+    {
+     "item": "cobblemon:exp_candy_m",
+     "count": [
+      1,
+      3
+     ],
+     "weight": 25
+    },
+    {
+     "item": "cobblemon:exp_candy_l",
+     "count": 1,
+     "weight": 12
+    },
+    {
+     "item": "cobblemon:rare_candy",
+     "count": 1,
+     "weight": 8
+    },
+    {
+     "item": "cobblemon:ability_capsule",
+     "weight": 5
+    },
+    {
+     "item": "cobblemon:pp_up",
+     "weight": 10
+    },
+    {
+     "item": "cobblemon:hp_up",
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:abomasite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:absolite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:aerodactylite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:aggronite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:alakazite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:altarianite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:ampharosite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:audinite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:banettite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:beedrillite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:blastoisinite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:blazikenite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:cameruptite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:charizardite_x",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:charizardite_y",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:galladite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:garchompite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:gardevoirite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:gengarite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:glalitite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:gyaradosite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:heracronite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:houndoominite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:kangaskhanite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:lopunnite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:lucarionite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:manectite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:mawilite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:medichamite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:metagrossite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:pidgeotite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:pinsirite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:sablenite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:salamencite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:scizorite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:sceptilite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:sharpedonite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:slowbronite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:steelixite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:swampertite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:tyranitarite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:venusaurite",
+     "weight": 0.119,
+     "rare": true,
+     "announce": true
+    }
+   ]
+  },
+  {
+   "id": "z",
+   "name": "Z 캡슐",
+   "color": "yellow",
+   "icon": "mega_showdown:z_ring",
+   "price": 5,
+   "pity": 20,
+   "exchange_cost": 20,
+   "desc": [
+    "타입 Z크리스탈 약 10%",
+    "전용 Z크리스탈(피카츄·이브이 등) 약 3%"
+   ],
+   "pool": [
+    {
+     "item": "cobblemon:exp_candy_s",
+     "count": [
+      2,
+      4
+     ],
+     "weight": 30
+    },
+    {
+     "item": "cobblemon:exp_candy_m",
+     "count": [
+      1,
+      3
+     ],
+     "weight": 25
+    },
+    {
+     "item": "cobblemon:exp_candy_l",
+     "count": 1,
+     "weight": 12
+    },
+    {
+     "item": "cobblemon:rare_candy",
+     "count": 1,
+     "weight": 8
+    },
+    {
+     "item": "cobblemon:pp_up",
+     "weight": 10
+    },
+    {
+     "item": "cobblemon:hp_up",
+     "weight": 10
+    },
+    {
+     "item": "mega_showdown:buginium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:darkinium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:dragonium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:electrium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:fairium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:fightinium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:firium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:flyinium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:ghostium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:grassium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:groundium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:icium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:normalium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:poisonium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:psychium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:rockium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:steelium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:waterium_z",
+     "weight": 0.6066,
+     "rare": true,
+     "announce": false
+    },
+    {
+     "item": "mega_showdown:aloraichium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:decidium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:eevium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:incinium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:kommonium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:lycanium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:mimikium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:pikanium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:pikashunium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:primarium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    },
+    {
+     "item": "mega_showdown:snorlium_z",
+     "weight": 0.2978,
+     "rare": true,
+     "announce": true
+    }
+   ]
+  },
+  {
+   "id": "dynamax",
+   "name": "다이 캡슐",
+   "color": "red",
+   "icon": "mega_showdown:dynamax_band",
+   "price": 3,
+   "pity": 10,
+   "exchange_cost": 0,
+   "desc": [
+    "다이버섯(거다이맥스용)이 주로 나와요",
+    "가끔 다이수프·다이맥스 사탕"
+   ],
+   "pool": [
+    {
+     "item": "mega_showdown:max_mushroom",
+     "count": 1,
+     "weight": 45
+    },
+    {
+     "item": "mega_showdown:max_mushroom",
+     "count": 2,
+     "weight": 25
+    },
+    {
+     "item": "cobblemon:exp_candy_m",
+     "count": [
+      1,
+      3
+     ],
+     "weight": 15
+    },
+    {
+     "item": "mega_showdown:max_soup",
+     "count": 1,
+     "weight": 7,
+     "rare": true
+    },
+    {
+     "item": "mega_showdown:max_mushroom",
+     "count": 4,
+     "weight": 5,
+     "rare": true
+    },
+    {
+     "item": "mega_showdown:dynamax_candy",
+     "count": 1,
+     "weight": 3,
+     "rare": true,
+     "announce": true
+    }
+   ]
+  },
+  {
+   "id": "tera",
+   "name": "테라 캡슐",
+   "color": "aqua",
+   "icon": "mega_showdown:tera_orb",
+   "price": 3,
+   "pity": 30,
+   "exchange_cost": 0,
+   "desc": [
+    "랜덤 타입 테라조각 8~15개",
+    "테라 타입을 바꾸려면 같은 조각 50개",
+    "아주 가끔 스텔라 조각"
+   ],
+   "pool": [
+    {
+     "item": "mega_showdown:bug_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:dark_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:dragon_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:electric_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:fairy_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:fighting_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:fire_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:flying_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:ghost_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:grass_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:ground_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:ice_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:normal_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:poison_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:psychic_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:rock_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:steel_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "mega_showdown:water_tera_shard",
+     "count": [
+      8,
+      15
+     ],
+     "weight": 5
+    },
+    {
+     "item": "cobblemon:exp_candy_m",
+     "count": [
+      1,
+      2
+     ],
+     "weight": 7
+    },
+    {
+     "item": "mega_showdown:stellar_tera_shard",
+     "count": [
+      5,
+      10
+     ],
+     "weight": 3.0,
+     "rare": true,
+     "announce": true
+    }
+   ]
+  }
+ ]
+}
