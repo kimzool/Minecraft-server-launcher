@@ -1,0 +1,513 @@
+{
+ "_설명": "journal.json 에 더할 알비아 줄. regions 에 1줄, places 에 25줄(장소 11 + 사진 명소 14), advancements 에 스탬프 5줄. 한울 줄은 바꾸지 않고 추가만 해요. 도로·황야 상자는 초안이라 서로 조금 겹쳐요.",
+ "regions": [
+  {
+   "id": "albia",
+   "name": "알비아지방",
+   "color": "green",
+   "dims": [
+    "cbv:albia",
+    "cbv:albia_gym"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "albia",
+   "region": "albia",
+   "name": "알비아지방",
+   "kind": "region",
+   "dim": "cbv:albia",
+   "box": [
+    0,
+    0,
+    2047,
+    1535
+   ],
+   "need_badges": 0,
+   "lines": [
+    "알비아지방에 첫발을 디뎠다. 비 냄새와 기적 소리가 났다.",
+    "돌담과 벽돌의 땅, 알비아지방에 도착했다."
+   ]
+  },
+  {
+   "id": "heatherbrook",
+   "region": "albia",
+   "name": "헤더브룩마을",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    935,
+    1275,
+    1065,
+    1385
+   ],
+   "need_badges": 0,
+   "lines": [
+    "양 울음과 기적 소리가 들리는 헤더브룩마을에 도착했다.",
+    "꿀색 돌집이 모인 헤더브룩마을을 둘러보았다."
+   ]
+  },
+  {
+   "id": "albia_r1",
+   "region": "albia",
+   "name": "1번 도로 · 양떼 언덕길",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    786,
+    1236,
+    934,
+    1352
+   ],
+   "need_badges": 0,
+   "lines": [
+    "돌담 사이로 난 양떼 언덕길을 걸었다.",
+    "양 떼 사이 풀숲을 헤치며 1번 도로에 들어섰다."
+   ]
+  },
+  {
+   "id": "millbridge",
+   "region": "albia",
+   "name": "밀브리지시티",
+   "kind": "city",
+   "dim": "cbv:albia",
+   "box": [
+    612,
+    1160,
+    785,
+    1305
+   ],
+   "need_badges": 0,
+   "lines": [
+    "물레방아 소리가 들리는 밀브리지시티에 도착했다.",
+    "운하를 따라 밀브리지시티의 거리를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "albia_r2",
+   "region": "albia",
+   "name": "2번 도로 · 바닷바람 둑길",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    341,
+    1240,
+    611,
+    1380
+   ],
+   "need_badges": 1,
+   "lines": [
+    "운하 둑을 따라 바닷바람 둑길에 들어섰다.",
+    "갈대밭 너머로 바다 냄새가 나기 시작했다."
+   ]
+  },
+  {
+   "id": "saltcliff",
+   "region": "albia",
+   "name": "솔트클리프",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    170,
+    1335,
+    340,
+    1495
+   ],
+   "need_badges": 1,
+   "lines": [
+    "하얀 절벽의 항구 마을 솔트클리프에 도착했다.",
+    "갈모매가 우는 솔트클리프 항구를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "albia_r3",
+   "region": "albia",
+   "name": "3번 도로 · 철길 계곡",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    341,
+    967,
+    700,
+    1334
+   ],
+   "need_badges": 2,
+   "lines": [
+    "해안을 떠나 철길 계곡으로 들어섰다.",
+    "짓다 만 철교 아래를 지나 내륙으로 걸었다."
+   ]
+  },
+  {
+   "id": "moor_s",
+   "region": "albia",
+   "name": "대황야 그레이무어 남부",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    780,
+    800,
+    1240,
+    966
+   ],
+   "need_badges": 2,
+   "lines": [
+    "헤더가 끝없이 핀 대황야 그레이무어에 들어섰다.",
+    "울타리 없는 황야를 처음 걸었다. 바람이 셌다."
+   ]
+  },
+  {
+   "id": "coppergate",
+   "region": "albia",
+   "name": "코퍼게이트시티",
+   "kind": "city",
+   "dim": "cbv:albia",
+   "box": [
+    540,
+    700,
+    750,
+    966
+   ],
+   "need_badges": 2,
+   "lines": [
+    "굴뚝 연기가 오르는 코퍼게이트시티에 도착했다.",
+    "구리 철교 아래로 코퍼게이트시티의 거리를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "albia_r4",
+   "region": "albia",
+   "name": "4번 도로 · 운하 계단 수문",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    751,
+    967,
+    1195,
+    1110
+   ],
+   "need_badges": 3,
+   "lines": [
+    "계단처럼 오르는 수문을 따라 4번 도로를 걸었다.",
+    "운하의 좁은 배와 나란히 옥스웰 쪽으로 걸었다."
+   ]
+  },
+  {
+   "id": "oxwell",
+   "region": "albia",
+   "name": "옥스웰시티",
+   "kind": "city",
+   "dim": "cbv:albia",
+   "box": [
+    1196,
+    986,
+    1406,
+    1176
+   ],
+   "need_badges": 3,
+   "lines": [
+    "첨탑과 종소리의 대학 도시 옥스웰에 도착했다.",
+    "둥근 도서관이 보이는 옥스웰시티의 거리를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "spot_hb_green",
+   "region": "albia",
+   "name": "헤더브룩 풀밭 언덕",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1022,
+    1329,
+    1024,
+    1331
+   ],
+   "need_badges": 0,
+   "lines": [
+    "양 떼 너머로 헤더브룩의 꿀색 지붕을 바라보았다.",
+    "기적 소리가 들리는 풀밭에서 마을을 한참 내려다보았다."
+   ]
+  },
+  {
+   "id": "spot_r1_wall",
+   "region": "albia",
+   "name": "양떼 언덕길 돌담 쉼터",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    865,
+    1300,
+    867,
+    1302
+   ],
+   "need_badges": 0,
+   "lines": [
+    "돌담에 기대어 양떼 언덕길을 돌아보았다.",
+    "언덕 너머로 이어지는 돌담을 눈으로 따라갔다."
+   ]
+  },
+  {
+   "id": "spot_mb_mill",
+   "region": "albia",
+   "name": "물레방아 다리 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    690,
+    1239,
+    692,
+    1241
+   ],
+   "need_badges": 0,
+   "lines": [
+    "물레방아가 도는 소리를 들으며 운하를 내려다보았다.",
+    "물레방아 다리 옆에서 운하 배가 지나가는 것을 보았다."
+   ]
+  },
+  {
+   "id": "spot_mb_quay",
+   "region": "albia",
+   "name": "운하 둑 끝",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    767,
+    1271,
+    769,
+    1273
+   ],
+   "need_badges": 0,
+   "lines": [
+    "운하 둑 끝에서 밀브리지의 시계탑을 올려다보았다.",
+    "물에 비친 밀브리지를 한참 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_r2_windmill",
+   "region": "albia",
+   "name": "바닷바람 풍차 언덕",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    487,
+    1299,
+    489,
+    1301
+   ],
+   "need_badges": 1,
+   "lines": [
+    "풍차 날개 사이로 바다가 반짝이는 것을 보았다.",
+    "바닷바람 풍차 아래에서 소금기 섞인 바람을 맞았다."
+   ]
+  },
+  {
+   "id": "spot_sc_light",
+   "region": "albia",
+   "name": "하얀 등대 곶",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    199,
+    1457,
+    201,
+    1459
+   ],
+   "need_badges": 1,
+   "lines": [
+    "하얀 절벽 끝에서 등대와 바다를 함께 담았다.",
+    "등대 곶에 서니 수평선이 둥글게 보였다."
+   ]
+  },
+  {
+   "id": "spot_sc_harbour",
+   "region": "albia",
+   "name": "솔트클리프 광장 닻 기념비",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    275,
+    1391,
+    277,
+    1393
+   ],
+   "need_badges": 1,
+   "lines": [
+    "닻 기념비 옆에서 항구의 돛대들을 세어 보았다.",
+    "갈모매 소리 가득한 항구를 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_r3_viaduct",
+   "region": "albia",
+   "name": "짓다 만 철교 아래",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    611,
+    1077,
+    613,
+    1079
+   ],
+   "need_badges": 2,
+   "lines": [
+    "짓다 만 철교의 아치를 올려다보았다.",
+    "철길 계곡에서 끊긴 철교를 한참 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_moor_shelter",
+   "region": "albia",
+   "name": "그레이무어 헤더 언덕",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1004,
+    886,
+    1006,
+    888
+   ],
+   "need_badges": 2,
+   "lines": [
+    "끝없이 이어진 헤더 들판을 언덕에서 내려다보았다.",
+    "황야 한가운데에서 바람 소리만 듣고 서 있었다."
+   ]
+  },
+  {
+   "id": "spot_cg_bridge",
+   "region": "albia",
+   "name": "구리 철교 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    719,
+    898,
+    721,
+    900
+   ],
+   "need_badges": 2,
+   "lines": [
+    "푸르게 녹슨 구리 철교와 굴뚝 연기를 함께 보았다.",
+    "구리 철교 아래에서 코퍼게이트의 굴뚝을 세어 보았다."
+   ]
+  },
+  {
+   "id": "spot_cg_park",
+   "region": "albia",
+   "name": "구리잎 공원 연주 무대",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    680,
+    735,
+    682,
+    737
+   ],
+   "need_badges": 2,
+   "lines": [
+    "구리잎 공원에서 톱니바퀴 기념비를 바라보았다.",
+    "연주 무대 앞 잔디에서 잠깐 쉬어 갔다."
+   ]
+  },
+  {
+   "id": "spot_r4_locks",
+   "region": "albia",
+   "name": "운하 계단 수문 둑",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1089,
+    1089,
+    1091,
+    1091
+   ],
+   "need_badges": 3,
+   "lines": [
+    "물이 계단처럼 오르는 수문을 내려다보았다.",
+    "좁은 배가 수문을 오르는 모습을 지켜보았다."
+   ]
+  },
+  {
+   "id": "spot_ox_library",
+   "region": "albia",
+   "name": "둥근 도서관 잔디밭",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1322,
+    1031,
+    1324,
+    1033
+   ],
+   "need_badges": 3,
+   "lines": [
+    "둥근 도서관의 돔을 잔디밭에서 올려다보았다.",
+    "첨탑과 돔이 한눈에 들어오는 자리를 찾았다."
+   ]
+  },
+  {
+   "id": "spot_ox_river",
+   "region": "albia",
+   "name": "옥스 강 납작배 둑",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1243,
+    1075,
+    1245,
+    1077
+   ],
+   "need_badges": 3,
+   "lines": [
+    "옥스 강을 미끄러지는 납작배를 바라보았다.",
+    "강둑에서 대학 첨탑이 물에 비치는 것을 보았다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.heatherbrook",
+   "type": "stamp",
+   "region": "albia",
+   "name": "헤더브룩마을 스탬프",
+   "lines": [
+    "헤더브룩마을 스탬프대에서 양 도장을 찍었다."
+   ]
+  },
+  {
+   "tag": "cbv.stamp.albia.millbridge",
+   "type": "stamp",
+   "region": "albia",
+   "name": "밀브리지시티 스탬프",
+   "lines": [
+    "밀브리지시티 스탬프대에서 물레방아 도장을 찍었다."
+   ]
+  },
+  {
+   "tag": "cbv.stamp.albia.saltcliff",
+   "type": "stamp",
+   "region": "albia",
+   "name": "솔트클리프 스탬프",
+   "lines": [
+    "솔트클리프 스탬프대에서 등대 도장을 찍었다."
+   ]
+  },
+  {
+   "tag": "cbv.stamp.albia.coppergate",
+   "type": "stamp",
+   "region": "albia",
+   "name": "코퍼게이트시티 스탬프",
+   "lines": [
+    "코퍼게이트시티 스탬프대에서 구리 철교 도장을 찍었다."
+   ]
+  },
+  {
+   "tag": "cbv.stamp.albia.oxwell",
+   "type": "stamp",
+   "region": "albia",
+   "name": "옥스웰시티 스탬프",
+   "lines": [
+    "옥스웰시티 스탬프대에서 둥근 도서관 도장을 찍었다."
+   ]
+  }
+ ]
+}

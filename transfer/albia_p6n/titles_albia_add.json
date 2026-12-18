@@ -1,0 +1,95 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 알비아 칭호 6개 (숨은 칭호 2개). albia_stamp5 의 키 이름(adv:태그)은 cbvcore 가 태그 스탬프를 기록하는 키와 맞는지 확인이 필요해요. 지방 전체(all) 칭호와 배지 칭호는 체육관과 나머지 시티를 만든 뒤 추가해요.",
+ "titles": [
+  {
+   "id": "albia_first_step",
+   "name": "✧ 알비아의 첫 발자국",
+   "grade": "common",
+   "desc": "알비아지방에 첫발을 디뎠다.",
+   "condition": {
+    "type": "key",
+    "key": "place:albia"
+   }
+  },
+  {
+   "id": "albia_moor_walker",
+   "name": "❁ 황야를 걸은 자",
+   "grade": "common",
+   "desc": "대황야 그레이무어를 걸었다.",
+   "condition": {
+    "type": "key",
+    "key": "place:moor_s"
+   }
+  },
+  {
+   "id": "albia_lock_climber",
+   "name": "≋ 수문 계단을 오른 자",
+   "grade": "common",
+   "desc": "4번 도로 운하 계단 수문을 따라 걸었다.",
+   "condition": {
+    "type": "key",
+    "key": "place:albia_r4"
+   }
+  },
+  {
+   "id": "albia_stamp5",
+   "name": "✎ 알비아 도장 수집가",
+   "grade": "rare",
+   "desc": "알비아 스탬프 다섯 개를 모았다.",
+   "condition": {
+    "type": "keys",
+    "keys": [
+     "adv:cbv.stamp.albia.heatherbrook",
+     "adv:cbv.stamp.albia.millbridge",
+     "adv:cbv.stamp.albia.saltcliff",
+     "adv:cbv.stamp.albia.coppergate",
+     "adv:cbv.stamp.albia.oxwell"
+    ]
+   }
+  },
+  {
+   "id": "albia_rain_windmill",
+   "name": "☂ 빗속의 풍차지기",
+   "grade": "rare",
+   "desc": "비 오는 날 바닷바람 풍차 아래에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:albia",
+    "box": [
+     482,
+     70,
+     1286,
+     494,
+     90,
+     1302
+    ],
+    "weather": "rain",
+    "time": "any",
+    "need_badges": 1
+   },
+   "hidden": true
+  },
+  {
+   "id": "albia_night_library",
+   "name": "☾ 한밤의 열람객",
+   "grade": "common",
+   "desc": "밤에 옥스웰 둥근 도서관에 들어갔다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:albia",
+    "box": [
+     1319,
+     73,
+     1010,
+     1333,
+     78,
+     1024
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 3
+   },
+   "hidden": true
+  }
+ ]
+}
