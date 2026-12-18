@@ -1,0 +1,42 @@
+{
+ "_설명": "개인 섬 설정. 섬은 dim 차원에 spacing 칸 간격 격자로 하나씩 생겨요. need_badges: badge_objective 점수가 이 값 이상이어야 섬을 받을 수 있어요. levels: 섬 단계별 반지름(지을 수 있는 범위). 고친 뒤 /cbvcore reload. 섬 데이터는 월드 폴더 cbvcore/islands.json 에 저장돼요.",
+ "enabled": true,
+ "dim": "cbv:islands",
+ "spacing": 1024,
+ "sea_level": 62,
+ "need_badges": 1,
+ "badge_objective": "cbv.badges",
+ "max_members": 4,
+ "build_margin": 8,
+ "leave_margin": 48,
+ "levels": [
+  {"radius": 24},
+  {"radius": 40, "price": 50000},
+  {"radius": 64, "price": 150000},
+  {"radius": 96, "price": 400000},
+  {"radius": 128, "price": 1000000}
+ ],
+ "starter_chest": [
+  {"item": "minecraft:wheat_seeds", "count": 32},
+  {"item": "minecraft:carrot", "count": 8},
+  {"item": "minecraft:potato", "count": 8},
+  {"item": "minecraft:beetroot_seeds", "count": 16},
+  {"item": "minecraft:pumpkin_seeds", "count": 4},
+  {"item": "minecraft:melon_seeds", "count": 4},
+  {"item": "minecraft:sugar_cane", "count": 4},
+  {"item": "minecraft:bone_meal", "count": 16},
+  {"item": "minecraft:stone_hoe", "count": 1},
+  {"item": "minecraft:bread", "count": 8}
+ ],
+ "text": {
+  "not_enabled": "섬은 아직 준비 중이에요.",
+  "need_badges": "섬은 배지 {n}개를 모으면 받을 수 있어요. 항구의 섬지기에게 다시 와 줘.",
+  "created": "새 섬이 생겼어요! 집 옆 상자에 씨앗을 넣어 두었어요.",
+  "arrive": "{owner}의 섬",
+  "deny": "남의 섬에서는 블록을 바꿀 수 없어요.",
+  "deny_sea": "섬 밖 바다에는 지을 수 없어요.",
+  "too_far": "더 나가면 길을 잃어요. 섬으로 돌아왔어요.",
+  "no_island": "아직 섬이 없어요. 항구의 섬지기에게 가 보세요.",
+  "closed": "그 섬은 닫혀 있어요."
+ }
+}
