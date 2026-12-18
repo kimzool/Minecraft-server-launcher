@@ -1,0 +1,142 @@
+{
+ "_설명": "journal.json 에 더할 P7 줄. places 에 7줄(장소 3 + 사진 명소 4), advancements 에 스탬프 1줄. 이미 넣은 알비아 줄과 한울 줄은 바꾸지 않고 추가만 해요.",
+ "places": [
+  {
+   "id": "albia_r5",
+   "region": "albia",
+   "name": "5번 도로 · 안개 고갯길",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    1241,
+    770,
+    1345,
+    985
+   ],
+   "need_badges": 4,
+   "lines": [
+    "대학 정원을 뒤로하고 안개 고갯길을 올랐다.",
+    "고개를 넘자 헤더 들판 위로 안개가 깔려 있었다."
+   ]
+  },
+  {
+   "id": "moor_n",
+   "region": "albia",
+   "name": "대황야 그레이무어 북부",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    820,
+    645,
+    1240,
+    800
+   ],
+   "need_badges": 4,
+   "lines": [
+    "안개 짙은 대황야 북부에 들어섰다. 팻말만 보고 걸었다.",
+    "바위와 고사리뿐인 북쪽 황야를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "blackmoor",
+   "region": "albia",
+   "name": "블랙모어",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    1000,
+    512,
+    1166,
+    644
+   ],
+   "need_badges": 4,
+   "lines": [
+    "호수와 가스등의 안개 마을 블랙모어에 도착했다.",
+    "쌍둥이 탑 저택이 호수에 비치는 블랙모어의 거리를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "spot_r5_pass",
+   "region": "albia",
+   "name": "안개 고개 마루",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1279,
+    873,
+    1281,
+    875
+   ],
+   "need_badges": 4,
+   "lines": [
+    "고개 마루에서 돌아보니 옥스웰의 첨탑이 안개 위로 솟아 있었다.",
+    "안개 고갯길 꼭대기에서 지나온 길을 내려다보았다."
+   ]
+  },
+  {
+   "id": "spot_moorn_abbey",
+   "region": "albia",
+   "name": "그레이무어 수도원 터",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    981,
+    711,
+    983,
+    713
+   ],
+   "need_badges": 4,
+   "lines": [
+    "지붕 없는 수도원 벽 사이로 안개가 흘러가는 것을 보았다.",
+    "무너진 수도원 터에서 바람 소리만 듣고 서 있었다."
+   ]
+  },
+  {
+   "id": "spot_bm_lake",
+   "region": "albia",
+   "name": "호숫가 저택 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1043,
+    597,
+    1045,
+    599
+   ],
+   "need_badges": 4,
+   "lines": [
+    "호수 너머로 쌍둥이 탑 저택이 물에 비치는 것을 보았다.",
+    "푸른 등불이 떠 있는 호수를 한참 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_bm_lamp",
+   "region": "albia",
+   "name": "가스등 공원",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1110,
+    589,
+    1112,
+    591
+   ],
+   "need_badges": 4,
+   "lines": [
+    "가스등이 하나둘 켜지는 공원에서 잠깐 쉬어 갔다.",
+    "안개 속에 번지는 가스등 불빛을 세어 보았다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.blackmoor",
+   "type": "stamp",
+   "region": "albia",
+   "name": "블랙모어 스탬프",
+   "lines": [
+    "블랙모어 스탬프대에서 푸른 등불 도장을 찍었다."
+   ]
+  }
+ ]
+}

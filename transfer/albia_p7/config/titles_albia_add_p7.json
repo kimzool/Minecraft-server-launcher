@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P7 칭호 2개 (숨은 칭호 1개). 스탬프 칭호(albia_stamp5)는 그대로 두고, 알비아 스탬프를 다 만든 뒤 전체 스탬프 칭호를 따로 더해요.",
+ "titles": [
+  {
+   "id": "albia_mist_walker",
+   "name": "☁ 안개를 걷는 자",
+   "grade": "common",
+   "desc": "안개 짙은 대황야 북부를 걸었다.",
+   "condition": {
+    "type": "key",
+    "key": "place:moor_n"
+   }
+  },
+  {
+   "id": "albia_lake_midnight",
+   "name": "☾ 한밤의 호숫가",
+   "grade": "rare",
+   "desc": "밤에 블랙모어 호수 나루 끝에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:albia",
+    "box": [
+     1049,
+     80,
+     571,
+     1058,
+     85,
+     574
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 4
+   },
+   "hidden": true
+  }
+ ]
+}
