@@ -1,0 +1,82 @@
+{
+ "on_battle_start": [
+  {
+   "translatable": "시간표 봤어? 기차는 1분도 안 기다려줘. 나도 마찬가지야!"
+  }
+ ],
+ "on_battle_won": [
+  {
+   "translatable": "지각이야! 다시 와."
+  }
+ ],
+ "on_battle_lost": [
+  {
+   "translatable": "으, 졌다. 시간표대로만 맞추면 문은 열려."
+  }
+ ],
+ "trainer_won": [
+  {
+   "translatable": "지각이야! 다시 와."
+  }
+ ],
+ "trainer_lost": [
+  {
+   "translatable": "또 왔어? 이번엔 정시 출발이다!"
+  }
+ ],
+ "missing_required_trainer": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "missing_required_trainer_leader": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "on_cooldown": [
+  {
+   "translatable": "잠깐 숨 좀 돌리고 하자."
+  }
+ ],
+ "low_level_cap": [
+  {
+   "translatable": "포켓몬 레벨이 아직 상한에 묶여 있어요."
+  }
+ ],
+ "over_level_cap": [
+  {
+   "translatable": "레벨 상한을 넘긴 포켓몬이 있어요. 상한 안의 포켓몬으로 와 주세요."
+  }
+ ],
+ "trainer_busy": [
+  {
+   "translatable": "지금은 다른 승부 중이에요. 잠깐만 기다려 주세요."
+  }
+ ],
+ "player_busy": [
+  {
+   "translatable": "지금 하던 승부부터 끝내고 와요."
+  }
+ ],
+ "missing_pokemon": [
+  {
+   "translatable": "싸울 수 있는 포켓몬이 없어요. 회복하고 오세요."
+  }
+ ],
+ "missing_required_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "wrong_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "unknown_reason": [
+  {
+   "translatable": "지금은 승부할 수 없어요."
+  }
+ ]
+}

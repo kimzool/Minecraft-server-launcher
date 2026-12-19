@@ -1,0 +1,82 @@
+{
+ "on_battle_start": [
+  {
+   "translatable": "마지막 방이야. 색깔을 잘 봐야 할걸? 먼저 나부터!"
+  }
+ ],
+ "on_battle_won": [
+  {
+   "translatable": "바람에 휩쓸렸구나. 숨 고르고 와!"
+  }
+ ],
+ "on_battle_lost": [
+  {
+   "translatable": "와, 강하다. 풍향계 받침 색이랑 같은 깃발을 찾아. 거꾸로 맞추는 거 잊지 말고!"
+  }
+ ],
+ "trainer_won": [
+  {
+   "translatable": "바람에 휩쓸렸구나. 숨 고르고 와!"
+  }
+ ],
+ "trainer_lost": [
+  {
+   "translatable": "코라 관장님은 저 안에 계셔. 나랑 먼저 바람 한 번 더?"
+  }
+ ],
+ "missing_required_trainer": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "missing_required_trainer_leader": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "on_cooldown": [
+  {
+   "translatable": "잠깐 숨 좀 돌리고 하자."
+  }
+ ],
+ "low_level_cap": [
+  {
+   "translatable": "포켓몬 레벨이 아직 상한에 묶여 있어요."
+  }
+ ],
+ "over_level_cap": [
+  {
+   "translatable": "레벨 상한을 넘긴 포켓몬이 있어요. 상한 안의 포켓몬으로 와 주세요."
+  }
+ ],
+ "trainer_busy": [
+  {
+   "translatable": "지금은 다른 승부 중이에요. 잠깐만 기다려 주세요."
+  }
+ ],
+ "player_busy": [
+  {
+   "translatable": "지금 하던 승부부터 끝내고 와요."
+  }
+ ],
+ "missing_pokemon": [
+  {
+   "translatable": "싸울 수 있는 포켓몬이 없어요. 회복하고 오세요."
+  }
+ ],
+ "missing_required_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "wrong_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "unknown_reason": [
+  {
+   "translatable": "지금은 승부할 수 없어요."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "on_battle_start": [
+  {
+   "translatable": "바람 문 셋을 다 열고 왔네. 등대지기는 바람을 읽는 사람을 좋아해. 자, 내 새들이 부는 바람을 받아 봐!"
+  }
+ ],
+ "on_battle_won": [
+  {
+   "translatable": "바람이 아직 네 편이 아니구나. 바다 냄새 한 번 더 맡고 와."
+  }
+ ],
+ "on_battle_lost": [
+  {
+   "translatable": "하하, 졌다! 네 포켓몬들, 돛처럼 바람을 잘 받는구나."
+  }
+ ],
+ "trainer_won": [
+  {
+   "translatable": "바람이 아직 네 편이 아니구나. 바다 냄새 한 번 더 맡고 와."
+  }
+ ],
+ "trainer_lost": [
+  {
+   "translatable": "또 왔어? 배지는 줬지만 바람은 언제든 불어. 한 판 더 하자!"
+  }
+ ],
+ "missing_required_trainer": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "missing_required_trainer_leader": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "on_cooldown": [
+  {
+   "translatable": "잠깐 숨 좀 돌리고 하자."
+  }
+ ],
+ "low_level_cap": [
+  {
+   "translatable": "포켓몬 레벨이 아직 상한에 묶여 있어요."
+  }
+ ],
+ "over_level_cap": [
+  {
+   "translatable": "레벨 상한을 넘긴 포켓몬이 있어요. 상한 안의 포켓몬으로 와 주세요."
+  }
+ ],
+ "trainer_busy": [
+  {
+   "translatable": "지금은 다른 승부 중이에요. 잠깐만 기다려 주세요."
+  }
+ ],
+ "player_busy": [
+  {
+   "translatable": "지금 하던 승부부터 끝내고 와요."
+  }
+ ],
+ "missing_pokemon": [
+  {
+   "translatable": "싸울 수 있는 포켓몬이 없어요. 회복하고 오세요."
+  }
+ ],
+ "missing_required_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "wrong_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "unknown_reason": [
+  {
+   "translatable": "지금은 승부할 수 없어요."
+  }
+ ]
+}

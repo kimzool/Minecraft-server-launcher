@@ -1,0 +1,82 @@
+{
+ "on_battle_start": [
+  {
+   "translatable": "구리 철교를 세운 건 우리 손이야. 마지막 방은 셈이 필요하지. 먼저 내 강철부터!"
+  }
+ ],
+ "on_battle_won": [
+  {
+   "translatable": "철교는 하루아침에 안 서. 다시 와."
+  }
+ ],
+ "on_battle_lost": [
+  {
+   "translatable": "훌륭해. 기억해, 12시 다음은 1시야."
+  }
+ ],
+ "trainer_won": [
+  {
+   "translatable": "철교는 하루아침에 안 서. 다시 와."
+  }
+ ],
+ "trainer_lost": [
+  {
+   "translatable": "브램 영감님은 안에 계셔. 나랑 먼저 한 판?"
+  }
+ ],
+ "missing_required_trainer": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "missing_required_trainer_leader": [
+  {
+   "translatable": "먼저 앞 방의 관원과 겨뤄 주세요."
+  }
+ ],
+ "on_cooldown": [
+  {
+   "translatable": "잠깐 숨 좀 돌리고 하자."
+  }
+ ],
+ "low_level_cap": [
+  {
+   "translatable": "포켓몬 레벨이 아직 상한에 묶여 있어요."
+  }
+ ],
+ "over_level_cap": [
+  {
+   "translatable": "레벨 상한을 넘긴 포켓몬이 있어요. 상한 안의 포켓몬으로 와 주세요."
+  }
+ ],
+ "trainer_busy": [
+  {
+   "translatable": "지금은 다른 승부 중이에요. 잠깐만 기다려 주세요."
+  }
+ ],
+ "player_busy": [
+  {
+   "translatable": "지금 하던 승부부터 끝내고 와요."
+  }
+ ],
+ "missing_pokemon": [
+  {
+   "translatable": "싸울 수 있는 포켓몬이 없어요. 회복하고 오세요."
+  }
+ ],
+ "missing_required_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "wrong_series": [
+  {
+   "translatable": "아직 이 승부를 할 수 없어요."
+  }
+ ],
+ "unknown_reason": [
+  {
+   "translatable": "지금은 승부할 수 없어요."
+  }
+ ]
+}
