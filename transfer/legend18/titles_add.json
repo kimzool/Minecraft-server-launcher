@@ -1,0 +1,101 @@
+[
+ {
+  "id": "lgd_hooh",
+  "name": "✹ 칠색의 날개를 맞이한 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 일곱 빛 날개를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#FF4A3D",
+   "#FF9A2E",
+   "#FFE14D",
+   "#6BD66B",
+   "#4DB8FF",
+   "#8F7BFF"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_lugia",
+  "name": "♆ 깊은 바다의 노래를 들은 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 깊은 바다의 노래를 끝까지 들었다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#C9D3E0",
+   "#F4F8FF",
+   "#8FB4E8"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_terrakion",
+  "name": "▲ 바위산의 울림을 깨운 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 바위의 수호자를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#8C8478",
+   "#B9AE9C",
+   "#E8A04A"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_virizion",
+  "name": "❦ 은솔숲이 길을 내어 준 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 숲의 수호자를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#5FBF5A",
+   "#B9E86B",
+   "#F2A7C0"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_cobalion",
+  "name": "⚔ 강철의 눈길을 받은 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 강철의 수호자를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#4F86C6",
+   "#8FB8E8",
+   "#E8C55A"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_keldeo",
+  "name": "♒ 물길의 맹세를 이은 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "세 수호자와 함께 한울지방의 물가의 주인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#F5EBD7",
+   "#5AA8F0",
+   "#F2C14E"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ }
+]

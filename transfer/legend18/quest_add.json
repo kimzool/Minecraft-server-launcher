@@ -1,0 +1,119 @@
+{
+ "dialogues": {
+  "lgd_keldeo_spot": [
+   {
+    "id": "p0",
+    "speaker": "maru",
+    "lines": [
+     "어, 너… 바위랑 숲이랑 강철의 수호자를 전부 데리고 다니는 거야?",
+     "그럼 이 얘기를 해 줘야겠다. 이 개울을 따라 북쪽으로 쭉 올라가면, 개울이 큰 물과 만나는 물가가 있거든."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "maru",
+    "lines": [
+     "거기서 누가 그 셋을 기다리고 있대. 셋과 같이 다니는 사람을.",
+     "나도 할머니한테 들은 얘기라 진짜인지는 몰라."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_keldeo_spot');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_keldeo_rain": [
+   {
+    "id": "p0",
+    "speaker": "hangyeol",
+    "lines": [
+     "세 수호자를 모두 곁에 두었다고요? 그렇다면 들려드릴 이야기가 있어요.",
+     "개울 북쪽 물가의 주인은 비가 내릴 때에만 모습을 보인대요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "hangyeol",
+    "lines": [
+     "맑은 날에 아무리 기다려도 소용없다고 하더라고요.",
+     "비 오는 날, 물소리가 커질 때 가 보세요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_keldeo_rain');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_keldeo_lead": [
+   {
+    "id": "p0",
+    "speaker": "keeper2",
+    "lines": [
+     "곶에서 오래 바다를 보다 보면 물의 기척을 알게 되지.",
+     "자네 곁의 셋을 보니, 물가의 그 작은 주인을 찾고 있는 모양이군."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "keeper2",
+    "lines": [
+     "물 포켓몬을 맨 앞에 세우게. 그래야 물가의 주인이 다가온다네.",
+     "셋은 이미 자네를 믿고 있으니, 이제 물이 자네를 알아볼 차례일세."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_keldeo_lead');",
+     "q.dialogue.close();"
+    ]
+   }
+  ]
+ },
+ "on": {
+  "lgd_keldeo_spot": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} keldeo spot"
+   }
+  ],
+  "lgd_keldeo_rain": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} keldeo rain"
+   }
+  ],
+  "lgd_keldeo_lead": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} keldeo lead"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "npc": "maru2",
+   "when": {
+    "tag": "cbv.lgd.keldeo.seek",
+    "not_tag": "cbv.lgd.keldeo.c.spot"
+   },
+   "dialogue": "lgd_keldeo_spot"
+  },
+  {
+   "npc": "hangyeol",
+   "when": {
+    "tag": "cbv.lgd.keldeo.seek",
+    "not_tag": "cbv.lgd.keldeo.c.rain"
+   },
+   "dialogue": "lgd_keldeo_rain"
+  },
+  {
+   "npc": "keeper2",
+   "when": {
+    "tag": "cbv.lgd.keldeo.seek",
+    "not_tag": "cbv.lgd.keldeo.c.lead"
+   },
+   "dialogue": "lgd_keldeo_lead"
+  }
+ ]
+}
