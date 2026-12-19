@@ -1,0 +1,452 @@
+# cbv_albia_story.zip → cbv_albia_story_tiers (albia)
+# 관장·라이벌·리그 팀은 꼭 사람이 확인하고 고쳐 주세요.
+
+[a_blackwood_c1_t2]
+  nickit Lv10 → thievul Lv53 (진화, 기술 ["foulplay","quickattack","nightslash","partingshot"])
+  rookidee Lv11 → corviknight Lv53 (진화, 기술 ["bravebird","steelwing","powertrip","swagger"])
+  + squawkabilly Lv52 (채움, Flying 타입, 기술 ["bravebird","uproar","fly","roost"])
+  + emolga Lv52 (채움, Flying 타입, 기술 ["discharge","acrobatics","quickattack","lightscreen"])
+  마릿수 4 · 에이스 Lv53
+
+[a_blackwood_c1_t3]
+  nickit Lv10 → thievul Lv78 (진화, 기술 ["foulplay","quickattack","nightslash","partingshot"])
+  rookidee Lv11 → corviknight Lv78 (진화, 기술 ["bravebird","steelwing","powertrip","swagger"])
+  + yanmega Lv77 (채움, Flying 타입, 기술 ["bugbuzz","airslash","uproar","screech"])
+  + kilowattrel Lv77 (채움, Flying 타입, 기술 ["hurricane","discharge","uproar","agility"])
+  + dodrio Lv77 (채움, Flying 타입, 기술 ["thrash","drillpeck","jumpkick","swordsdance"])
+  마릿수 5 · 에이스 Lv78
+
+[camper_bryce_022b_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  bulbasaur Lv14 → venusaur Lv55 (진화, 기술 ["powerwhip","takedown","petaldance","worryseed"])
+  + decidueye Lv54 (채움, Grass 타입, 기술 ["leafstorm","phantomforce","suckerpunch","featherdance"])
+  + ludicolo Lv54 (채움, Grass 타입, 기술 ["hydropump","energyball","zenheadbutt","watersport"])
+  마릿수 4 · 에이스 Lv55
+
+[camper_bryce_022b_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  bulbasaur Lv14 → venusaur Lv80 (진화, 기술 ["solarbeam","takedown","powerwhip","worryseed"])
+  + gourgeist Lv79 (채움, Grass 타입, 기술 ["phantomforce","seedbomb","moonblast","painsplit"])
+  + abomasnow Lv79 (채움, Grass 타입, 기술 ["woodhammer","blizzard","icepunch","ingrain"])
+  + breloom Lv79 (채움, Grass 타입, 기술 ["dynamicpunch","seedbomb","headbutt","worryseed"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_bulbasaur_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  bulbasaur Lv14 → venusaur Lv55 (진화, 기술 ["powerwhip","takedown","petaldance","worryseed"])
+  + rillaboom Lv54 (채움, Grass 타입, 기술 ["woodhammer","uproar","knockoff","screech"])
+  + tropius Lv54 (채움, Grass 타입, 기술 ["leafstorm","outrage","airslash","synthesis"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_bulbasaur_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  bulbasaur Lv14 → venusaur Lv80 (진화, 기술 ["solarbeam","takedown","powerwhip","worryseed"])
+  + toedscruel Lv79 (채움, Grass 타입, 기술 ["powerwhip","earthpower","hex","growth"])
+  + eldegoss Lv79 (채움, Grass 타입, 기술 ["leafstorm","hypervoice","leaftornado","cottonguard"])
+  + flapple Lv79 (채움, Grass 타입, 기술 ["dragonrush","gravapple","fly","irondefense"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_charmander_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  charmander Lv14 → charizard Lv55 (진화, 기술 ["inferno","airslash","dragonclaw","scaryface"])
+  + typhlosion Lv54 (채움, Fire 타입, 기술 ["eruption","doubleedge","flamethrower","defensecurl"])
+  + torkoal Lv54 (채움, Fire 타입, 기술 ["heatwave","bodyslam","clearsmog","amnesia"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_charmander_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  charmander Lv14 → charizard Lv80 (진화, 기술 ["flareblitz","airslash","dragonclaw","scaryface"])
+  + scovillain Lv79 (채움, Fire 타입, 기술 ["overheat","solarbeam","crunch","worryseed"])
+  + camerupt Lv79 (채움, Fire 타입, 기술 ["eruption","earthquake","takedown","yawn"])
+  + incineroar Lv79 (채움, Fire 타입, 기술 ["flareblitz","darkestlariat","thrash","swagger"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_chespin_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  chespin Lv14 → chesnaught Lv55 (진화, 기술 ["hammerarm","seedbomb","takedown","bulkup"])
+  + torterra Lv54 (채움, Grass 타입, 기술 ["woodhammer","earthquake","crunch","synthesis"])
+  + shiftry Lv54 (채움, Grass 타입, 기술 ["leafstorm","hurricane","suckerpunch","harden"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_chespin_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  chespin Lv14 → chesnaught Lv80 (진화, 기술 ["woodhammer","gigaimpact","hammerarm","painsplit"])
+  + lurantis Lv79 (채움, Grass 타입, 기술 ["solarblade","xscissor","slash","sunnyday"])
+  + shiftry Lv79 (채움, Grass 타입, 기술 ["leafstorm","hurricane","suckerpunch","harden"])
+  + arboliva Lv79 (채움, Grass 타입, 기술 ["petaldance","terrainpulse","petalblizzard","leechseed"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_chikorita_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  chikorita Lv14 → meganium Lv55 (진화, 기술 ["petaldance","bodyslam","petalblizzard","safeguard"])
+  + sceptile Lv54 (채움, Grass 타입, 기술 ["energyball","slam","xscissor","screech"])
+  + cherrim Lv54 (채움, Grass 타입, 기술 ["petalblizzard","takedown","magicalleaf","worryseed"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_chikorita_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  chikorita Lv14 → meganium Lv80 (진화, 기술 ["solarbeam","bodyslam","petaldance","safeguard"])
+  + exeggutor Lv79 (채움, Grass 타입, 기술 ["leafstorm","extrasensory","eggbomb","bestow"])
+  + maractus Lv79 (채움, Grass 타입, 기술 ["petaldance","suckerpunch","peck","cottonguard"])
+  + cradily Lv79 (채움, Grass 타입, 기술 ["energyball","ancientpower","brine","gastroacid"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_chimchar_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  chimchar Lv14 → infernape Lv55 (진화, 기술 ["flareblitz","closecombat","facade","torment"])
+  + torkoal Lv54 (채움, Fire 타입, 기술 ["heatwave","bodyslam","clearsmog","amnesia"])
+  + rapidash Lv54 (채움, Fire 타입, 기술 ["inferno","megahorn","takedown","agility"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_chimchar_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  chimchar Lv14 → infernape Lv80 (진화, 기술 ["ragingfury","closecombat","facade","calmmind"])
+  + darmanitan Lv79 (채움, Fire 타입, 기술 ["flareblitz","superpower","thrash","bellydrum"])
+  + chandelure Lv79 (채움, Fire 타입, 기술 ["overheat","shadowball","smog","minimize"])
+  + heatmor Lv79 (채움, Fire 타입, 기술 ["flareblitz","slash","bugbite","amnesia"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_cyndaquil_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  cyndaquil Lv14 → typhlosion Lv55 (진화, 기술 ["eruption","doubleedge","flamethrower","defensecurl"])
+  + ninetales Lv54 (채움, Fire 타입, 기술 ["fireblast","extrasensory","quickattack","disable"])
+  + coalossal Lv54 (채움, Fire 타입, 기술 ["burnup","ancientpower","rapidspin","stealthrock"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_cyndaquil_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  cyndaquil Lv14 → typhlosion Lv80 (진화, 기술 ["eruption","doubleedge","rollout","defensecurl"])
+  + volcarona Lv79 (채움, Fire 타입, 기술 ["flareblitz","bugbuzz","doubleedge","ragepowder"])
+  + ninetales Lv79 (채움, Fire 타입, 기술 ["fireblast","extrasensory","quickattack","disable"])
+  + ceruledge Lv79 (채움, Fire 타입, 기술 ["flareblitz","solarblade","shadowclaw","allyswitch"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_fennekin_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  fennekin Lv14 → delphox Lv55 (진화, 기술 ["futuresight","flamethrower","shadowball","willowisp"])
+  + camerupt Lv54 (채움, Fire 타입, 기술 ["eruption","earthquake","takedown","yawn"])
+  + typhlosion Lv54 (채움, Fire 타입, 기술 ["eruption","doubleedge","flamethrower","defensecurl"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_fennekin_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  fennekin Lv14 → delphox Lv80 (진화, 기술 ["futuresight","fireblast","shadowball","magicroom"])
+  + ceruledge Lv79 (채움, Fire 타입, 기술 ["flareblitz","solarblade","shadowclaw","allyswitch"])
+  + magmortar Lv79 (채움, Fire 타입, 기술 ["fireblast","hyperbeam","feintattack","sunnyday"])
+  + pyroar Lv79 (채움, Fire 타입, 기술 ["hyperbeam","overheat","crunch","nobleroar"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_froakie_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  froakie Lv14 → greninja Lv55 (진화, 기술 ["nightslash","waterpulse","extrasensory","substitute"])
+  + politoed Lv54 (채움, Water 타입, 기술 ["hydropump","doubleedge","earthpower","watersport"])
+  + crawdaunt Lv54 (채움, Water 타입, 기술 ["crabhammer","crunch","swift","swordsdance"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_froakie_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  froakie Lv14 → greninja Lv80 (진화, 기술 ["hydropump","nightslash","extrasensory","doubleteam"])
+  + empoleon Lv79 (채움, Water 타입, 기술 ["wavecrash","drillpeck","metalclaw","mist"])
+  + inteleon Lv79 (채움, Water 타입, 기술 ["hydropump","uturn","suckerpunch","raindance"])
+  + walrein Lv79 (채움, Water 타입, 기술 ["blizzard","surf","bodyslam","hail"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_fuecoco_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  fuecoco Lv14 → skeledirge Lv55 (진화, 기술 ["flamethrower","shadowball","hypervoice","willowisp"])
+  + rapidash Lv54 (채움, Fire 타입, 기술 ["inferno","megahorn","takedown","agility"])
+  + scovillain Lv54 (채움, Fire 타입, 기술 ["overheat","solarbeam","crunch","worryseed"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_fuecoco_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  fuecoco Lv14 → skeledirge Lv80 (진화, 기술 ["overheat","shadowball","hypervoice","willowisp"])
+  + camerupt Lv79 (채움, Fire 타입, 기술 ["eruption","earthquake","takedown","yawn"])
+  + ninetales Lv79 (채움, Fire 타입, 기술 ["fireblast","extrasensory","quickattack","disable"])
+  + cinderace Lv79 (채움, Fire 타입, 기술 ["pyroball","doubleedge","bounce","courtchange"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_grookey_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  grookey Lv14 → rillaboom Lv55 (진화, 기술 ["woodhammer","uproar","knockoff","screech"])
+  + trevenant Lv54 (채움, Grass 타입, 기술 ["woodhammer","phantomforce","feintattack","forestscurse"])
+  + gourgeist Lv54 (채움, Grass 타입, 기술 ["phantomforce","seedbomb","moonblast","painsplit"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_grookey_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  grookey Lv14 → rillaboom Lv80 (진화, 기술 ["woodhammer","boomburst","knockoff","screech"])
+  + leavanny Lv79 (채움, Grass 타입, 기술 ["leafstorm","xscissor","slash","swordsdance"])
+  + ludicolo Lv79 (채움, Grass 타입, 기술 ["hydropump","energyball","zenheadbutt","watersport"])
+  + maractus Lv79 (채움, Grass 타입, 기술 ["petaldance","suckerpunch","peck","cottonguard"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_litten_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  litten Lv14 → incineroar Lv55 (진화, 기술 ["flamethrower","darkestlariat","thrash","swagger"])
+  + turtonator Lv54 (채움, Fire 타입, 기술 ["shelltrap","dragonpulse","bodyslam","shellsmash"])
+  + rapidash Lv54 (채움, Fire 타입, 기술 ["inferno","megahorn","takedown","agility"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_litten_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  litten Lv14 → incineroar Lv80 (진화, 기술 ["flareblitz","darkestlariat","thrash","swagger"])
+  + armarouge Lv79 (채움, Fire 타입, 기술 ["armorcannon","expandingforce","clearsmog","allyswitch"])
+  + infernape Lv79 (채움, Fire 타입, 기술 ["ragingfury","closecombat","facade","calmmind"])
+  + heatmor Lv79 (채움, Fire 타입, 기술 ["flareblitz","slash","bugbite","amnesia"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_mudkip_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  mudkip Lv14 → swampert Lv55 (진화, 기술 ["earthquake","muddywater","hammerarm","screech"])
+  + whiscash Lv54 (채움, Water 타입, 기술 ["earthquake","muddywater","futuresight","amnesia"])
+  + tentacruel Lv54 (채움, Water 타입, 기술 ["sludgewave","surf","hex","acidarmor"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_mudkip_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  mudkip Lv14 → swampert Lv80 (진화, 기술 ["hydropump","earthquake","hammerarm","screech"])
+  + barbaracle Lv79 (채움, Water 타입, 기술 ["stoneedge","skullbash","razorshell","shellsmash"])
+  + crawdaunt Lv79 (채움, Water 타입, 기술 ["crabhammer","crunch","swift","swordsdance"])
+  + cramorant Lv79 (채움, Water 타입, 기술 ["hydropump","thrash","drillpeck","amnesia"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_oshawott_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  oshawott Lv14 → samurott Lv55 (진화, 기술 ["aquatail","megahorn","retaliate","encore"])
+  + arctovish Lv54 (채움, Water 타입, 기술 ["freezedry","bite","ancientpower","auroraveil"])
+  + azumarill Lv54 (채움, Water 타입, 기술 ["hydropump","playrough","superpower","raindance"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_oshawott_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  oshawott Lv14 → samurott Lv80 (진화, 기술 ["hydropump","megahorn","retaliate","swordsdance"])
+  + barraskewda Lv79 (채움, Water 타입, 기술 ["liquidation","doubleedge","crunch","focusenergy"])
+  + araquanid Lv79 (채움, Water 타입, 기술 ["liquidation","leechlife","crunch","soak"])
+  + kabutops Lv79 (채움, Water 타입, 기술 ["stoneedge","liquidation","leechlife","metalsound"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_piplup_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  piplup Lv14 → empoleon Lv55 (진화, 기술 ["brine","drillpeck","metalclaw","mist"])
+  + bibarel Lv54 (채움, Water 타입, 기술 ["takedown","superpower","crunch","amnesia"])
+  + wugtrio Lv54 (채움, Water 타입, 기술 ["liquidation","throatchop","dig","sandattack"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_piplup_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  piplup Lv14 → empoleon Lv80 (진화, 기술 ["wavecrash","drillpeck","metalclaw","mist"])
+  + carracosta Lv79 (채움, Water 타입, 기술 ["hydropump","rockslide","crunch","shellsmash"])
+  + starmie Lv79 (채움, Water 타입, 기술 ["hydropump","psychic","powergem","harden"])
+  + lanturn Lv79 (채움, Water 타입, 기술 ["hydropump","discharge","takedown","aquaring"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_popplio_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  popplio Lv14 → primarina Lv55 (진화, 기술 ["moonblast","sparklingaria","hypervoice","mistyterrain"])
+  + clawitzer Lv54 (채움, Water 타입, 기술 ["bubblebeam","bounce","dragonpulse","swordsdance"])
+  + vaporeon Lv54 (채움, Water 타입, 기술 ["hydropump","doubleedge","aurorabeam","acidarmor"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_popplio_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  popplio Lv14 → primarina Lv80 (진화, 기술 ["hydropump","moonblast","hypervoice","mistyterrain"])
+  + bruxish Lv79 (채움, Water 타입, 기술 ["wavecrash","psychicfangs","crunch","screech"])
+  + lanturn Lv79 (채움, Water 타입, 기술 ["hydropump","discharge","takedown","aquaring"])
+  + dondozo Lv79 (채움, Water 타입, 기술 ["wavecrash","doubleedge","orderup","raindance"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_quaxly_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  quaxly Lv14 → quaquaval Lv55 (진화, 기술 ["liquidation","megakick","lowsweep","featherdance"])
+  + basculin Lv54 (채움, Water 타입, 기술 ["wavecrash","doubleedge","crunch","soak"])
+  + azumarill Lv54 (채움, Water 타입, 기술 ["hydropump","playrough","superpower","raindance"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_quaxly_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  quaxly Lv14 → quaquaval Lv80 (진화, 기술 ["wavecrash","closecombat","megakick","featherdance"])
+  + sharpedo Lv79 (채움, Water 타입, 기술 ["skullbash","liquidation","crunch","agility"])
+  + gorebyss Lv79 (채움, Water 타입, 기술 ["hydropump","psychic","drainingkiss","coil"])
+  + wailord Lv79 (채움, Water 타입, 기술 ["waterspout","bodyslam","bounce","amnesia"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_rowlet_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  rowlet Lv14 → decidueye Lv55 (진화, 기술 ["leafstorm","phantomforce","suckerpunch","featherdance"])
+  + abomasnow Lv54 (채움, Grass 타입, 기술 ["woodhammer","blizzard","icepunch","ingrain"])
+  + jumpluff Lv54 (채움, Grass 타입, 기술 ["bounce","gigadrain","uturn","cottonspore"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_rowlet_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  rowlet Lv14 → decidueye Lv80 (진화, 기술 ["leafstorm","phantomforce","bravebird","featherdance"])
+  + torterra Lv79 (채움, Grass 타입, 기술 ["leafstorm","headlongrush","crunch","synthesis"])
+  + amoonguss Lv79 (채움, Grass 타입, 기술 ["solarbeam","clearsmog","feintattack","spore"])
+  + vileplume Lv79 (채움, Grass 타입, 기술 ["petaldance","moonblast","acid","luckychant"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_scorbunny_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  scorbunny Lv14 → cinderace Lv55 (진화, 기술 ["pyroball","doubleedge","bounce","agility"])
+  + skeledirge Lv54 (채움, Fire 타입, 기술 ["flamethrower","shadowball","hypervoice","willowisp"])
+  + charizard Lv54 (채움, Fire 타입, 기술 ["inferno","airslash","dragonclaw","scaryface"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_scorbunny_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  scorbunny Lv14 → cinderace Lv80 (진화, 기술 ["pyroball","doubleedge","bounce","courtchange"])
+  + skeledirge Lv79 (채움, Fire 타입, 기술 ["overheat","shadowball","hypervoice","willowisp"])
+  + coalossal Lv79 (채움, Fire 타입, 기술 ["burnup","stoneedge","rapidspin","stealthrock"])
+  + emboar Lv79 (채움, Fire 타입, 기술 ["flareblitz","headsmash","hammerarm","roar"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_snivy_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  snivy Lv14 → serperior Lv55 (진화, 기술 ["leafblade","slam","gigadrain","gastroacid"])
+  + cradily Lv54 (채움, Grass 타입, 기술 ["energyball","ancientpower","brine","gastroacid"])
+  + bellossom Lv54 (채움, Grass 타입, 기술 ["petaldance","moonblast","acid","luckychant"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_snivy_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  snivy Lv14 → serperior Lv80 (진화, 기술 ["leafstorm","slam","leafblade","gastroacid"])
+  + tropius Lv79 (채움, Grass 타입, 기술 ["leafstorm","outrage","airslash","synthesis"])
+  + scovillain Lv79 (채움, Grass 타입, 기술 ["overheat","solarbeam","crunch","worryseed"])
+  + meganium Lv79 (채움, Grass 타입, 기술 ["solarbeam","bodyslam","petaldance","safeguard"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_sobble_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  sobble Lv14 → inteleon Lv55 (진화, 기술 ["liquidation","uturn","suckerpunch","raindance"])
+  + huntail Lv54 (채움, Water 타입, 기술 ["hydropump","crunch","icefang","coil"])
+  + seaking Lv54 (채움, Water 타입, 기술 ["megahorn","waterfall","hornattack","soak"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_sobble_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  sobble Lv14 → inteleon Lv80 (진화, 기술 ["hydropump","uturn","suckerpunch","raindance"])
+  + mantine Lv79 (채움, Water 타입, 기술 ["hydropump","bounce","takedown","aquaring"])
+  + greninja Lv79 (채움, Water 타입, 기술 ["hydropump","nightslash","extrasensory","doubleteam"])
+  + empoleon Lv79 (채움, Water 타입, 기술 ["wavecrash","drillpeck","metalclaw","mist"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_sprigatito_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  sprigatito Lv14 → meowscarada Lv55 (진화, 기술 ["energyball","nightslash","playrough","worryseed"])
+  + torterra Lv54 (채움, Grass 타입, 기술 ["woodhammer","earthquake","crunch","synthesis"])
+  + sunflora Lv54 (채움, Grass 타입, 기술 ["leafstorm","doubleedge","solarbeam","sunnyday"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_sprigatito_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  sprigatito Lv14 → meowscarada Lv80 (진화, 기술 ["leafstorm","nightslash","playrough","grassyterrain"])
+  + tsareena Lv79 (채움, Grass 타입, 기술 ["leafstorm","highjumpkick","stomp","aromaticmist"])
+  + leavanny Lv79 (채움, Grass 타입, 기술 ["leafstorm","xscissor","slash","swordsdance"])
+  + gourgeist Lv79 (채움, Grass 타입, 기술 ["phantomforce","seedbomb","moonblast","painsplit"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_squirtle_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  squirtle Lv14 → blastoise Lv55 (진화, 기술 ["hydropump","skullbash","flashcannon","irondefense"])
+  + carracosta Lv54 (채움, Water 타입, 기술 ["hydropump","rockslide","crunch","shellsmash"])
+  + quaquaval Lv54 (채움, Water 타입, 기술 ["liquidation","megakick","lowsweep","featherdance"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_squirtle_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  squirtle Lv14 → blastoise Lv80 (진화, 기술 ["wavecrash","skullbash","flashcannon","irondefense"])
+  + crawdaunt Lv79 (채움, Water 타입, 기술 ["crabhammer","crunch","swift","swordsdance"])
+  + palafin Lv79 (채움, Water 타입, 기술 ["wavecrash","acrobatics","doublehit","mist"])
+  + gorebyss Lv79 (채움, Water 타입, 기술 ["hydropump","psychic","drainingkiss","coil"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_tepig_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  tepig Lv14 → emboar Lv55 (진화, 기술 ["headsmash","hammerarm","flamethrower","roar"])
+  + blaziken Lv54 (채움, Fire 타입, 기술 ["highjumpkick","flamethrower","bounce","bulkup"])
+  + typhlosion Lv54 (채움, Fire 타입, 기술 ["eruption","doubleedge","flamethrower","defensecurl"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_tepig_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  tepig Lv14 → emboar Lv80 (진화, 기술 ["flareblitz","headsmash","hammerarm","roar"])
+  + blaziken Lv79 (채움, Fire 타입, 기술 ["highjumpkick","flareblitz","bravebird","bulkup"])
+  + incineroar Lv79 (채움, Fire 타입, 기술 ["flareblitz","darkestlariat","thrash","swagger"])
+  + ninetales Lv79 (채움, Fire 타입, 기술 ["fireblast","extrasensory","quickattack","disable"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_torchic_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  torchic Lv14 → blaziken Lv55 (진화, 기술 ["highjumpkick","flamethrower","bounce","bulkup"])
+  + chandelure Lv54 (채움, Fire 타입, 기술 ["overheat","shadowball","smog","minimize"])
+  + turtonator Lv54 (채움, Fire 타입, 기술 ["shelltrap","dragonpulse","bodyslam","shellsmash"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_torchic_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  torchic Lv14 → blaziken Lv80 (진화, 기술 ["highjumpkick","flareblitz","bravebird","bulkup"])
+  + armarouge Lv79 (채움, Fire 타입, 기술 ["armorcannon","expandingforce","clearsmog","allyswitch"])
+  + magmortar Lv79 (채움, Fire 타입, 기술 ["fireblast","hyperbeam","feintattack","sunnyday"])
+  + salazzle Lv79 (채움, Fire 타입, 기술 ["flamethrower","venoshock","dragonpulse","toxic"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_totodile_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  totodile Lv14 → feraligatr Lv55 (진화, 기술 ["thrash","crunch","icefang","screech"])
+  + dondozo Lv54 (채움, Water 타입, 기술 ["aquatail","bodyslam","orderup","raindance"])
+  + drednaw Lv54 (채움, Water 타입, 기술 ["liquidation","rocktomb","jawlock","protect"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_totodile_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  totodile Lv14 → feraligatr Lv80 (진화, 기술 ["hydropump","superpower","thrash","screech"])
+  + milotic Lv79 (채움, Water 타입, 기술 ["hydropump","dragontail","disarmingvoice","coil"])
+  + gastrodon Lv79 (채움, Water 타입, 기술 ["earthpower","muddywater","bodyslam","raindance"])
+  + sharpedo Lv79 (채움, Water 타입, 기술 ["skullbash","liquidation","crunch","agility"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_treecko_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  treecko Lv14 → sceptile Lv55 (진화, 기술 ["energyball","slam","xscissor","screech"])
+  + venusaur Lv54 (채움, Grass 타입, 기술 ["powerwhip","takedown","petaldance","worryseed"])
+  + ludicolo Lv54 (채움, Grass 타입, 기술 ["hydropump","energyball","zenheadbutt","watersport"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_treecko_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  treecko Lv14 → sceptile Lv80 (진화, 기술 ["leafstorm","slam","xscissor","screech"])
+  + appletun Lv79 (채움, Grass 타입, 기술 ["energyball","dragonpulse","bodyslam","irondefense"])
+  + ferrothorn Lv79 (채움, Grass 타입, 기술 ["powerwhip","ironhead","rockclimb","curse"])
+  + leafeon Lv79 (채움, Grass 타입, 기술 ["leafblade","doubleedge","bite","swordsdance"])
+  마릿수 5 · 에이스 Lv80
+
+[finn1_turtwig_t2]
+  wooloo Lv12 → dubwool Lv54 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  turtwig Lv14 → torterra Lv55 (진화, 기술 ["woodhammer","earthquake","crunch","synthesis"])
+  + maractus Lv54 (채움, Grass 타입, 기술 ["solarbeam","suckerpunch","peck","acupressure"])
+  + scovillain Lv54 (채움, Grass 타입, 기술 ["overheat","solarbeam","crunch","worryseed"])
+  마릿수 4 · 에이스 Lv55
+
+[finn1_turtwig_t3]
+  wooloo Lv12 → dubwool Lv79 (진화, 기술 ["doubleedge","doublekick","takedown","cottonguard"])
+  turtwig Lv14 → torterra Lv80 (진화, 기술 ["leafstorm","headlongrush","crunch","synthesis"])
+  + cherrim Lv79 (채움, Grass 타입, 기술 ["petaldance","takedown","solarbeam","worryseed"])
+  + cradily Lv79 (채움, Grass 타입, 기술 ["energyball","ancientpower","brine","gastroacid"])
+  + dhelmise Lv79 (채움, Grass 타입, 기술 ["powerwhip","phantomforce","anchorshot","metalsound"])
+  마릿수 5 · 에이스 Lv80
+
+[gentleman_norton_01a8_t2]
+  nickit Lv10 → thievul Lv53 (진화, 기술 ["foulplay","quickattack","nightslash","partingshot"])
+  rookidee Lv11 → corviknight Lv53 (진화, 기술 ["bravebird","steelwing","powertrip","swagger"])
+  + crobat Lv52 (채움, Flying 타입, 기술 ["crosspoison","aircutter","bite","haze"])
+  + swanna Lv52 (채움, Flying 타입, 기술 ["bravebird","bubblebeam","airslash","tailwind"])
+  마릿수 4 · 에이스 Lv53
+
+[gentleman_norton_01a8_t3]
+  nickit Lv10 → thievul Lv78 (진화, 기술 ["foulplay","quickattack","nightslash","partingshot"])
+  rookidee Lv11 → corviknight Lv78 (진화, 기술 ["bravebird","steelwing","powertrip","swagger"])
+  + ninjask Lv77 (채움, Flying 타입, 기술 ["xscissor","aerialace","dig","swordsdance"])
+  + tropius Lv77 (채움, Flying 타입, 기술 ["leafstorm","outrage","airslash","synthesis"])
+  + gyarados Lv77 (채움, Flying 타입, 기술 ["hurricane","hydropump","hyperbeam","dragondance"])
+  마릿수 5 · 에이스 Lv78
