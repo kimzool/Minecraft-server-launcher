@@ -32,7 +32,7 @@
     "albia": {
       "startable": true,
       "dims": [
-        "cbv:albia_town"
+        "cbv:albia_gym"
       ],
       "complete_keys": [
         "hof:albia",
