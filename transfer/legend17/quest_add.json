@@ -1,0 +1,302 @@
+{
+ "dialogues": {
+  "lgd_virizion_spot": [
+   {
+    "id": "p0",
+    "speaker": "guide",
+    "lines": [
+     "배지를 네 개 모으셨군요. 관장님이 그런 분께만 들려주라고 한 이야기가 있어요.",
+     "2번 도로 남쪽, 은솔숲 깊은 곳에 나무로 빙 둘러싸인 빈터가 있대요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "guide",
+    "lines": [
+     "길에서는 보이지 않아서 숲을 헤치고 들어가야 해요.",
+     "관장님은 어릴 때 거기서 풀빛 그림자를 한 번 봤다고 하셨어요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_virizion_spot');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_virizion_day": [
+   {
+    "id": "p0",
+    "speaker": "farmer",
+    "lines": [
+     "숲 이야기요? 농사짓는 사람들은 다 알지요.",
+     "숲의 주인은 해가 떠 있는 동안에만 빈터에 나와요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "farmer",
+    "lines": [
+     "밤에는 숲 전체가 숨을 죽여요. 그때 가 봐야 아무도 없지요.",
+     "볕 좋은 낮에 가 보세요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_virizion_day');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_virizion_lead": [
+   {
+    "id": "p0",
+    "speaker": "grandpa",
+    "lines": [
+     "약초를 캐러 은솔숲에 드나든 지 오십 년이 됐네.",
+     "그 숲은 아무에게나 길을 내어 주지 않아."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "grandpa",
+    "lines": [
+     "풀 포켓몬을 맨 앞에 세우고 걸으면 나무들이 비켜 서는 것처럼 느껴질 걸세.",
+     "그렇게 들어간 사람만 숲의 주인과 마주쳤다고 하더군."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_virizion_lead');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_cobalion_spot": [
+   {
+    "id": "p0",
+    "speaker": "gate",
+    "lines": [
+     "배지 네 개면 이 이야기를 해도 되겠네요. 관리소끼리 도는 소문이에요.",
+     "3번 도로 남쪽 바위 언덕에서 쇠 부딪히는 소리가 난대요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "gate",
+    "lines": [
+     "대장간도 없는 곳인데 말이죠.",
+     "길에서 벗어나 언덕을 올라가야 한대요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_cobalion_spot');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_cobalion_day": [
+   {
+    "id": "p0",
+    "speaker": "police4",
+    "lines": [
+     "바위 언덕 소리요? 신고 기록을 보면 하나같이 낮이에요.",
+     "해가 지면 언덕은 조용해진다고 해요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "police4",
+    "lines": [
+     "밤 순찰 때 올라가 본 동료는 아무것도 못 봤어요.",
+     "확인하려면 낮에 가야 할 거예요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_cobalion_day');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_cobalion_lead": [
+   {
+    "id": "p0",
+    "speaker": "scare",
+    "lines": [
+     "언덕의 주인을 본 사람을 알아요. 떠돌이 대장장이였죠.",
+     "강철 포켓몬을 맨 앞에 세우고 다니던 사람이었어요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "scare",
+    "lines": [
+     "그 사람 말로는 차가운 눈길이 먼저 자기 포켓몬을 살폈대요.",
+     "다른 포켓몬을 앞세운 사람들은 소리만 듣고 내려왔고요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_cobalion_lead');",
+     "q.dialogue.close();"
+    ]
+   }
+  ]
+ },
+ "on": {
+  "lgd_virizion_spot": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} virizion spot"
+   }
+  ],
+  "lgd_virizion_day": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} virizion day"
+   }
+  ],
+  "lgd_virizion_lead": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} virizion lead"
+   }
+  ],
+  "lgd_cobalion_spot": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} cobalion spot"
+   }
+  ],
+  "lgd_cobalion_day": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} cobalion day"
+   }
+  ],
+  "lgd_cobalion_lead": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} cobalion lead"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "npc": "g4guide",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.virizion.seek",
+    "not_tag": "cbv.lgd.virizion.c.spot"
+   },
+   "dialogue": "lgd_virizion_spot"
+  },
+  {
+   "npc": "g4guide",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.virizion.seek",
+    "not_tag": "cbv.lgd.virizion.c.spot"
+   },
+   "dialogue": "lgd_virizion_spot"
+  },
+  {
+   "npc": "farmer5",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.virizion.seek",
+    "not_tag": "cbv.lgd.virizion.c.day"
+   },
+   "dialogue": "lgd_virizion_day"
+  },
+  {
+   "npc": "farmer5",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.virizion.seek",
+    "not_tag": "cbv.lgd.virizion.c.day"
+   },
+   "dialogue": "lgd_virizion_day"
+  },
+  {
+   "npc": "grandpa5",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.virizion.seek",
+    "not_tag": "cbv.lgd.virizion.c.lead"
+   },
+   "dialogue": "lgd_virizion_lead"
+  },
+  {
+   "npc": "grandpa5",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.virizion.seek",
+    "not_tag": "cbv.lgd.virizion.c.lead"
+   },
+   "dialogue": "lgd_virizion_lead"
+  },
+  {
+   "npc": "gate46",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.cobalion.seek",
+    "not_tag": "cbv.lgd.cobalion.c.spot"
+   },
+   "dialogue": "lgd_cobalion_spot"
+  },
+  {
+   "npc": "gate46",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.cobalion.seek",
+    "not_tag": "cbv.lgd.cobalion.c.spot"
+   },
+   "dialogue": "lgd_cobalion_spot"
+  },
+  {
+   "npc": "police4",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.cobalion.seek",
+    "not_tag": "cbv.lgd.cobalion.c.day"
+   },
+   "dialogue": "lgd_cobalion_day"
+  },
+  {
+   "npc": "police4",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.cobalion.seek",
+    "not_tag": "cbv.lgd.cobalion.c.day"
+   },
+   "dialogue": "lgd_cobalion_day"
+  },
+  {
+   "npc": "scare",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.cobalion.seek",
+    "not_tag": "cbv.lgd.cobalion.c.lead"
+   },
+   "dialogue": "lgd_cobalion_lead"
+  },
+  {
+   "npc": "scare",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.cobalion.seek",
+    "not_tag": "cbv.lgd.cobalion.c.lead"
+   },
+   "dialogue": "lgd_cobalion_lead"
+  }
+ ]
+}

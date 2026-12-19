@@ -1,0 +1,34 @@
+[
+ {
+  "id": "lgd_virizion",
+  "name": "은솔숲이 길을 내어 준 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 숲의 수호자를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#7E5CFF",
+   "#D07BFF",
+   "#FFA8E8"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_cobalion",
+  "name": "강철의 눈길을 받은 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 강철의 수호자를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#6F6BFF",
+   "#C084FF",
+   "#FF9FE0"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ }
+]
