@@ -1,0 +1,34 @@
+[
+ {
+  "id": "lgd_hooh",
+  "name": "칠색의 날개를 맞이한 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 일곱 빛 날개를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#9D5CFF",
+   "#FF6EC7",
+   "#FFB3F0"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_lugia",
+  "name": "깊은 바다의 노래를 들은 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 깊은 바다의 노래를 끝까지 들었다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#7A5CFF",
+   "#C77DFF",
+   "#FF8AD8"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ }
+]

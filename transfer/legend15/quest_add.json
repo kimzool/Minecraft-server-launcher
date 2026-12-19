@@ -1,0 +1,580 @@
+{
+ "dialogues": {
+  "lgd_hooh_dawn": [
+   {
+    "id": "p0",
+    "speaker": "prof",
+    "lines": [
+     "챔피언이 됐다는 소식은 들었어요. 그러면 이 이야기를 해 줘도 되겠네요.",
+     "새벽마을이라는 이름이 어디서 왔는지 알아요?"
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "prof",
+    "lines": [
+     "먼 옛날, 해가 산등성이를 막 넘는 새벽마다 일곱 빛깔 날개가 하늘을 지나갔대요.",
+     "낮에도 밤에도 아니고, 꼭 그 새벽에만요. 저는 그게 옛날이야기만은 아니라고 생각해요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_dawn');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_hooh_sky": [
+   {
+    "id": "p0",
+    "speaker": "naru",
+    "lines": [
+     "숲 관찰 일지를 오래 쓰다 보면 이상한 날이 눈에 띄어요.",
+     "새들이 한꺼번에 조용해지는 아침이 있거든요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "naru",
+    "lines": [
+     "그런 날은 하나같이 구름 한 점 없이 맑았어요. 비구름이 낀 날에는 한 번도 없었고요.",
+     "일지에는 '일곱 빛이 지나감'이라고만 적혀 있어요. 전임자의 글씨예요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_sky');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_hooh_plateau": [
+   {
+    "id": "p0",
+    "speaker": "guide",
+    "lines": [
+     "챔피언님, 돌담의 옛 비석을 본 적 있으세요?",
+     "글자는 거의 닳았지만 그림 하나는 또렷해요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "guide",
+    "lines": [
+     "한울에서 가장 높은 땅, 정상고원에 커다란 날개가 내려앉는 그림이에요.",
+     "석공들은 그 날개가 지금도 가끔 고원을 찾는다고 믿어요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_plateau');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_hooh_spot": [
+   {
+    "id": "p0",
+    "speaker": "eunha",
+    "lines": [
+     "전망대 망원경에는 오래된 관측 기록이 남아 있어요.",
+     "대부분은 날씨 이야기인데, 한 줄이 좀 달라요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "eunha",
+    "lines": [
+     "'고원의 전당 안내원이 선 곳에서 남쪽으로 서른 걸음. 그 빈터에 빛이 내렸다.'",
+     "누가 적었는지는 몰라요. 하지만 그 자리를 꽤 정확히 짚고 있죠."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_spot');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_hooh_lead": [
+   {
+    "id": "p0",
+    "speaker": "guide",
+    "lines": [
+     "바위골에는 광부들 사이에 내려오는 옛말이 있어요.",
+     "'날개는 불꽃을 앞세우고 걷는 이를 알아본다.'"
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "guide",
+    "lines": [
+     "불꽃 포켓몬을 맨 앞에 세우고 다니라는 뜻이래요.",
+     "어두운 갱도에서 길을 잃지 말라는 말인 줄만 알았는데, 다른 뜻도 있는 모양이에요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_lead');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_hooh_feather": [
+   {
+    "id": "p0",
+    "speaker": "danbi",
+    "lines": [
+     "야시장에는 별별 물건 이야기가 다 흘러들어 와요.",
+     "그중에 값을 매길 수 없는 게 하나 있어요. 일곱 빛 깃털이에요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "danbi",
+    "lines": [
+     "그 깃털이 없으면 날개가 사람을 믿지 않는대요.",
+     "지금은 불씨섬의 화산 연구원이 맡아 두고 있다고 들었어요. 파는 물건은 아니니까 저한테 묻지는 말고요!"
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_feather');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_hooh_key": [
+   {
+    "id": "p0",
+    "speaker": "yongam",
+    "lines": [
+     "그 노트… 이야기를 여기까지 모아 온 사람은 처음 봐요.",
+     "불씨산 화로 곁에서 대대로 지켜 온 깃털이 있어요. 연구소가 맡아 두고 있었죠."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "yongam",
+    "lines": [
+     "이야기를 끝까지 따라온 사람에게 건네라는 말과 함께 전해졌어요. 이제 당신 차례인 것 같아요.",
+     "깃털을 지니고, 불꽃 포켓몬을 맨 앞에 세우고, 맑은 새벽에 그 자리에 서 봐요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_key');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_hooh_key_again": [
+   {
+    "id": "p0",
+    "speaker": "yongam",
+    "lines": [
+     "깃털은 잘 지니고 있죠? 혹시 잃어버렸다면 다시 챙겨 드릴게요.",
+     "맑은 새벽, 고원의 그 자리예요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_hooh_key_again');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_night": [
+   {
+    "id": "p0",
+    "speaker": "guide",
+    "lines": [
+     "챔피언님, 물보라 해녀들 사이에 내려오는 이야기를 아세요?",
+     "비 내리는 밤에는 물질을 나가지 않는대요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "guide",
+    "lines": [
+     "그런 밤에는 바다의 수호자가 수면 가까이 올라온다고요.",
+     "낮이나 맑은 밤에는 아무리 기다려도 소용없대요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_night');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_lead": [
+   {
+    "id": "p0",
+    "speaker": "toll",
+    "lines": [
+     "다리 밑 낚시꾼들이 하는 말이 있어요.",
+     "깊은 바다에서 노랫소리가 들릴 때가 있는데, 아무나 듣는 게 아니래요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "toll",
+    "lines": [
+     "물 포켓몬을 맨 앞에 세우고 있는 사람에게만 들린다나요.",
+     "저는 한 번도 못 들었어요. 요금소를 비울 수가 없어서요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_lead');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_isle": [
+   {
+    "id": "p0",
+    "speaker": "guide",
+    "lines": [
+     "불씨섬 선착장 뱃사람들은 바위골 쪽 바다를 지날 때 꼭 뱃고동을 한 번 울려요.",
+     "바위골 앞바다에 작은 바위섬이 하나 있거든요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "guide",
+    "lines": [
+     "그 섬을 '노래하는 바위'라고 불러요.",
+     "인사 없이 지나가면 파도가 거칠어진다고 믿는대요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_isle');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_spot": [
+   {
+    "id": "p0",
+    "speaker": "moru",
+    "lines": [
+     "항만 기록을 정리하다가 묘한 걸 찾았습니다.",
+     "'선착장에서 북쪽 바다로 나가면 닿는 검은 바위섬. 그 위에 은빛이 내려앉은 밤이 있었다.'"
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "moru",
+    "lines": [
+     "오래전 감독이 남긴 글입니다. 비가 많이 온 밤이었다고 적혀 있고요.",
+     "배를 낼 일이 있으면 조심해서 다녀오십시오."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_spot');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_calm": [
+   {
+    "id": "p0",
+    "speaker": "guide",
+    "lines": [
+     "전당에는 챔피언만 볼 수 있는 옛 기록이 있어요.",
+     "그중 한 장에 이렇게 적혀 있어요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "guide",
+    "lines": [
+     "'수호자는 바위골 앞바다의 불빛을 잠재운 이 앞에만 모습을 보인다.'",
+     "바위골 앞바다에 무슨 일이 있었는지는, 그곳 사람들에게 물어보는 게 좋겠어요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_calm');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_feather": [
+   {
+    "id": "p0",
+    "speaker": "kid",
+    "lines": [
+     "챔피언이다! 진짜 챔피언이야!",
+     "있잖아, 비밀 하나 알려 줄까?"
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "kid",
+    "lines": [
+     "등대 할아버지가 서랍 속에 은빛 깃털을 숨겨 두고 있어.",
+     "그게 없으면 바다의 노래가 끝까지 안 들린대. 나한테 들었다고 하면 안 돼!"
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_feather');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_key": [
+   {
+    "id": "p0",
+    "speaker": "keeper",
+    "lines": [
+     "그 노트… 이야기를 다 모아 왔구먼.",
+     "이 등대에는 등불 말고도 지켜 온 것이 하나 있다네. 은빛 깃털이지."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "keeper",
+    "lines": [
+     "이야기를 끝까지 따라온 사람에게 건네라고 들었네. 자네가 그 사람인 것 같군.",
+     "깃털을 지니고, 물 포켓몬을 맨 앞에 세우고, 비 내리는 밤에 그 바위에 서 보게."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_key');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_lugia_key_again": [
+   {
+    "id": "p0",
+    "speaker": "keeper",
+    "lines": [
+     "깃털은 잘 지니고 있나? 잃어버렸다면 다시 내주겠네.",
+     "비 내리는 밤, 바위골 북쪽 바다의 그 바위일세."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_lugia_key_again');",
+     "q.dialogue.close();"
+    ]
+   }
+  ]
+ },
+ "on": {
+  "lgd_hooh_dawn": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} hooh dawn"
+   }
+  ],
+  "lgd_hooh_sky": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} hooh sky"
+   }
+  ],
+  "lgd_hooh_plateau": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} hooh plateau"
+   }
+  ],
+  "lgd_hooh_spot": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} hooh spot"
+   }
+  ],
+  "lgd_hooh_lead": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} hooh lead"
+   }
+  ],
+  "lgd_hooh_feather": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} hooh feather"
+   }
+  ],
+  "lgd_hooh_key": [
+   {
+    "do": "run",
+    "command": "cbvlegend key {player} hooh"
+   }
+  ],
+  "lgd_hooh_key_again": [
+   {
+    "do": "run",
+    "command": "cbvlegend key {player} hooh"
+   }
+  ],
+  "lgd_lugia_night": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} lugia night"
+   }
+  ],
+  "lgd_lugia_lead": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} lugia lead"
+   }
+  ],
+  "lgd_lugia_isle": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} lugia isle"
+   }
+  ],
+  "lgd_lugia_spot": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} lugia spot"
+   }
+  ],
+  "lgd_lugia_calm": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} lugia calm"
+   }
+  ],
+  "lgd_lugia_feather": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} lugia feather"
+   }
+  ],
+  "lgd_lugia_key": [
+   {
+    "do": "run",
+    "command": "cbvlegend key {player} lugia"
+   }
+  ],
+  "lgd_lugia_key_again": [
+   {
+    "do": "run",
+    "command": "cbvlegend key {player} lugia"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "npc": "hprof",
+   "when": {
+    "tag": "cbv.lgd.hooh.seek",
+    "not_tag": "cbv.lgd.hooh.c.dawn"
+   },
+   "dialogue": "lgd_hooh_dawn"
+  },
+  {
+   "npc": "naru",
+   "when": {
+    "tag": "cbv.lgd.hooh.seek",
+    "not_tag": "cbv.lgd.hooh.c.sky"
+   },
+   "dialogue": "lgd_hooh_sky"
+  },
+  {
+   "npc": "g1guide",
+   "when": {
+    "tag": "cbv.lgd.hooh.seek",
+    "not_tag": "cbv.lgd.hooh.c.plateau"
+   },
+   "dialogue": "lgd_hooh_plateau"
+  },
+  {
+   "npc": "eunha",
+   "when": {
+    "tag": "cbv.lgd.hooh.seek",
+    "not_tag": "cbv.lgd.hooh.c.spot"
+   },
+   "dialogue": "lgd_hooh_spot"
+  },
+  {
+   "npc": "g8guide",
+   "when": {
+    "tag": "cbv.lgd.hooh.seek",
+    "not_tag": "cbv.lgd.hooh.c.lead"
+   },
+   "dialogue": "lgd_hooh_lead"
+  },
+  {
+   "npc": "danbi",
+   "when": {
+    "tag": "cbv.lgd.hooh.seek",
+    "not_tag": "cbv.lgd.hooh.c.feather"
+   },
+   "dialogue": "lgd_hooh_feather"
+  },
+  {
+   "npc": "yongam",
+   "when": {
+    "tag": "cbv.lgd.hooh.ready",
+    "not_tag": "cbv.lgd.hooh.key"
+   },
+   "dialogue": "lgd_hooh_key"
+  },
+  {
+   "npc": "yongam",
+   "when": {
+    "tag": "cbv.lgd.hooh.key"
+   },
+   "dialogue": "lgd_hooh_key_again"
+  },
+  {
+   "npc": "g2guide",
+   "when": {
+    "tag": "cbv.lgd.lugia.seek",
+    "not_tag": "cbv.lgd.lugia.c.night"
+   },
+   "dialogue": "lgd_lugia_night"
+  },
+  {
+   "npc": "toll35",
+   "when": {
+    "tag": "cbv.lgd.lugia.seek",
+    "not_tag": "cbv.lgd.lugia.c.lead"
+   },
+   "dialogue": "lgd_lugia_lead"
+  },
+  {
+   "npc": "g7guide",
+   "when": {
+    "tag": "cbv.lgd.lugia.seek",
+    "not_tag": "cbv.lgd.lugia.c.isle"
+   },
+   "dialogue": "lgd_lugia_isle"
+  },
+  {
+   "npc": "moru",
+   "when": {
+    "tag": "cbv.lgd.lugia.seek",
+    "not_tag": "cbv.lgd.lugia.c.spot"
+   },
+   "dialogue": "lgd_lugia_spot"
+  },
+  {
+   "npc": "lgguide",
+   "when": {
+    "tag": "cbv.lgd.lugia.seek",
+    "not_tag": "cbv.lgd.lugia.c.calm"
+   },
+   "dialogue": "lgd_lugia_calm"
+  },
+  {
+   "npc": "bgkid",
+   "when": {
+    "tag": "cbv.lgd.lugia.seek",
+    "not_tag": "cbv.lgd.lugia.c.feather"
+   },
+   "dialogue": "lgd_lugia_feather"
+  },
+  {
+   "npc": "keeper1",
+   "when": {
+    "tag": "cbv.lgd.lugia.ready",
+    "not_tag": "cbv.lgd.lugia.key"
+   },
+   "dialogue": "lgd_lugia_key"
+  },
+  {
+   "npc": "keeper1",
+   "when": {
+    "tag": "cbv.lgd.lugia.key"
+   },
+   "dialogue": "lgd_lugia_key_again"
+  }
+ ]
+}
