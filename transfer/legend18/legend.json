@@ -428,10 +428,10 @@
    ],
    "need": {
     "badges": 4,
-    "tags": [
-     "cbv.lgd.terrakion.owner",
-     "cbv.lgd.virizion.owner",
-     "cbv.lgd.cobalion.owner"
+    "dex": [
+     "terrakion",
+     "virizion",
+     "cobalion"
     ],
     "lead_type": "water"
    },
@@ -450,29 +450,26 @@
    "refuse": "작은 그림자가 물보라 속으로 물러선다. 아직 갖추지 못한 것이 있는 것 같다.",
    "note": {
     "title": "물길의 맹세 이야기",
-    "need_tags": [
-     "cbv.lgd.terrakion.owner",
-     "cbv.lgd.virizion.owner",
-     "cbv.lgd.cobalion.owner"
-    ],
+    "auto_dex": true,
+    "auto_line": "세 수호자를 도감에 모두 올리자, 흩어져 있던 물길의 이야기가 전설 노트에 한꺼번에 모였다.",
     "clues": [
      {
       "id": "spot",
-      "text": "마루의 말: 3번 도로 개울을 따라 북쪽으로 올라가면 개울이 큰 물과 만나는 물가가 있다. 바위, 숲, 강철의 수호자를 모두 곁에 둔 사람을 그곳에서 누군가 기다린다."
+      "text": "세 수호자가 남긴 이야기: 3번 도로 개울을 따라 북쪽으로 올라가면 개울이 큰 물과 만나는 물가가 있다. 그곳에서 작은 그림자가 셋의 벗을 기다린다."
      },
      {
       "id": "rain",
-      "text": "한결의 말: 그 물가의 주인은 비가 내릴 때에만 모습을 보인다."
+      "text": "그 물가의 주인은 비가 내릴 때에만 모습을 보인다."
      },
      {
       "id": "lead",
-      "text": "곶 등대지기의 말: 물 포켓몬을 맨 앞에 세워야 물가의 주인이 다가온다."
+      "text": "물 포켓몬을 맨 앞에 세워야 물가의 주인이 다가온다."
      }
     ]
    },
    "journal": {
     "region": "hanul",
-    "meet": "빗속 물가에서 세 수호자가 기다리던 작은 그림자와 마주 섰다.",
+    "meet": "빗속 물가에서 세 수호자의 벗인 작은 그림자와 마주 섰다.",
     "catch": "물길의 맹세가 내 곁에서 이어졌다.",
     "release": "그 포켓몬을 다시 자유롭게 보내 주었다."
    }
