@@ -1,0 +1,277 @@
+{
+ "_설명": "히든 전설 (v7). 서버에 한 마리. 단서(note.clues)는 챔피언이 된 뒤 사람들에게 듣고 전설 노트에 모여요. 열쇠(key)는 나머지 단서를 다 모은 사람만 받아요. need: 배지·태그·맨 앞 포켓몬 타입(lead_type), when: 시간·날씨. retry_minutes: 못 잡았을 때 쉬는 시간, return_minutes: 놓아준 뒤 다시 시작될 때까지. 관리자: /cbvlegend status|spawn|despawn|reset|release|clue|key|note",
+ "enabled": true,
+ "region_name": "한울지방",
+ "broadcast_sound": "minecraft:block.end_portal.spawn",
+ "legends": [
+  {
+   "id": "hooh",
+   "name": "칠색조",
+   "pokemon": "hooh level=55",
+   "dim": "cbv:hanul",
+   "pos": [
+    199.5,
+    119,
+    608.5
+   ],
+   "yaw": 0,
+   "radius": 14,
+   "keep": 48,
+   "title": "lgd_hooh",
+   "region_name": "한울지방",
+   "moves": [
+    "sacredfire",
+    "recover",
+    "extrasensory",
+    "ancientpower"
+   ],
+   "need": {
+    "badges": 8,
+    "tags": [
+     "cbv.lg.champ"
+    ],
+    "lead_type": "fire"
+   },
+   "when": {
+    "time": [
+     22000,
+     3000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✦",
+    "subtitle": "일곱 빛깔 날개가 고원에 내려앉았다",
+    "sound": "minecraft:block.beacon.activate"
+   },
+   "refuse": "날개는 이쪽을 보지 않는다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "일곱 빛 날개 이야기",
+    "need_tags": [
+     "cbv.lg.champ"
+    ],
+    "clues": [
+     {
+      "id": "dawn",
+      "text": "일곱 빛 날개는 해가 산등성이를 막 넘는 새벽에만 내려온다고 한다."
+     },
+     {
+      "id": "sky",
+      "text": "비구름이 낀 날에는 오지 않는다. 구름 한 점 없이 맑은 하늘이어야 한다."
+     },
+     {
+      "id": "plateau",
+      "text": "돌담의 옛 비석에는 한울에서 가장 높은 땅, 정상고원에 내려앉는 날개가 새겨져 있다."
+     },
+     {
+      "id": "spot",
+      "text": "망원경 기록: 고원의 전당 안내원이 선 곳에서 남쪽으로 서른 걸음, 그 빈터에 빛이 내린 적이 있다."
+     },
+     {
+      "id": "lead",
+      "text": "바위골의 옛말: 날개는 불꽃을 앞세우고 걷는 이를 알아본다. 불꽃 포켓몬을 맨 앞에 세워야 한다."
+     },
+     {
+      "id": "feather",
+      "text": "일곱 빛 깃털 없이는 날개가 사람을 믿지 않는다. 깃털은 불씨섬의 연구원이 맡아 두고 있다."
+     },
+     {
+      "id": "key",
+      "text": "일곱 빛 깃털을 받았다. 깃털을 지닌 채 그 자리에 서면 된다."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:feather",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"일곱 빛 깃털\", \"color\": \"#FFB347\", \"bold\": true, \"italic\": false}",
+     "minecraft:lore": [
+      "{\"text\": \"오래된 이야기의 끝으로 이끄는 깃털\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "hanul",
+    "meet": "새벽의 정상고원에서 일곱 빛깔 날개와 마주 섰다.",
+    "catch": "일곱 빛깔 날개가 내 곁에 내려앉았다.",
+    "release": "그 포켓몬을 다시 자유롭게 보내 주었다."
+   }
+  },
+  {
+   "id": "lugia",
+   "name": "루기아",
+   "pokemon": "lugia level=55",
+   "dim": "cbv:hanul",
+   "pos": [
+    -97.5,
+    71,
+    777.5
+   ],
+   "yaw": 180,
+   "radius": 14,
+   "keep": 48,
+   "title": "lgd_lugia",
+   "region_name": "한울지방",
+   "moves": [
+    "aeroblast",
+    "recover",
+    "extrasensory",
+    "hydropump"
+   ],
+   "need": {
+    "badges": 8,
+    "tags": [
+     "cbv.lg.champ",
+     "cbv.q.bs3"
+    ],
+    "lead_type": "water"
+   },
+   "when": {
+    "time": [
+     13000,
+     23000
+    ],
+    "weather": "rain"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✦",
+    "subtitle": "빗소리 사이로 깊은 바다의 노래가 들린다",
+    "sound": "minecraft:block.conduit.activate"
+   },
+   "refuse": "노래가 멎었다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "깊은 바다의 노래 이야기",
+    "need_tags": [
+     "cbv.lg.champ"
+    ],
+    "clues": [
+     {
+      "id": "night",
+      "text": "바다의 수호자는 비 내리는 밤에만 수면 가까이 올라온다고 한다."
+     },
+     {
+      "id": "lead",
+      "text": "물 포켓몬을 맨 앞에 세운 이에게만 그 노래가 들린다고 한다."
+     },
+     {
+      "id": "isle",
+      "text": "뱃사람들은 바위골 앞바다의 작은 바위섬을 '노래하는 바위'라고 부른다."
+     },
+     {
+      "id": "spot",
+      "text": "항만 기록: 바위골 선착장에서 북쪽 바다로 나가면 닿는 검은 바위섬, 그 위에 은빛이 내려앉은 밤이 있었다."
+     },
+     {
+      "id": "calm",
+      "text": "전당의 옛 기록: 수호자는 바위골 앞바다의 불빛을 다시 밝힌 이 앞에만 모습을 보인다."
+     },
+     {
+      "id": "feather",
+      "text": "은빛 깃털 없이는 노래가 끝까지 이어지지 않는다. 깃털은 뱃고동 등대지기가 간직하고 있다."
+     },
+     {
+      "id": "key",
+      "text": "은빛 깃털을 받았다. 깃털을 지닌 채 그 바위 위에 서면 된다."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:feather",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"은빛 깃털\", \"color\": \"#BFE3FF\", \"bold\": true, \"italic\": false}",
+     "minecraft:lore": [
+      "{\"text\": \"오래된 이야기의 끝으로 이끄는 깃털\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "hanul",
+    "meet": "비 내리는 밤, 바위섬에서 은빛 날개와 마주 섰다.",
+    "catch": "깊은 바다의 노래가 내 곁에 머물렀다.",
+    "release": "그 포켓몬을 다시 자유롭게 보내 주었다."
+   }
+  },
+  {
+   "id": "terrakion",
+   "name": "테라키온",
+   "pokemon": "terrakion level=35",
+   "dim": "cbv:hanul",
+   "pos": [
+    289.5,
+    87,
+    703.5
+   ],
+   "yaw": 180,
+   "radius": 14,
+   "keep": 48,
+   "title": "lgd_terrakion",
+   "region_name": "한울지방",
+   "moves": [
+    "rockslide",
+    "retaliate",
+    "doublekick",
+    "bulkup"
+   ],
+   "need": {
+    "badges": 4,
+    "lead_type": "rock"
+   },
+   "when": {
+    "time": [
+     13000,
+     23000
+    ],
+    "weather": "any"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✦",
+    "subtitle": "돌밭 위로 묵직한 발소리가 울린다",
+    "sound": "minecraft:block.anvil.land"
+   },
+   "refuse": "바위 같은 눈길이 이쪽을 지나쳐 간다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "구르는 바위 이야기",
+    "clues": [
+     {
+      "id": "spot",
+      "text": "솔숲 경찰관의 말: 2번 도로 북쪽 산 위 돌밭에서 바위 구르는 소리가 난다. 길도 건물도 없는 곳이다."
+     },
+     {
+      "id": "night",
+      "text": "관리소 직원의 말: 그 소리는 해가 진 뒤에만 들린다. 낮에 올라간 사람은 아무것도 보지 못했다."
+     },
+     {
+      "id": "lead",
+      "text": "관리소 직원의 말: 바위 포켓몬을 맨 앞에 세운 사람만 그 주인과 눈이 마주쳤다고 한다."
+     }
+    ]
+   },
+   "journal": {
+    "region": "hanul",
+    "meet": "밤의 돌밭에서 바위의 수호자와 마주 섰다.",
+    "catch": "바위의 수호자가 내 곁에 섰다.",
+    "release": "그 포켓몬을 다시 자유롭게 보내 주었다."
+   }
+  }
+ ]
+}

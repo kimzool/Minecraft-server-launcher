@@ -1,0 +1,18 @@
+[
+ {
+  "id": "lgd_terrakion",
+  "name": "바위산의 울림을 깨운 자",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "한울지방의 바위의 수호자를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#8A5CFF",
+   "#E07BFF",
+   "#FFB0E6"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ }
+]

@@ -1,0 +1,125 @@
+{
+ "dialogues": {
+  "lgd_terrakion_spot": [
+   {
+    "id": "p0",
+    "speaker": "police",
+    "lines": [
+     "배지를 네 개나 모았군요. 그러면 하나 물어봐도 될까요?",
+     "요즘 밤마다 신고가 들어와요. 2번 도로 북쪽 산 위에서 바위 구르는 소리가 난다고요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "police",
+    "lines": [
+     "올라가 보면 길도 건물도 없는 돌밭뿐이에요. 무너진 데도 없고요.",
+     "사람 짓은 아닌 것 같아요. 여행자님이라면 뭔가 알아낼 수 있을지도 모르겠네요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_terrakion_spot');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_terrakion_night": [
+   {
+    "id": "p0",
+    "speaker": "gate",
+    "lines": [
+     "산 위 돌밭 이야기요? 관리소에도 기록이 있어요.",
+     "이상한 건 시간이에요. 소리가 난 건 전부 해가 진 뒤였어요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "gate",
+    "lines": [
+     "낮에 올라간 조사원은 아무것도 못 봤대요.",
+     "밤이 되어야 깨어나는 무언가가 있는 거겠죠."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_terrakion_night');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "lgd_terrakion_lead": [
+   {
+    "id": "p0",
+    "speaker": "gate",
+    "lines": [
+     "돌밭의 주인을 봤다는 사람이 딱 한 명 있었어요.",
+     "꼬마돌을 데리고 다니던 등산객이었죠."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "gate",
+    "lines": [
+     "바위 포켓몬을 맨 앞에 세우고 있었더니 커다란 그림자가 먼저 다가왔대요.",
+     "다른 포켓몬을 앞세운 사람들은 발소리만 듣고 내려왔고요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq lgd_terrakion_lead');",
+     "q.dialogue.close();"
+    ]
+   }
+  ]
+ },
+ "on": {
+  "lgd_terrakion_spot": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} terrakion spot"
+   }
+  ],
+  "lgd_terrakion_night": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} terrakion night"
+   }
+  ],
+  "lgd_terrakion_lead": [
+   {
+    "do": "run",
+    "command": "cbvlegend clue {player} terrakion lead"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "npc": "police",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.terrakion.seek",
+    "not_tag": "cbv.lgd.terrakion.c.spot"
+   },
+   "dialogue": "lgd_terrakion_spot"
+  },
+  {
+   "npc": "gate13",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.terrakion.seek",
+    "not_tag": "cbv.lgd.terrakion.c.night"
+   },
+   "dialogue": "lgd_terrakion_night"
+  },
+  {
+   "npc": "gate24",
+   "when": {
+    "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.terrakion.seek",
+    "not_tag": "cbv.lgd.terrakion.c.lead"
+   },
+   "dialogue": "lgd_terrakion_lead"
+  }
+ ]
+}
