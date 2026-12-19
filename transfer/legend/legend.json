@@ -16,7 +16,7 @@
       "once": true,
       "retry_minutes": 30,
       "linger_seconds": 60,
-      "appear": { "title": "", "subtitle": "아침 햇살 속에서 일곱 빛깔 날개가 내려앉았다", "sound": "minecraft:block.amethyst_block.chime" },
+      "appear": { "title": "✦", "subtitle": "아침 햇살 속에서 일곱 빛깔 날개가 내려앉았다", "sound": "minecraft:block.amethyst_block.chime" },
       "journal": { "region": "hanul", "meet": "정상고원의 해 뜰 무렵, 일곱 빛깔 날개를 가진 포켓몬과 마주 섰다.", "catch": "일곱 빛깔 날개가 내 곁에 내려앉았다. 한울의 하늘을 지키던 포켓몬이다." },
       "refuse": "눈부신 빛에 가까이 갈 수 없다. 아직은 때가 아닌 것 같다.",
       "need_battle": "볼이 빛에 튕겨 나갔다. 먼저 승부를 걸어야 할 것 같다."
@@ -35,7 +35,7 @@
       "once": true,
       "retry_minutes": 30,
       "linger_seconds": 60,
-      "appear": { "title": "", "subtitle": "빗속에서 바다가 갈라지고 은빛 날개가 솟아올랐다", "sound": "minecraft:ambient.underwater.loop.additions.rare" },
+      "appear": { "title": "✦", "subtitle": "빗속에서 바다가 갈라지고 은빛 날개가 솟아올랐다", "sound": "minecraft:ambient.underwater.loop.additions.rare" },
       "journal": { "region": "hanul", "meet": "비 오는 밤 바위골 앞바다에서, 은빛 날개를 가진 포켓몬과 마주 섰다.", "catch": "은빛 날개가 파도 위에서 내게로 왔다. 한울의 바다를 지키던 포켓몬이다." },
       "refuse": "거센 물살에 가까이 갈 수 없다. 아직은 때가 아닌 것 같다.",
       "need_battle": "볼이 물보라에 튕겨 나갔다. 먼저 승부를 걸어야 할 것 같다."
