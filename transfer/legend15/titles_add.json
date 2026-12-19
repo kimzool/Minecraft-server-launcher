@@ -7,9 +7,9 @@
   "desc": "한울지방의 일곱 빛 날개를 맞이했다. 서버에 단 한 명만 가질 수 있다.",
   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
   "gradient": [
-   "#FF3B1F",
-   "#FF7A1A",
-   "#FFB84D"
+   "#FF5A36",
+   "#FF8C2E",
+   "#FFC94D"
   ],
   "condition": {
    "type": "manual"
@@ -23,9 +23,9 @@
   "desc": "한울지방의 깊은 바다의 노래를 끝까지 들었다. 서버에 단 한 명만 가질 수 있다.",
   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
   "gradient": [
-   "#FF5FA2",
-   "#F78BD0",
-   "#FFC2E8"
+   "#F0508C",
+   "#FF7FB0",
+   "#FFB3D1"
   ],
   "condition": {
    "type": "manual"

@@ -1,27 +1,27 @@
 {
  "lgd_hooh": [
-  "#FF3B1F",
-  "#FF7A1A",
-  "#FFB84D"
+  "#FF5A36",
+  "#FF8C2E",
+  "#FFC94D"
  ],
  "lgd_lugia": [
-  "#FF5FA2",
-  "#F78BD0",
-  "#FFC2E8"
+  "#F0508C",
+  "#FF7FB0",
+  "#FFB3D1"
  ],
  "lgd_terrakion": [
-  "#8B6B43",
-  "#C9A36B",
-  "#E6D2A8"
+  "#B8924A",
+  "#D6B56A",
+  "#F0DCA0"
  ],
  "lgd_virizion": [
-  "#2FAE4A",
-  "#7FD95F",
-  "#C8F58A"
+  "#3FA64B",
+  "#6FD05F",
+  "#B6F08A"
  ],
  "lgd_cobalion": [
-  "#7F93A8",
-  "#B9C7D6",
-  "#E8EEF5"
+  "#7F9DB5",
+  "#A9C3D6",
+  "#DCE9F2"
  ]
 }
