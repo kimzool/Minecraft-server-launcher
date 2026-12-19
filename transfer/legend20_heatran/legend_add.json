@@ -1,0 +1,103 @@
+{
+ "legends": [
+  {
+   "id": "heatran",
+   "name": "히드런",
+   "pokemon": "heatran level=45",
+   "dim": "cbv:hanul",
+   "pos": [
+    534.5,
+    141,
+    35.5
+   ],
+   "yaw": 0,
+   "radius": 14,
+   "keep": 48,
+   "title": "lgd_heatran",
+   "region_name": "한울지방",
+   "moves": [
+    "lavaplume",
+    "earthpower",
+    "ironhead",
+    "firefang"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.q.hr0",
+     "cbv.q.hr_r1",
+     "cbv.q.hr_r2",
+     "cbv.q.hr_r3"
+    ],
+    "lead_type": "steel"
+   },
+   "when": {
+    "time": [
+     13000,
+     23000
+    ],
+    "weather": "any"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✦",
+    "subtitle": "분화구 가장자리에서 쇳소리가 울린다",
+    "sound": "minecraft:block.anvil.land"
+   },
+   "refuse": "분화구는 조용하다. 방울이 떨리다 멎는다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "식지 않는 산의 이야기",
+    "clues": [
+     {
+      "id": "night",
+      "text": "화산 연구원 용암: 밤마다 산에서 쇠 두드리는 소리가 난다. 산의 무언가는 해가 진 뒤에만 깨어난다.",
+      "auto_tags": [
+       "cbv.q.hr0"
+      ],
+      "auto_line": "용암의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "rocks",
+      "text": "산길 세 곳의 식지 않는 돌은 같은 박자로 뛰고 있었다. 그 열기는 분화구 가장자리로 이어진다.",
+      "auto_tags": [
+       "cbv.q.hr_r1",
+       "cbv.q.hr_r2",
+       "cbv.q.hr_r3"
+      ],
+      "auto_line": "세 돌의 열기가 전설 노트에 적혔다. 대장장이 망치에게 가 보자."
+     },
+     {
+      "id": "lead",
+      "text": "대장장이 망치: 쇠를 다루는 녀석을 앞세워라. 강철 포켓몬을 맨 앞에 세우자."
+     },
+     {
+      "id": "key",
+      "text": "「식지 않는 쇠방울」을 받았다. 밤에 방울을 지닌 채 분화구 가장자리에 서면 된다."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:bell",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"식지 않는 쇠방울\", \"color\": \"#F59E0B\", \"bold\": true, \"italic\": false}",
+     "minecraft:lore": [
+      "{\"text\": \"세 돌의 열기를 기억하는 쇠로 친 방울\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "hanul",
+    "meet": "밤의 분화구 가장자리에서 식지 않는 산의 심장과 마주 섰다.",
+    "catch": "식지 않는 산의 심장이 내 곁에서 뛰기 시작했다.",
+    "release": "그 포켓몬을 다시 산의 품으로 돌려보냈다."
+   }
+  }
+ ]
+}

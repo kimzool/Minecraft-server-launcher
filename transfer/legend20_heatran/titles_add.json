@@ -1,0 +1,18 @@
+[
+ {
+  "id": "lgd_heatran",
+  "name": "♨ 식지 않는 산의 심장",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "불씨섬 화산 깊은 곳에서 뛰던 심장을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#3A2A2A",
+   "#C2410C",
+   "#F59E0B"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ }
+]
