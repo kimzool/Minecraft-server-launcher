@@ -137,7 +137,7 @@
       "agrace": [
        {
         "when": {
-         "has_starter": true
+         "tag": "cbv.h_prof"
         },
         "dialogue": "a_pro_grace_visit"
        },
@@ -757,7 +757,7 @@
      "speaker": "grace",
      "lines": [
       "알비아에서 리그에 나가려면 추천장이 필요해요. 내가 써 줄게요.",
-      "길동무랑 같이 왔으니, 이번엔 이 땅의 길을 한번 실컷 걸어 봐요."
+      "그리고 알비아에서 함께 걸을 새 길동무도 하나 골라 봐요. 풀, 불꽃, 물 중에 마음 가는 쪽으로요."
      ],
      "input": [
       "q.player.run_command('cbvq meet');",
