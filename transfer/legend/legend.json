@@ -12,7 +12,7 @@
       "radius": 14,
       "keep": 48,
       "need": { "badges": 8, "tags": ["cbv.lg.champ"] },
-      "when": { "time": [22500, 500], "weather": "clear" },
+      "when": { "time": [22000, 3000], "weather": "clear" },
       "once": true,
       "retry_minutes": 30,
       "linger_seconds": 60,
