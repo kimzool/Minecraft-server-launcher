@@ -36,9 +36,1648 @@
   "afinn1": {
    "tag": "cbv.q.afinn1",
    "idle": "a_finn1_idle"
+  },
+  "s_ivy": {
+   "tag": "cbv.q.as_ivy",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_honey",
+      "is": ""
+     },
+     "dialogue": "sh_ivy_start"
+    },
+    {
+     "when": {
+      "var": "sd_honey",
+      "is": "asked"
+     },
+     "dialogue": "sh_ivy_wait"
+    },
+    {
+     "when": {
+      "var": "sd_honey",
+      "is": "tea"
+     },
+     "dialogue": "sh_ivy_wait"
+    },
+    {
+     "when": {
+      "var": "sd_honey",
+      "is": "walter"
+     },
+     "dialogue": "sh_ivy_end"
+    }
+   ]
+  },
+  "s_margaret": {
+   "tag": "cbv.q.as_margaret",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_honey",
+      "is": "asked"
+     },
+     "dialogue": "sh_margaret"
+    }
+   ]
+  },
+  "s_walter": {
+   "tag": "cbv.q.as_walter",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_honey",
+      "is": "tea"
+     },
+     "dialogue": "sh_walter"
+    }
+   ]
+  },
+  "s_miller": {
+   "tag": "cbv.q.as_miller",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_mill",
+      "is": ""
+     },
+     "dialogue": "sm_miller_start"
+    },
+    {
+     "when": {
+      "var": "sd_mill",
+      "is": "asked"
+     },
+     "dialogue": "sm_miller_wait"
+    },
+    {
+     "when": {
+      "var": "sd_mill",
+      "is": "stake"
+     },
+     "dialogue": "sm_miller_wait"
+    },
+    {
+     "when": {
+      "var": "sd_mill",
+      "is": "grease"
+     },
+     "dialogue": "sm_miller_end"
+    }
+   ]
+  },
+  "s_boat": {
+   "tag": "cbv.q.as_boat",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_mill",
+      "is": "asked"
+     },
+     "dialogue": "sm_boat"
+    }
+   ]
+  },
+  "s_market": {
+   "tag": "cbv.q.as_market",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_mill",
+      "is": "stake"
+     },
+     "dialogue": "sm_market"
+    }
+   ]
+  },
+  "s_maud": {
+   "tag": "cbv.q.as_maud",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_light",
+      "is": ""
+     },
+     "dialogue": "sl_maud_start"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "asked"
+     },
+     "dialogue": "sl_maud_wait"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "looked"
+     },
+     "dialogue": "sl_maud_wait"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "wick"
+     },
+     "dialogue": "sl_maud_wait"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "lit"
+     },
+     "dialogue": "sl_maud_end"
+    }
+   ]
+  },
+  "s_edna": {
+   "tag": "cbv.q.as_edna",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "looked"
+     },
+     "dialogue": "sl_edna"
+    }
+   ]
+  },
+  "s_joe": {
+   "tag": "cbv.q.as_joe",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_map",
+      "is": ""
+     },
+     "dialogue": "sp_joe_start"
+    },
+    {
+     "when": {
+      "var": "sd_map",
+      "is": "asked"
+     },
+     "dialogue": "sp_joe_wait"
+    },
+    {
+     "when": {
+      "var": "sd_map",
+      "is": "clue"
+     },
+     "dialogue": "sp_joe_wait"
+    },
+    {
+     "when": {
+      "var": "sd_map",
+      "is": "found"
+     },
+     "dialogue": "sp_joe_end"
+    }
+   ]
+  },
+  "s_pippa": {
+   "tag": "cbv.q.as_pippa",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_map",
+      "is": "asked"
+     },
+     "dialogue": "sp_pippa"
+    }
+   ]
+  },
+  "s_olly": {
+   "tag": "cbv.q.as_olly",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": ""
+     },
+     "dialogue": "sc_olly_start"
+    },
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c5"
+     },
+     "dialogue": "sc_olly_end"
+    },
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "asked"
+     },
+     "dialogue": "sc_olly_wait"
+    },
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c1"
+     },
+     "dialogue": "sc_olly_wait"
+    },
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c2"
+     },
+     "dialogue": "sc_olly_wait"
+    },
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c3"
+     },
+     "dialogue": "sc_olly_wait"
+    },
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c4"
+     },
+     "dialogue": "sc_olly_wait"
+    }
+   ]
+  },
+  "s_cstation": {
+   "tag": "cbv.q.as_cstation",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "asked"
+     },
+     "dialogue": "sc_fix1"
+    }
+   ]
+  },
+  "s_henry": {
+   "tag": "cbv.q.as_henry",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c1"
+     },
+     "dialogue": "sc_fix2"
+    }
+   ]
+  },
+  "s_clara": {
+   "tag": "cbv.q.as_clara",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c2"
+     },
+     "dialogue": "sc_fix3"
+    }
+   ]
+  },
+  "s_bess": {
+   "tag": "cbv.q.as_bess",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c3"
+     },
+     "dialogue": "sc_fix4"
+    }
+   ]
+  },
+  "s_ned": {
+   "tag": "cbv.q.as_ned",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_clock",
+      "is": "c4"
+     },
+     "dialogue": "sc_fix5"
+    }
+   ]
+  },
+  "s_tip": {
+   "tag": "cbv.q.as_tip",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_sweep",
+      "is": ""
+     },
+     "dialogue": "sw_tip_start"
+    },
+    {
+     "when": {
+      "var": "sd_sweep",
+      "is": "asked"
+     },
+     "dialogue": "sw_tip_wait"
+    },
+    {
+     "when": {
+      "var": "sd_sweep",
+      "is": "trail"
+     },
+     "dialogue": "sw_tip_wait"
+    },
+    {
+     "when": {
+      "var": "sd_sweep",
+      "is": "brush"
+     },
+     "dialogue": "sw_tip_end"
+    }
+   ]
+  },
+  "s_rosie": {
+   "tag": "cbv.q.as_rosie",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_sweep",
+      "is": "asked"
+     },
+     "dialogue": "sw_rosie"
+    }
+   ]
+  },
+  "s_percy": {
+   "tag": "cbv.q.as_percy",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_sweep",
+      "is": "trail"
+     },
+     "dialogue": "sw_percy"
+    }
+   ]
+  },
+  "s_quentin": {
+   "tag": "cbv.q.as_quentin",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_quiz",
+      "is": ""
+     },
+     "dialogue": "sq_start"
+    },
+    {
+     "when": {
+      "var": "sd_quiz",
+      "is": "asked"
+     },
+     "dialogue": "sq_retry"
+    }
+   ]
+  },
+  "s_bertie": {
+   "tag": "cbv.q.as_bertie",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_row",
+      "is": ""
+     },
+     "dialogue": "sr_bertie_start"
+    },
+    {
+     "when": {
+      "var": "sd_row",
+      "is": "asked"
+     },
+     "dialogue": "sr_bertie_wait"
+    },
+    {
+     "when": {
+      "var": "sd_row",
+      "is": "lock"
+     },
+     "dialogue": "sr_bertie_wait"
+    },
+    {
+     "when": {
+      "var": "sd_row",
+      "is": "tea"
+     },
+     "dialogue": "sr_bertie_race"
+    }
+   ]
+  },
+  "s_wallace": {
+   "tag": "cbv.q.as_wallace",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_row",
+      "is": "asked"
+     },
+     "dialogue": "sr_wallace"
+    }
+   ]
+  },
+  "s_dorothy": {
+   "tag": "cbv.q.as_dorothy",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_row",
+      "is": "lock"
+     },
+     "dialogue": "sr_dorothy"
+    }
+   ]
+  },
+  "s_lamp": {
+   "tag": "cbv.q.as_lamp",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "asked"
+     },
+     "dialogue": "sl_lamp_look"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "looked"
+     },
+     "dialogue": "sl_lamp_wait"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "wick"
+     },
+     "dialogue": "sl_lamp_light"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "lit"
+     },
+     "dialogue": "sl_lamp_bright"
+    },
+    {
+     "when": {
+      "var": "sd_light",
+      "is": "done"
+     },
+     "dialogue": "sl_lamp_bright"
+    }
+   ]
+  },
+  "s_bench": {
+   "tag": "cbv.q.as_bench",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_map",
+      "is": "clue"
+     },
+     "dialogue": "sp_bench"
+    },
+    {
+     "when": {
+      "var": "sd_map",
+      "is": "found"
+     },
+     "dialogue": "sp_bench_empty"
+    },
+    {
+     "when": {
+      "var": "sd_map",
+      "is": "done"
+     },
+     "dialogue": "sp_bench_empty"
+    }
+   ]
   }
  },
- "on": {},
+ "on": {
+  "sh_honey_ask": [
+   {
+    "do": "set",
+    "key": "sd_honey",
+    "value": "asked",
+    "when": {
+     "var": "sd_honey",
+     "is": ""
+    }
+   }
+  ],
+  "sh_honey_tea": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_honey",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_honey",
+    "value": "tea",
+    "when": {
+     "var": "sd_honey",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_honey_walter": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_honey",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_honey",
+    "value": "walter",
+    "when": {
+     "var": "sd_honey",
+     "is": "tea"
+    }
+   }
+  ],
+  "sh_honey_end": [
+   {
+    "do": "money",
+    "amount": 5000,
+    "when": {
+     "var": "sd_honey",
+     "is": "walter"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:exp_candy_m",
+    "count": 3,
+    "when": {
+     "var": "sd_honey",
+     "is": "walter"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:great_ball",
+    "count": 5,
+    "when": {
+     "var": "sd_honey",
+     "is": "walter"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "5,000 코블달러, 경험사탕M 3개, 슈퍼볼 5개",
+    "when": {
+     "var": "sd_honey",
+     "is": "walter"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:honey",
+    "text": "양봉가 아이비 할머니의 첫 꿀을 마거릿과 월터에게 전했다. 쉰 해 전 역 개통식 사진을 돌려받았다.",
+    "when": {
+     "var": "sd_honey",
+     "is": "walter"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_honey",
+     "is": "walter"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_honey",
+    "value": "done",
+    "when": {
+     "var": "sd_honey",
+     "is": "walter"
+    }
+   }
+  ],
+  "sh_mill_ask": [
+   {
+    "do": "set",
+    "key": "sd_mill",
+    "value": "asked",
+    "when": {
+     "var": "sd_mill",
+     "is": ""
+    }
+   }
+  ],
+  "sh_mill_stake": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_mill",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_mill",
+    "value": "stake",
+    "when": {
+     "var": "sd_mill",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_mill_grease": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_mill",
+     "is": "stake"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_mill",
+    "value": "grease",
+    "when": {
+     "var": "sd_mill",
+     "is": "stake"
+    }
+   }
+  ],
+  "sh_mill_end": [
+   {
+    "do": "money",
+    "amount": 5000,
+    "when": {
+     "var": "sd_mill",
+     "is": "grease"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:exp_candy_m",
+    "count": 3,
+    "when": {
+     "var": "sd_mill",
+     "is": "grease"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:pp_up",
+    "count": 1,
+    "when": {
+     "var": "sd_mill",
+     "is": "grease"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "5,000 코블달러, 경험사탕M 3개, 포인트업 1개",
+    "when": {
+     "var": "sd_mill",
+     "is": "grease"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:mill",
+    "text": "밀브리지 물레방아를 막던 블랙우드 상회 말뚝을 치우고 축에 기름을 쳤다. 물레방아가 다시 제 소리를 냈다.",
+    "when": {
+     "var": "sd_mill",
+     "is": "grease"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_mill",
+     "is": "grease"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_mill",
+    "value": "done",
+    "when": {
+     "var": "sd_mill",
+     "is": "grease"
+    }
+   }
+  ],
+  "sh_light_ask": [
+   {
+    "do": "set",
+    "key": "sd_light",
+    "value": "asked",
+    "when": {
+     "var": "sd_light",
+     "is": ""
+    }
+   }
+  ],
+  "sh_light_look": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_light",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_light",
+    "value": "looked",
+    "when": {
+     "var": "sd_light",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_light_wick": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_light",
+     "is": "looked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_light",
+    "value": "wick",
+    "when": {
+     "var": "sd_light",
+     "is": "looked"
+    }
+   }
+  ],
+  "sh_light_on": [
+   {
+    "do": "run",
+    "command": "execute in cbv:albia run fill 190 108 1450 190 109 1450 minecraft:sea_lantern replace minecraft:redstone_lamp",
+    "when": {
+     "var": "sd_light",
+     "is": "wick"
+    }
+   },
+   {
+    "do": "title",
+    "title": "등대에 불이 켜졌다",
+    "subtitle": "솔트클리프의 밤바다가 환해졌다",
+    "when": {
+     "var": "sd_light",
+     "is": "wick"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_light",
+    "value": "lit",
+    "when": {
+     "var": "sd_light",
+     "is": "wick"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.activate",
+    "volume": 0.8,
+    "pitch": 1.0,
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   }
+  ],
+  "sh_light_end": [
+   {
+    "do": "money",
+    "amount": 10000,
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:sharp_beak",
+    "count": 1,
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:exp_candy_l",
+    "count": 2,
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:ability_capsule",
+    "count": 1,
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "10,000 코블달러, 예리한부리, 경험사탕L 2개, 특성캡슐",
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:lighthouse",
+    "text": "꺼진 등대에 다시 불을 밝혔다. 밤바다가 환해졌다.",
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_light",
+    "value": "done",
+    "when": {
+     "var": "sd_light",
+     "is": "lit"
+    }
+   }
+  ],
+  "sh_map_ask": [
+   {
+    "do": "set",
+    "key": "sd_map",
+    "value": "asked",
+    "when": {
+     "var": "sd_map",
+     "is": ""
+    }
+   }
+  ],
+  "sh_map_clue": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_map",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_map",
+    "value": "clue",
+    "when": {
+     "var": "sd_map",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_map_found": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_map",
+     "is": "clue"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_map",
+    "value": "found",
+    "when": {
+     "var": "sd_map",
+     "is": "clue"
+    }
+   }
+  ],
+  "sh_map_end": [
+   {
+    "do": "money",
+    "amount": 10000,
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:rare_candy",
+    "count": 2,
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:ultra_ball",
+    "count": 5,
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   },
+   {
+    "do": "give_random",
+    "pick": 1,
+    "items": [
+     {
+      "item": "cobblemon:ability_capsule",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:pp_up",
+      "count": 2,
+      "weight": 3
+     },
+     {
+      "item": "cobblemon:max_revive",
+      "count": 2,
+      "weight": 3
+     }
+    ],
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "10,000 코블달러, 이상한사탕 2개, 하이퍼볼 5개, 보물 하나",
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:map",
+    "text": "조 할아버지의 지도를 따라 하얀 곶 벤치 옆에서 낡은 목걸이를 찾았다.",
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_map",
+    "value": "done",
+    "when": {
+     "var": "sd_map",
+     "is": "found"
+    }
+   }
+  ],
+  "sh_clock_1": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_clock",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_clock",
+    "value": "c1",
+    "when": {
+     "var": "sd_clock",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_clock_2": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_clock",
+     "is": "c1"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_clock",
+    "value": "c2",
+    "when": {
+     "var": "sd_clock",
+     "is": "c1"
+    }
+   }
+  ],
+  "sh_clock_3": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_clock",
+     "is": "c2"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_clock",
+    "value": "c3",
+    "when": {
+     "var": "sd_clock",
+     "is": "c2"
+    }
+   }
+  ],
+  "sh_clock_4": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_clock",
+     "is": "c3"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_clock",
+    "value": "c4",
+    "when": {
+     "var": "sd_clock",
+     "is": "c3"
+    }
+   }
+  ],
+  "sh_clock_5": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_clock",
+     "is": "c4"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_clock",
+    "value": "c5",
+    "when": {
+     "var": "sd_clock",
+     "is": "c4"
+    }
+   }
+  ],
+  "sh_clock_ask": [
+   {
+    "do": "set",
+    "key": "sd_clock",
+    "value": "asked",
+    "when": {
+     "var": "sd_clock",
+     "is": ""
+    }
+   }
+  ],
+  "sh_clock_end": [
+   {
+    "do": "money",
+    "amount": 12000,
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:metal_coat",
+    "count": 1,
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:exp_candy_l",
+    "count": 3,
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:pp_up",
+    "count": 1,
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "12,000 코블달러, 금속코트, 경험사탕L 3개, 포인트업 1개",
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:clocks",
+    "text": "코퍼게이트의 멈춘 시계 다섯 개가 다시 가기 시작했다.",
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_clock",
+    "value": "done",
+    "when": {
+     "var": "sd_clock",
+     "is": "c5"
+    }
+   }
+  ],
+  "sh_sweep_ask": [
+   {
+    "do": "set",
+    "key": "sd_sweep",
+    "value": "asked",
+    "when": {
+     "var": "sd_sweep",
+     "is": ""
+    }
+   }
+  ],
+  "sh_sweep_rosie": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_sweep",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_sweep",
+    "value": "trail",
+    "when": {
+     "var": "sd_sweep",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_sweep_brush": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_sweep",
+     "is": "trail"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_sweep",
+    "value": "brush",
+    "when": {
+     "var": "sd_sweep",
+     "is": "trail"
+    }
+   }
+  ],
+  "sh_sweep_end": [
+   {
+    "do": "money",
+    "amount": 12000,
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:exp_candy_l",
+    "count": 2,
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:ability_capsule",
+    "count": 1,
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:full_restore",
+    "count": 2,
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "12,000 코블달러, 경험사탕L 2개, 특성캡슐, 회복약 2개",
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:sweep",
+    "text": "팁의 솔을 탄동들에게서 되찾아 주었다.",
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_sweep",
+    "value": "done",
+    "when": {
+     "var": "sd_sweep",
+     "is": "brush"
+    }
+   }
+  ],
+  "sh_quiz_ask": [
+   {
+    "do": "set",
+    "key": "sd_quiz",
+    "value": "asked",
+    "when": {
+     "var": "sd_quiz",
+     "is": ""
+    }
+   }
+  ],
+  "sh_quiz_win": [
+   {
+    "do": "money",
+    "amount": 15000,
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:rare_candy",
+    "count": 3,
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:ability_capsule",
+    "count": 1,
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "give_random",
+    "pick": 1,
+    "items": [
+     {
+      "item": "cobblemon:pp_up",
+      "count": 2,
+      "weight": 3
+     },
+     {
+      "item": "cobblemon:max_revive",
+      "count": 2,
+      "weight": 3
+     },
+     {
+      "item": "cobblemon:full_restore",
+      "count": 3,
+      "weight": 2
+     }
+    ],
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "15,000 코블달러, 이상한사탕 3개, 특성캡슐, 상품 하나",
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:quiz",
+    "text": "올빼미 펍 퀴즈의 밤에서 다섯 문제를 모두 맞혔다.",
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_quiz",
+    "value": "done",
+    "when": {
+     "var": "sd_quiz",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_row_ask": [
+   {
+    "do": "set",
+    "key": "sd_row",
+    "value": "asked",
+    "when": {
+     "var": "sd_row",
+     "is": ""
+    }
+   }
+  ],
+  "sh_row_lock": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_row",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_row",
+    "value": "lock",
+    "when": {
+     "var": "sd_row",
+     "is": "asked"
+    }
+   }
+  ],
+  "sh_row_tea": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_row",
+     "is": "lock"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_row",
+    "value": "tea",
+    "when": {
+     "var": "sd_row",
+     "is": "lock"
+    }
+   }
+  ],
+  "sh_row_end": [
+   {
+    "do": "money",
+    "amount": 15000,
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:exp_candy_l",
+    "count": 3,
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:pp_up",
+    "count": 2,
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:full_restore",
+    "count": 2,
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "15,000 코블달러, 경험사탕L 3개, 포인트업 2개, 회복약 2개",
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:rowing",
+    "text": "옥스 강 조정 경기에서 목이 쉬도록 응원했다.",
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_row",
+    "value": "done",
+    "when": {
+     "var": "sd_row",
+     "is": "tea"
+    }
+   }
+  ]
+ },
  "chapters": [
   {
    "id": "prologue",
@@ -560,6 +2199,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -606,6 +2320,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -728,6 +2517,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -789,6 +2653,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -835,6 +2774,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -884,6 +2898,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -920,6 +3009,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -956,6 +3120,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -992,6 +3231,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1028,6 +3342,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1064,6 +3453,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1101,6 +3565,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1166,6 +3705,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1212,6 +3826,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1249,6 +3938,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1285,6 +4049,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1353,6 +4192,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1390,6 +4304,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1427,6 +4416,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1463,6 +4527,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1512,6 +4651,81 @@
     },
     "fan": {
      "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
     }
    },
    "pages": [
@@ -1524,7 +4738,6435 @@
      "input": "q.dialogue.close();"
     }
    ]
+  },
+  "sh_ivy_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "ivy",
+     "lines": [
+      "올해 첫 꿀을 떴단다. 헤더 꽃꿀이라 보랏빛이 살짝 돌지.",
+      "해마다 첫 단지는 오랜 친구 둘에게 보내는 게 내 버릇이야."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "ivy",
+     "lines": [
+      "무릎이 시원찮아서 그런데, 찻집 마거릿이랑 옛 역장 월터한테 한 단지씩 가져다주겠니?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "네, 다녀올게요",
+        "value": "sh_honey_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_honey_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "다음에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "ivy",
+     "lines": [
+      "고맙구나. 마거릿부터 들러 주렴. 역 앞 찻집이야."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sh_ivy_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "ivy",
+     "lines": [
+      "마거릿 찻집이 먼저, 그다음 월터네야. 꿀단지 깨지지 않게 조심하렴."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sh_margaret": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "margaret",
+     "lines": [
+      "어머, 아이비 할머니 꿀! 해마다 이걸 받아야 봄이 온 것 같다니까요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "margaret",
+     "lines": [
+      "답례로 우리 집 홍차 잎을 좀 싸 드릴게요. 월터 할아버지한테도 들르죠? 그분은 언덕 쪽 역장 사택에 계세요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_honey_tea');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sh_walter": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "walter",
+     "lines": [
+      "아이비의 꿀이로군. 이 냄새는 잊을 수가 없지."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "walter",
+     "lines": [
+      "헤더브룩역이 처음 문을 열던 날, 아이비가 승강장에서 꿀 바른 빵을 나눠 줬단다. 그게 벌써 쉰 해 전이야.",
+      "이 사진을 아이비에게 전해 다오. 그날 찍은 거란다."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_honey_walter');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sh_ivy_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "ivy",
+     "lines": [
+      "월터가 이 사진을 아직 갖고 있었구나... 둘 다 이렇게 젊었네.",
+      "심부름 값으로는 모자라지만 받아 두렴. 먼 길 가는 트레이너한테는 쓸모가 있을 거야."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_honey_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sm_miller_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "miller",
+     "lines": [
+      "물레방아 소리 들리나? 끼익, 끼익... 사흘째 저렇게 느려졌어.",
+      "물길 어딘가가 막힌 것 같은데, 방아를 비울 수가 없구먼."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "miller",
+     "lines": [
+      "운하 뱃사공한테 물길을 좀 봐 달라고 전해 주겠나?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "알겠어요",
+        "value": "sh_mill_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_mill_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "지금은 바빠요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "miller",
+     "lines": [
+      "뱃사공은 운하 둑 아래 나루에 있을 걸세."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sm_miller_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "miller",
+     "lines": [
+      "끼익, 끼익... 아직이구먼. 부탁하네."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sm_boat": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "boat",
+     "lines": [
+      "물레방아가 느리다고? 어디 보자... 노로 물길 바닥을 훑어보니, 뭔가 걸리는데."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "boat",
+     "lines": [
+      "이거 봐, 나무 말뚝이야. '블랙우드 상회 측량용'이라고 찍혀 있네. 이게 물길을 반쯤 막고 있었어.",
+      "말뚝은 내가 치웠어. 그래도 축이 한참 헛돌았으니 기름을 쳐야 할 거야. 시장에서 거위 기름을 구해 가."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_mill_stake');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sm_market": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "market",
+     "lines": [
+      "물레방아 축에 칠 기름? 거위 기름만 한 게 없지.",
+      "방앗간 영감님 빵가루 값으로 퉁 칠 테니 그냥 가져가!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_mill_grease');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sm_miller_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "miller",
+     "lines": [
+      "상회 말뚝이 물길을 막고 있었다고? 허허, 땅에 팻말 박는 걸로 모자라 물에도 박는구먼."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "miller",
+     "lines": [
+      "자, 기름 칠하니... 들리나? 철썩, 철썩. 이제야 제 소리가 나는군.",
+      "고맙네. 이건 방앗간 단골한테만 주는 거야."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_mill_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sl_maud_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "maud",
+     "lines": [
+      "등대 불이 꺼진 지 한 달이 넘었어요. 밤배들이 곶을 피해 멀리 돌아가요.",
+      "코라는 경기장 준비로 정신이 없고... 등대에 한번 올라가 봐 줄래요?"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "maud",
+     "lines": [
+      "등대는 하얀 곶 끝이에요. 안쪽 사다리로 꼭대기 등실까지 오를 수 있어요."
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "올라가 볼게요",
+        "value": "sh_light_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_light_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "나중에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "maud",
+     "lines": [
+      "바람이 세니 난간 꼭 잡아요!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sl_maud_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "maud",
+     "lines": [
+      "등대는 하얀 곶 끝이에요. 꼭대기 등실까지 올라가 봐요."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sl_lamp_look": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "lamp",
+     "lines": [
+      "등실 유리 너머로 커다란 등이 보인다. 심지가 바짝 타 버렸고, 기름통은 텅 비어 있다."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "lamp",
+     "lines": [
+      "등 받침에 쪽지가 붙어 있다. '심지와 기름은 항구 사무소 창고에. — 코라'"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_light_look');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sl_lamp_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "lamp",
+     "lines": [
+      "심지가 다 탄 등이다. 항구 사무소에서 새 심지와 기름을 받아 와야 한다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sl_edna": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "edna",
+     "lines": [
+      "등대 심지요? 코라가 맡겨 둔 게 창고에 있어요. 기다려요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "edna",
+     "lines": [
+      "여기 새 심지랑 고래 기름... 아니, 요즘은 등유지만요. 불이 켜지면 항구에서 제일 먼저 박수 칠게요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_light_wick');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sl_lamp_light": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "lamp",
+     "lines": [
+      "새 심지를 끼우고 기름을 채운 뒤 불을 붙였다."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "lamp",
+     "lines": [
+      "등이 천천히 돌기 시작하고, 하얀 빛줄기가 바다 위를 길게 쓸고 지나간다."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_light_on');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sl_lamp_bright": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "lamp",
+     "lines": [
+      "등대 불빛이 바다 위를 천천히 돌고 있다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sl_maud_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "maud",
+     "lines": [
+      "봤어요, 봤어! 여관 창문으로 불빛이 들어왔어요. 부두에서 다들 환호했다니까요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "maud",
+     "lines": [
+      "코라 대신 고마워요. 이건 등대지기 집안에서 내려오는 물건인데, 하늘을 나는 아이들한테 잘 맞을 거예요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_light_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sp_joe_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "joe",
+     "lines": [
+      "자네, 수수께끼 좋아하나? 우리 할아버지가 남긴 지도일세."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "joe",
+     "lines": [
+      "바다도 땅도 안 그려져 있고, 갈매기 한 마리랑 글귀뿐이야. '반짝이는 건 갈매기가 먼저 안다. 하얀 머리 아래 쉬어 가라.'"
+     ],
+     "input": "q.dialogue.set_page('c');"
+    },
+    {
+     "id": "c",
+     "speaker": "joe",
+     "lines": [
+      "육십 년을 봐도 모르겠어. 젊은 눈으로 같이 풀어 주겠나?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "같이 찾아볼게요",
+        "value": "sh_map_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_map_ask');",
+         "q.dialogue.set_page('d');"
+        ]
+       },
+       {
+        "text": "다음에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "d",
+     "speaker": "joe",
+     "lines": [
+      "갈매기라면... 광장에서 갈모매를 쫓아다니는 꼬마가 있지. 그 애가 뭘 알지도 몰라."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sp_joe_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "joe",
+     "lines": [
+      "'반짝이는 건 갈매기가 먼저 안다. 하얀 머리 아래 쉬어 가라.' 흠..."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sp_pippa": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "pippa",
+     "lines": [
+      "갈모매가 반짝이는 걸 어디 숨기냐고? 당연히 알지!"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "pippa",
+     "lines": [
+      "걔네는 등대 있는 하얀 곶에 모여. 바다 보는 벤치 옆 풀숲에 맨날 뭘 물어다 놔. 내 동전도 거기서 찾았어!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_map_clue');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sp_bench": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "bench",
+     "lines": [
+      "벤치 옆 풀숲을 헤치자 갈모매 깃털 사이로 녹슨 양철 상자가 보인다."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "bench",
+     "lines": [
+      "상자 안에는 조개껍데기로 만든 낡은 목걸이 하나가 들어 있다. 뒷면에 '조에게'라고 새겨져 있다."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_map_found');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sp_bench_empty": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "bench",
+     "lines": [
+      "바다를 보는 낡은 벤치다. 갈모매 깃털이 몇 개 흩어져 있다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sp_joe_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "joe",
+     "lines": [
+      "이건... 우리 할머니 목걸이야. 할아버지가 바다에 나가기 전에 숨겨 두고 끝내 못 찾았다던."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "joe",
+     "lines": [
+      "'하얀 머리'는 등대가 아니라 하얀 곶이었구먼. 하얀 머리 아래 쉬어 가라... 벤치 말이야. 허허.",
+      "육십 년 묵은 수수께끼를 풀어 줬으니, 내 보물 상자에서 하나 골라 가게나. 아니, 눈 감고 집게."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_map_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sc_olly_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "olly",
+     "lines": [
+      "도시 곳곳의 시계 다섯 개가 한꺼번에 멈췄어요. 스승님은 경기장에 계시고, 저 혼자서는..."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "olly",
+     "lines": [
+      "톱니는 제가 새로 깎아 놨어요! 다섯 군데 돌면서 갈아 끼워 줄 수 있어요?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "맡겨 줘요",
+        "value": "sh_clock_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_clock_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "다음에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "olly",
+     "lines": [
+      "역, 박물관, 굴뚝 호텔, 톱니 찻집, 용광로 펍 순서예요. 역부터 가요!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sc_olly_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "olly",
+     "lines": [
+      "역, 박물관, 굴뚝 호텔, 톱니 찻집, 용광로 펍 순서예요. 하나씩 부탁해요!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sc_olly_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "olly",
+     "lines": [
+      "들려요? 도시 전체가 째깍거려요! 시계탑 종이랑 박자가 딱 맞아요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "olly",
+     "lines": [
+      "네드 아저씨 시계가 상회 사람들 다녀간 뒤에 멈췄다고요? 스승님한테 꼭 말씀드릴게요.",
+      "이건 스승님 작업대에서 몰래... 아니, 허락받고 가져온 거예요!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_clock_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sc_fix1": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "cstation",
+     "lines": [
+      "역 대합실 시계에 새 톱니를 끼웠다.",
+      "승강장 시계가 멈춰서 기차 시간을 다 손목시계로 보고 있었어요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "cstation",
+     "lines": [
+      "톱니를 갈아 끼우니... 째깍째깍. 고마워요! 다음은 박물관 시계라고 했죠?"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_clock_1');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sc_fix2": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "henry",
+     "lines": [
+      "산업 박물관 시계에 새 톱니를 끼웠다.",
+      "이 시계는 코퍼게이트 첫 공장에서 쓰던 교대 시계예요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "henry",
+     "lines": [
+      "다시 가는 걸 보니 옛 노동자들 발소리가 들리는 것 같네요. 옆 굴뚝 호텔 시계도 부탁해요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_clock_2');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sc_fix3": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "clara",
+     "lines": [
+      "굴뚝 호텔 로비 시계에 새 톱니를 끼웠다.",
+      "손님들이 체크아웃 시간을 몰라 곤란했어요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "clara",
+     "lines": [
+      "어머, 종까지 울리네요! 톱니 찻집 베스도 시계 때문에 투덜대던데요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_clock_3');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sc_fix4": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "bess",
+     "lines": [
+      "톱니 찻집 벽시계에 새 톱니를 끼웠다.",
+      "교대 시간 맞춰 차를 내는데 시계가 멈춰서 손님들이 늦었지 뭐예요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "bess",
+     "lines": [
+      "고마워요! 마지막은 용광로 펍이죠? 네드 시계는 엄청 크다던데."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_clock_4');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sc_fix5": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "ned",
+     "lines": [
+      "용광로 펍 큰 시계에 새 톱니를 끼웠다.",
+      "이 시계는 브램 영감이 젊을 때 고쳐 준 거야. 그 뒤로 삼십 년 동안 한 번도 안 섰지."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "ned",
+     "lines": [
+      "그런데 상회 사람들이 들락거린 뒤로 딱 멈췄단 말이야... 아무튼 고맙다! 올리한테 자랑해."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_clock_5');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sw_tip_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "tip",
+     "lines": [
+      "에헴! 나는 코퍼게이트에서 제일 빠른 굴뚝 청소부... 였는데, 솔이 없어졌어."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "tip",
+     "lines": [
+      "탄동들이 또 물고 간 게 분명해! 솔 없으면 오늘 일당이 없단 말이야. 같이 찾아 줄래?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "같이 찾자",
+        "value": "sh_sweep_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_sweep_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "미안, 바빠",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "tip",
+     "lines": [
+      "빵집 로지 아줌마는 새벽부터 굴뚝 길을 다 보고 있어. 아줌마한테 물어봐!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sw_tip_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "tip",
+     "lines": [
+      "솔, 솔, 내 솔... 찾으면 바로 알려 줘!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sw_rosie": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "rosie",
+     "lines": [
+      "팁 솔? 오늘 새벽에 탄동 두 마리가 뭘 질질 끌고 가는 걸 봤어요. 검댕 발자국이 북쪽으로 쭉 났더라고요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "rosie",
+     "lines": [
+      "그쪽은 기관차 차고예요. 정비사 퍼시한테 가 봐요. 아, 이 빵 팁한테 좀 전해 줘요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_sweep_rosie');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sw_percy": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "percy",
+     "lines": [
+      "솔? 아하, 그래서 석탄차에서 자꾸 부스럭거렸구나."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "percy",
+     "lines": [
+      "탄동들이 석탄차 안에 둥지를 틀었어. 솔은 둥지 깔개로 쓰고 있었고... 여기, 꺼냈다. 털이 좀 탔지만 쓸 만해.",
+      "탄동들한테는 내가 헌 걸레를 깔아 줄게. 서로 좋게 끝내자고."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_sweep_brush');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sw_tip_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "tip",
+     "lines": [
+      "내 솔이다! 그리고 로지 아줌마 빵까지!"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "tip",
+     "lines": [
+      "탄동들 둥지였다고? 그럼 걔네한테도 미안하네... 다음엔 내 헌 솔을 줘야겠다.",
+      "이거 받아! 굴뚝 꼭대기에서 주운 보물들이야. 진짜 귀한 거야!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_sweep_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sq_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "quentin",
+     "lines": [
+      "올빼미 펍 퀴즈의 밤에 오신 걸 환영합니다! 다섯 문제를 모두 맞히면 우승이에요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "quentin",
+     "lines": [
+      "알비아를 여행한 사람이라면 풀 수 있는 문제들이죠. 도전하시겠어요?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "도전!",
+        "value": "sh_quiz_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_quiz_ask');",
+         "q.dialogue.set_page('q1');"
+        ]
+       },
+       {
+        "text": "다음에 할게요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q1",
+     "speaker": "quentin",
+     "lines": [
+      "1번 문제! 헤더브룩 언덕 위 오두막에 사는 박사의 이름은?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "다솜",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "아이비",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "그레이스",
+        "value": "q2",
+        "action": [
+         "q.dialogue.set_page('q2');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q2",
+     "speaker": "quentin",
+     "lines": [
+      "2번 문제! 밀브리지 체육관 관장 헤이즐이 쓰는 포켓몬 타입은?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "풀",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "비행",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "벌레",
+        "value": "q3",
+        "action": [
+         "q.dialogue.set_page('q3');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q3",
+     "speaker": "quentin",
+     "lines": [
+      "3번 문제! 코퍼게이트 체육관 관장 브램의 본업은?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "기관사",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "광부",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "시계공",
+        "value": "q4",
+        "action": [
+         "q.dialogue.set_page('q4');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q4",
+     "speaker": "quentin",
+     "lines": [
+      "4번 문제! 옥스웰 수문 계단에서 배 한 척을 올리려면 수문을 몇 개 열어야 할까?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "6개",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "2개",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "4개",
+        "value": "q5",
+        "action": [
+         "q.dialogue.set_page('q5');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q5",
+     "speaker": "quentin",
+     "lines": [
+      "5번 문제! 물 타입 기술로 불꽃 타입 포켓몬을 공격하면?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "효과가 굉장했다",
+        "value": "win",
+        "action": [
+         "q.dialogue.set_page('win');"
+        ]
+       },
+       {
+        "text": "효과가 별로인 듯하다",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "효과가 없다",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "miss",
+     "speaker": "quentin",
+     "lines": [
+      "땡! 아깝네요. 퀴즈의 밤은 끝나지 않아요. 언제든 다시 도전하세요!"
+     ],
+     "input": "q.dialogue.close();"
+    },
+    {
+     "id": "win",
+     "speaker": "quentin",
+     "lines": [
+      "다섯 문제 모두 정답! 올빼미 펍 역사에 남을 밤이에요!",
+      "우승 상품을 받아 가세요!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_quiz_win');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sq_retry": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "quentin",
+     "lines": [
+      "다시 오셨군요! 이번엔 우승할 수 있을까요?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "도전!",
+        "value": "q1",
+        "action": [
+         "q.dialogue.set_page('q1');"
+        ]
+       },
+       {
+        "text": "조금 더 공부하고 올게요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q1",
+     "speaker": "quentin",
+     "lines": [
+      "1번 문제! 헤더브룩 언덕 위 오두막에 사는 박사의 이름은?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "다솜",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "아이비",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "그레이스",
+        "value": "q2",
+        "action": [
+         "q.dialogue.set_page('q2');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q2",
+     "speaker": "quentin",
+     "lines": [
+      "2번 문제! 밀브리지 체육관 관장 헤이즐이 쓰는 포켓몬 타입은?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "풀",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "비행",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "벌레",
+        "value": "q3",
+        "action": [
+         "q.dialogue.set_page('q3');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q3",
+     "speaker": "quentin",
+     "lines": [
+      "3번 문제! 코퍼게이트 체육관 관장 브램의 본업은?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "기관사",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "광부",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "시계공",
+        "value": "q4",
+        "action": [
+         "q.dialogue.set_page('q4');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q4",
+     "speaker": "quentin",
+     "lines": [
+      "4번 문제! 옥스웰 수문 계단에서 배 한 척을 올리려면 수문을 몇 개 열어야 할까?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "6개",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "2개",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "4개",
+        "value": "q5",
+        "action": [
+         "q.dialogue.set_page('q5');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "q5",
+     "speaker": "quentin",
+     "lines": [
+      "5번 문제! 물 타입 기술로 불꽃 타입 포켓몬을 공격하면?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "효과가 굉장했다",
+        "value": "win",
+        "action": [
+         "q.dialogue.set_page('win');"
+        ]
+       },
+       {
+        "text": "효과가 별로인 듯하다",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       },
+       {
+        "text": "효과가 없다",
+        "value": "miss",
+        "action": [
+         "q.dialogue.set_page('miss');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "miss",
+     "speaker": "quentin",
+     "lines": [
+      "땡! 아깝네요. 퀴즈의 밤은 끝나지 않아요. 언제든 다시 도전하세요!"
+     ],
+     "input": "q.dialogue.close();"
+    },
+    {
+     "id": "win",
+     "speaker": "quentin",
+     "lines": [
+      "다섯 문제 모두 정답! 올빼미 펍 역사에 남을 밤이에요!",
+      "우승 상품을 받아 가세요!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_quiz_win');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sr_bertie_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "bertie",
+     "lines": [
+      "큰일이다! 오늘 오후가 옥스웰 조정 경기인데, 우리 배가 수문 아래에 갇혔어!"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "bertie",
+     "lines": [
+      "수문지기 월리스 영감한테 수문을 열어 달라고 해 줄 수 있겠나? 나는 선수들 몸을 풀어야 해서!"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "다녀올게요",
+        "value": "sh_row_ask",
+        "action": [
+         "q.player.run_command('cbvq sh_row_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "다음에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "bertie",
+     "lines": [
+      "수문 계단은 강 서쪽이야. 부탁한다!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sr_bertie_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "bertie",
+     "lines": [
+      "하나, 둘! 하나, 둘! ... 아, 배는 아직인가?"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sr_wallace": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "wallace",
+     "lines": [
+      "조정부 배? 허허, 그 녀석들 또 서두르다 수문 시간을 놓쳤구먼."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "wallace",
+     "lines": [
+      "첫째 수문, 둘째, 셋째, 넷째... 자, 물이 계단처럼 올라간다. 배는 금방 보트 창고에 닿을 거야.",
+      "선수들이 목이 마를 텐데, 강가 찻집 도로시한테 들러 차 좀 챙겨 가게."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_row_lock');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sr_dorothy": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "dorothy",
+     "lines": [
+      "조정부 차요? 해마다 경기 날이면 보온병 여덟 개를 채워 놓죠."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "dorothy",
+     "lines": [
+      "설탕 두 스푼씩, 버티 코치 것만 설탕 없이. 응원 열심히 해 줘요!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_row_tea');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sr_bertie_race": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "bertie",
+     "lines": [
+      "배도 왔고 차도 왔다! 이제 경기다. 강둑에 서서 제일 크게 응원해 줘!"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "bertie",
+     "lines": [
+      "출발 신호! 우리 배가 반 배 길이 뒤처졌어! 뭐라고 외칠 텐가?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "힘내라, 옥스웰!",
+        "value": "c",
+        "action": [
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "다리로 저어!",
+        "value": "c",
+        "action": [
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "(목이 터져라 이름을 부른다)",
+        "value": "c",
+        "action": [
+         "q.dialogue.set_page('c');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "bertie",
+     "lines": [
+      "들었나? 선수들이 박자를 맞추기 시작했어... 따라잡는다... 나란히... 앞섰다!"
+     ],
+     "input": "q.dialogue.set_page('d');"
+    },
+    {
+     "id": "d",
+     "speaker": "bertie",
+     "lines": [
+      "이겼다! 이겼어! 자네 응원이 마지막 스무 번 노질을 만들었어.",
+      "조정부 이름으로 주는 감사 선물이야. 목 아끼게!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq sh_row_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
   }
  },
- "sides": []
+ "sides": [
+  {
+   "id": "honey",
+   "name": "첫 꿀 나누기",
+   "need_badges": 0,
+   "var": "sd_honey",
+   "done": "done",
+   "desc": [
+    "헤더브룩의 양봉가 아이비 할머니가",
+    "올해 첫 꿀을 친구들에게 보내고 싶어 해요."
+   ],
+   "done_text": [
+    "아이비 할머니의 첫 꿀을 전하고",
+    "쉰 해 전 사진을 돌려받았다."
+   ],
+   "start": {
+    "goal": "헤더브룩 양봉가 아이비 할머니에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      945.5,
+      75,
+      1311.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "역 앞 찻집 마거릿에게 꿀단지를 전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1011.5,
+       75,
+       1347.5
+      ]
+     }
+    },
+    {
+     "is": "tea",
+     "goal": "옛 역장 월터에게 두 번째 꿀단지를 전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1038.5,
+       75,
+       1303.5
+      ]
+     }
+    },
+    {
+     "is": "walter",
+     "goal": "아이비 할머니에게 돌아가 사진을 전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       945.5,
+       75,
+       1311.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "mill",
+   "name": "느려진 물레방아",
+   "need_badges": 0,
+   "var": "sd_mill",
+   "done": "done",
+   "desc": [
+    "밀브리지 방앗간의 물레방아가",
+    "사흘째 느리게 돌고 있어요."
+   ],
+   "done_text": [
+    "물길을 막던 말뚝을 치우고",
+    "물레방아를 다시 돌렸다."
+   ],
+   "start": {
+    "goal": "밀브리지 방앗간 주인에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      689.5,
+      73,
+      1254.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "운하 나루의 뱃사공에게 물길을 봐 달라고 하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       698.5,
+       72,
+       1224.5
+      ]
+     }
+    },
+    {
+     "is": "stake",
+     "goal": "시장 상인에게 축에 칠 기름을 얻자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       720.5,
+       73,
+       1217.5
+      ]
+     }
+    },
+    {
+     "is": "grease",
+     "goal": "방앗간 주인에게 기름을 가져가자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       689.5,
+       73,
+       1254.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lighthouse",
+   "name": "등대 불 다시 켜기",
+   "need_badges": 1,
+   "var": "sd_light",
+   "done": "done",
+   "desc": [
+    "솔트클리프 갈매기 여관 주인 모드가",
+    "꺼진 등대를 걱정해요."
+   ],
+   "done_text": [
+    "꺼진 등대에 다시 불을 밝혔다.",
+    "밤바다가 환해졌다."
+   ],
+   "start": {
+    "goal": "솔트클리프 갈매기 여관 주인 모드에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      307.5,
+      74,
+      1380.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "하얀 곶 등대 꼭대기 등실을 살펴보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       194.5,
+       108,
+       1450.5
+      ]
+     }
+    },
+    {
+     "is": "looked",
+     "goal": "항구 사무소 에드나에게 새 심지와 기름을 받자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       287.5,
+       74,
+       1424.5
+      ]
+     }
+    },
+    {
+     "is": "wick",
+     "goal": "등대 꼭대기 등실에 불을 붙이자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       194.5,
+       108,
+       1450.5
+      ]
+     }
+    },
+    {
+     "is": "lit",
+     "goal": "갈매기 여관 모드에게 알려 주자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       307.5,
+       74,
+       1380.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "name": "어부의 오래된 지도",
+   "need_badges": 1,
+   "var": "sd_map",
+   "done": "done",
+   "desc": [
+    "솔트클리프 부두의 늙은 어부 조가",
+    "할아버지의 수수께끼 지도를 보여 줘요."
+   ],
+   "done_text": [
+    "조 할아버지의 지도를 따라",
+    "낡은 목걸이를 찾았다."
+   ],
+   "start": {
+    "goal": "솔트클리프 부두의 늙은 어부 조에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      285.5,
+      74,
+      1437.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "광장에서 갈모매를 쫓는 아이 피파에게 물어보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       272.5,
+       74,
+       1364.5
+      ]
+     }
+    },
+    {
+     "is": "clue",
+     "goal": "하얀 곶 바다를 보는 벤치 옆을 살펴보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       199.5,
+       87,
+       1455.5
+      ]
+     }
+    },
+    {
+     "is": "found",
+     "goal": "어부 조에게 목걸이를 가져가자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       285.5,
+       74,
+       1437.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "clocks",
+   "name": "멈춘 시계 다섯 개",
+   "need_badges": 2,
+   "var": "sd_clock",
+   "done": "done",
+   "desc": [
+    "코퍼게이트의 수습 시계공 올리가",
+    "멈춘 시계를 고칠 손을 찾아요."
+   ],
+   "done_text": [
+    "코퍼게이트의 멈춘 시계 다섯 개가",
+    "다시 가기 시작했다."
+   ],
+   "start": {
+    "goal": "코퍼게이트 시계 공방의 수습 시계공 올리에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      710.5,
+      74,
+      890.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "코퍼게이트역 대합실 시계에 톱니를 끼우자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       710.5,
+       74,
+       920.5
+      ]
+     }
+    },
+    {
+     "is": "c1",
+     "goal": "산업 박물관 시계를 고치자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       686.5,
+       74,
+       766.5
+      ]
+     }
+    },
+    {
+     "is": "c2",
+     "goal": "굴뚝 호텔 로비 시계를 고치자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       666.5,
+       74,
+       766.5
+      ]
+     }
+    },
+    {
+     "is": "c3",
+     "goal": "톱니 찻집 벽시계를 고치자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       620.5,
+       74,
+       859.5
+      ]
+     }
+    },
+    {
+     "is": "c4",
+     "goal": "용광로 펍의 큰 시계를 고치자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       592.5,
+       74,
+       859.5
+      ]
+     }
+    },
+    {
+     "is": "c5",
+     "goal": "수습 시계공 올리에게 알려 주자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       710.5,
+       74,
+       890.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sweep",
+   "name": "굴뚝 청소부의 솔",
+   "need_badges": 2,
+   "var": "sd_sweep",
+   "done": "done",
+   "desc": [
+    "코퍼게이트의 굴뚝 청소부 아이 팁이",
+    "잃어버린 솔을 찾고 있어요."
+   ],
+   "done_text": [
+    "팁의 솔을 탄동들에게서",
+    "되찾아 주었다."
+   ],
+   "start": {
+    "goal": "코퍼게이트 남쪽의 굴뚝 청소부 아이 팁에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      632.5,
+      74,
+      928.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "빵집 주인 로지에게 물어보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       712.5,
+       74,
+       769.5
+      ]
+     }
+    },
+    {
+     "is": "trail",
+     "goal": "기관차 차고의 정비사 퍼시를 찾아가자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       726.5,
+       74,
+       788.5
+      ]
+     }
+    },
+    {
+     "is": "brush",
+     "goal": "팁에게 솔과 빵을 돌려주자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       632.5,
+       74,
+       928.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "name": "펍 퀴즈의 밤",
+   "need_badges": 3,
+   "var": "sd_quiz",
+   "done": "done",
+   "desc": [
+    "옥스웰 올빼미 펍의 퀴즈 진행자 퀜틴이",
+    "도전자를 기다려요."
+   ],
+   "done_text": [
+    "올빼미 펍 퀴즈의 밤에서",
+    "다섯 문제를 모두 맞혔다."
+   ],
+   "start": {
+    "goal": "옥스웰의 퀴즈 진행자 퀜틴에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      1262.5,
+      73,
+      1116.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "퀜틴에게 다시 말을 걸어 퀴즈에 도전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1262.5,
+       73,
+       1116.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "rowing",
+   "name": "조정 경기 응원",
+   "need_badges": 3,
+   "var": "sd_row",
+   "done": "done",
+   "desc": [
+    "옥스웰 조정부 코치 버티가",
+    "경기 날 아침 발을 동동 구르고 있어요."
+   ],
+   "done_text": [
+    "옥스 강 조정 경기에서",
+    "목이 쉬도록 응원했다."
+   ],
+   "start": {
+    "goal": "옥스웰 보트 창고의 조정부 코치 버티에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      1257.5,
+      73,
+      1147.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "수문지기 월리스에게 수문을 열어 달라고 하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1210.5,
+       73,
+       1071.5
+      ]
+     }
+    },
+    {
+     "is": "lock",
+     "goal": "강가 찻집 도로시에게 선수들 차를 받자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1281.5,
+       73,
+       1052.5
+      ]
+     }
+    },
+    {
+     "is": "tea",
+     "goal": "코치 버티에게 돌아가 경기를 응원하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1257.5,
+       73,
+       1147.5
+      ]
+     }
+    }
+   ]
+  }
+ ]
 }
