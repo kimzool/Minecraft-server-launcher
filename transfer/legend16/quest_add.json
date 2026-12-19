@@ -102,6 +102,16 @@
    "dialogue": "lgd_terrakion_spot"
   },
   {
+   "npc": "police",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.terrakion.seek",
+    "not_tag": "cbv.lgd.terrakion.c.spot"
+   },
+   "dialogue": "lgd_terrakion_spot"
+  },
+  {
    "npc": "gate13",
    "when": {
     "var": "c4_done",
@@ -112,9 +122,29 @@
    "dialogue": "lgd_terrakion_night"
   },
   {
+   "npc": "gate13",
+   "when": {
+    "var": "skipped:c4",
+    "is": "yes",
+    "tag": "cbv.lgd.terrakion.seek",
+    "not_tag": "cbv.lgd.terrakion.c.night"
+   },
+   "dialogue": "lgd_terrakion_night"
+  },
+  {
    "npc": "gate24",
    "when": {
     "var": "c4_done",
+    "is": "yes",
+    "tag": "cbv.lgd.terrakion.seek",
+    "not_tag": "cbv.lgd.terrakion.c.lead"
+   },
+   "dialogue": "lgd_terrakion_lead"
+  },
+  {
+   "npc": "gate24",
+   "when": {
+    "var": "skipped:c4",
     "is": "yes",
     "tag": "cbv.lgd.terrakion.seek",
     "not_tag": "cbv.lgd.terrakion.c.lead"
