@@ -1,0 +1,213 @@
+{
+ "scientist_beau_0154": [
+  {
+   "species": "purrloin",
+   "level": 25,
+   "nature": "hardy",
+   "ability": "limber",
+   "moveset": [
+    "furyswipes",
+    "torment",
+    "assurance",
+    "honeclaws"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "poochyena",
+   "level": 26,
+   "nature": "hardy",
+   "ability": "runaway",
+   "moveset": [
+    "roar",
+    "swagger",
+    "assurance",
+    "scaryface"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "artist_kevin_04df": [
+  {
+   "species": "murkrow",
+   "level": 26,
+   "nature": "hardy",
+   "ability": "insomnia",
+   "moveset": [
+    "haze",
+    "wingattack",
+    "nightshade",
+    "assurance"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "scraggy",
+   "level": 27,
+   "nature": "hardy",
+   "ability": "shedskin",
+   "moveset": [
+    "sandattack",
+    "facade",
+    "torment",
+    "beatup"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "scientist_shaun_0453": [
+  {
+   "species": "nuzleaf",
+   "level": 27,
+   "nature": "hardy",
+   "ability": "chlorophyll",
+   "moveset": [
+    "growth",
+    "rollout",
+    "megadrain",
+    "feintattack"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "stunky",
+   "level": 27,
+   "nature": "hardy",
+   "ability": "stench",
+   "moveset": [
+    "bite",
+    "venoshock",
+    "screech",
+    "toxic"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "inkay",
+   "level": 28,
+   "nature": "hardy",
+   "ability": "contrary",
+   "moveset": [
+    "swagger",
+    "slash",
+    "nightslash",
+    "psychocut"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "gentleman_thomas_01a5": [
+  {
+   "species": "sableye",
+   "level": 28,
+   "nature": "careful",
+   "ability": "keeneye",
+   "moveset": [
+    "detect",
+    "nightshade",
+    "furyswipes",
+    "knockoff"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   }
+  },
+  {
+   "species": "liepard",
+   "level": 29,
+   "nature": "jolly",
+   "ability": "limber",
+   "moveset": [
+    "furyswipes",
+    "torment",
+    "assurance",
+    "honeclaws"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   }
+  },
+  {
+   "species": "zoroark",
+   "level": 30,
+   "nature": "timid",
+   "ability": "illusion",
+   "moveset": [
+    "furyswipes",
+    "taunt",
+    "knockoff",
+    "faketears"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   },
+   "heldItem": [
+    "cobblemon:sitrus_berry"
+   ]
+  }
+ ]
+}
