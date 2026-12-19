@@ -1,0 +1,112 @@
+{
+  "_설명": "지방 진행 (지방 선택 시작). 지방 목록·이름·공개 여부(open)는 config/cbv/regions.json 을 따라요. 여기 regions 에는 지방마다 추가 설정만 적어요. 방문 순서: 처음 들어간 지방 순서대로 tier_by_order 단계 (점수판 cbv.tier.<지방>). 시작 지방 고르기: 공개된(open) 시작 가능 지방이 둘 이상일 때만, 아직 아무 지방도 안 간 사람에게 접속 3초 뒤 고르기 화면(start_screen_on_join), /시작지방 으로 다시 열기. 스타팅을 받았거나 수첩 기록이 있는 예전 플레이어는 legacy_start 지방에서 시작한 것으로 봐요. 해금: 공개된 지방 중 지금까지 들어간 지방을 모두 끝내면(complete_keys 의 수첩 기록이 다 있으면, 기본 hof:<지방>, ending:<지방>) 나머지가 열려요. 리그·엔딩 데이터팩에서 /cbvregion mark <플레이어> <지방> hof|ending 으로 기록하세요. 레벨 상한: caps 가 있는 지방 안에서만 caps[단계][그 지방 배지 수] (배지 수는 badge_objective 점수, 없으면 regions.json 의 badges 파일). trainer_caps: {\"트레이너ID\": [1단계,2단계,3단계]}. 단계별 팀: 그 지방 안 RCT 트레이너 우클릭 때 <ID>_t2/_t3 가 RCT 에 있으면 바꿔 싸워요(tier_teams). 팀 자동 생성: /cbvregion gen <데이터팩> <지방> [force] (gen 설정). 관리자: /cbvregion status|setstart|settier|unlock|lock|reset|mark|pick. 고친 뒤 /cbvcore reload",
+  "enabled": true,
+  "start_choice": true,
+  "start_screen_on_join": true,
+  "legacy_start": "hanul",
+  "tier_by_order": [
+    1,
+    2,
+    3
+  ],
+  "team_suffix": "_t{tier}",
+  "lines": {
+    "start": "{region}에서 여행을 시작하기로 했다.",
+    "unlock": "{region}(으)로 가는 길이 열렸다. 새로운 여행이 기다리고 있다.",
+    "hof": "{region} 포켓몬리그 전당에 이름을 올렸다.",
+    "ending": "{region}의 이야기를 끝까지 지켜봤다."
+  },
+  "regions": {
+    "hanul": {
+      "startable": true,
+      "complete_keys": [
+        "hanul_hof",
+        "hanul_story_end"
+      ],
+      "start_desc": [
+        "숲과 바다의 지방",
+        "시작 마을: 새벽마을",
+        "다솜 박사님에게 스타팅 포켓몬을 받아요"
+      ]
+    },
+    "albia": {
+      "startable": true,
+      "dims": [
+        "cbv:albia_town"
+      ],
+      "complete_keys": [
+        "hof:albia",
+        "ending:albia"
+      ],
+      "start_desc": [
+        "비와 안개, 돌담과 경기장의 지방",
+        "시작 마을: 헤더브룩마을",
+        "그레이스 박사님에게 스타팅 포켓몬을 받아요"
+      ],
+      "badge_objective": "cbv.abadges",
+      "caps": {
+        "1": [
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50,
+          54
+        ],
+        "2": [
+          55,
+          58,
+          61,
+          64,
+          67,
+          70,
+          73,
+          75,
+          79
+        ],
+        "3": [
+          80,
+          82,
+          84,
+          86,
+          88,
+          90,
+          93,
+          95,
+          99
+        ]
+      },
+      "trainer_caps": {}
+    }
+  },
+  "gen": {
+    "leader_words": [
+      "leader",
+      "champion",
+      "elite",
+      "rival"
+    ],
+    "min_team": {
+      "leader": [
+        3,
+        5,
+        6
+      ],
+      "other": [
+        2,
+        3,
+        4
+      ]
+    },
+    "ivs": [
+      12,
+      20,
+      28
+    ],
+    "other_evo_level": 36,
+    "refresh_moves": true
+  }
+}

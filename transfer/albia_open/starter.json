@@ -1,0 +1,158 @@
+{
+  "_설명": "랜덤 스타팅. enabled 를 켜면 아직 안 받은 사람의 코블몬 기본 선택 화면을 잠그고(lock_default_screen), 퀘스트의 starter 동작이나 /cbvstarter give 로 후보 중 하나를 같은 확률로 줘요. mode: random(27마리 전체) 또는 type(타입을 고르면 그 안에서 무작위, 퀘스트에서 타입을 넘겨줄 때). 계정마다 한 번만 받아요. 관리자: /cbvstarter status|give|regive <플레이어> [포켓몬], forget <플레이어>, /cbvstarter pool. regions 에 지방별 수첩 문장을 따로 둘 수 있어요(시작 지방 기준, 없으면 journal). 고친 뒤 /cbvcore reload",
+  "enabled": false,
+  "lock_default_screen": true,
+  "mode": "random",
+  "level": 5,
+  "region": "hanul",
+  "extra_properties": "",
+  "journal": [
+    "새벽마을 연구소에서 {pokemon}을(를) 만났다. 우리의 여행이 시작됐다.",
+    "다솜 박사님이 건넨 몬스터볼에서 {pokemon}이(가) 나왔다. 첫 길동무가 생겼다."
+  ],
+  "regions": {
+    "albia": {
+      "journal": [
+        "헤더브룩 언덕 위 오두막 연구소에서 그레이스 박사님이 {pokemon}을(를) 건네주었다. 우리의 여행이 시작됐다.",
+        "안개 낀 헤더브룩의 아침, 박사님의 몬스터볼에서 {pokemon}이(가) 나왔다. 첫 길동무가 생겼다."
+      ]
+    }
+  },
+  "pool": [
+    {
+      "species": "bulbasaur",
+      "type": "grass",
+      "gen": 1
+    },
+    {
+      "species": "charmander",
+      "type": "fire",
+      "gen": 1
+    },
+    {
+      "species": "squirtle",
+      "type": "water",
+      "gen": 1
+    },
+    {
+      "species": "chikorita",
+      "type": "grass",
+      "gen": 2
+    },
+    {
+      "species": "cyndaquil",
+      "type": "fire",
+      "gen": 2
+    },
+    {
+      "species": "totodile",
+      "type": "water",
+      "gen": 2
+    },
+    {
+      "species": "treecko",
+      "type": "grass",
+      "gen": 3
+    },
+    {
+      "species": "torchic",
+      "type": "fire",
+      "gen": 3
+    },
+    {
+      "species": "mudkip",
+      "type": "water",
+      "gen": 3
+    },
+    {
+      "species": "turtwig",
+      "type": "grass",
+      "gen": 4
+    },
+    {
+      "species": "chimchar",
+      "type": "fire",
+      "gen": 4
+    },
+    {
+      "species": "piplup",
+      "type": "water",
+      "gen": 4
+    },
+    {
+      "species": "snivy",
+      "type": "grass",
+      "gen": 5
+    },
+    {
+      "species": "tepig",
+      "type": "fire",
+      "gen": 5
+    },
+    {
+      "species": "oshawott",
+      "type": "water",
+      "gen": 5
+    },
+    {
+      "species": "chespin",
+      "type": "grass",
+      "gen": 6
+    },
+    {
+      "species": "fennekin",
+      "type": "fire",
+      "gen": 6
+    },
+    {
+      "species": "froakie",
+      "type": "water",
+      "gen": 6
+    },
+    {
+      "species": "rowlet",
+      "type": "grass",
+      "gen": 7
+    },
+    {
+      "species": "litten",
+      "type": "fire",
+      "gen": 7
+    },
+    {
+      "species": "popplio",
+      "type": "water",
+      "gen": 7
+    },
+    {
+      "species": "grookey",
+      "type": "grass",
+      "gen": 8
+    },
+    {
+      "species": "scorbunny",
+      "type": "fire",
+      "gen": 8
+    },
+    {
+      "species": "sobble",
+      "type": "water",
+      "gen": 8
+    },
+    {
+      "species": "sprigatito",
+      "type": "grass",
+      "gen": 9
+    },
+    {
+      "species": "fuecoco",
+      "type": "fire",
+      "gen": 9
+    },
+    {
+      "species": "quaxly",
+      "type": "water",
+      "gen": 9
+    }
+  ]
+}

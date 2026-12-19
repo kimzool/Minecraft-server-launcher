@@ -1,0 +1,782 @@
+{
+ "_설명": "알비아 메인 이야기 (cbvcore 퀘스트, quest.albia.json). 지금은 프롤로그만 있어요. 인물은 개체 태그(cbv.q.agrace / cbv.q.afinn / cbv.q.aarthur)로 알아봐요. 태그는 cbv_albia_story 데이터팩이 10초마다 붙여요.",
+ "enabled": true,
+ "region": "albia",
+ "dims": [
+  "cbv:albia"
+ ],
+ "badge_objective": "cbv.abadges",
+ "menu_slot": 31,
+ "bar": {
+  "enabled": true,
+  "interval": 40,
+  "near": 30
+ },
+ "banner": false,
+ "texts": {
+  "chapter_done": "다음 이야기는 준비 중이에요"
+ },
+ "npcs": {
+  "agrace": {
+   "tag": "cbv.q.agrace",
+   "idle": "a_grace_idle"
+  },
+  "afinn": {
+   "tag": "cbv.q.afinn",
+   "idle": "a_finn_idle"
+  },
+  "aarthur": {
+   "tag": "cbv.q.aarthur",
+   "idle": "a_arthur_idle"
+  }
+ },
+ "on": {},
+ "chapters": [
+  {
+   "id": "prologue",
+   "name": "안개 속 기적 소리",
+   "need_badges": 0,
+   "skip_badges": 1,
+   "recap": [
+    "증기기관차를 타고 헤더브룩역에 내려",
+    "그레이스 박사에게 리그 추천장과 길동무를 얻었다.",
+    "양치기 집 아들 핀과 밀브리지에서의 승부를 약속하고,",
+    "1번 도로를 따라 밀브리지에 닿았다."
+   ],
+   "skipped": [
+    {
+     "do": "give",
+     "item": "cobblemon:poke_ball",
+     "count": 10,
+     "when": {
+      "not_tag": "cbv.a_prof"
+     }
+    },
+    {
+     "do": "give",
+     "item": "cobblemon:potion",
+     "count": 3,
+     "when": {
+      "not_tag": "cbv.a_prof"
+     }
+    },
+    {
+     "do": "run",
+     "command": "give @s minecraft:paper[minecraft:custom_name='{\"text\":\"왕관 리그 추천장\",\"color\":\"gold\",\"italic\":false}',minecraft:lore=['{\"text\":\"그레이스 박사가 써 준 추천장\",\"color\":\"gray\",\"italic\":false}','{\"text\":\"알비아 리그 도전자 등록\",\"color\":\"gray\",\"italic\":false}'],minecraft:enchantment_glint_override=true,minecraft:custom_data={cbv_aletter:1b},minecraft:max_stack_size=1] 1",
+     "when": {
+      "not_tag": "cbv.a_prof"
+     }
+    },
+    {
+     "do": "tag",
+     "add": "cbv.a_prof"
+    }
+   ],
+   "steps": [
+    {
+     "id": "arrive",
+     "goal": "헤더브룩역에 내려 보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1051.5,
+       76,
+       1330.5
+      ]
+     },
+     "auto": {
+      "arrive": 16
+     },
+     "on": {
+      "arrive": [
+       {
+        "do": "title",
+        "title": "알비아지방",
+        "subtitle": "헤더브룩역"
+       },
+       {
+        "do": "sound",
+        "id": "minecraft:block.bell.use",
+        "volume": 0.8,
+        "pitch": 0.6
+       },
+       {
+        "do": "dialogue",
+        "id": "a_pro_arthur",
+        "delay": 40
+       },
+       {
+        "do": "next"
+       }
+      ]
+     },
+     "talk": {
+      "aarthur": "a_pro_arthur"
+     }
+    },
+    {
+     "id": "meet_grace",
+     "goal": "언덕 위 오두막의 그레이스 박사를 찾아가자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       993.5,
+       75,
+       1286.5
+      ]
+     },
+     "talk": {
+      "agrace": [
+       {
+        "when": {
+         "has_starter": true
+        },
+        "dialogue": "a_pro_grace_visit"
+       },
+       {
+        "dialogue": "a_pro_grace_intro"
+       }
+      ],
+      "afinn": "a_finn_before",
+      "aarthur": "a_pro_arthur"
+     },
+     "on": {
+      "hope_stadium": [
+       {
+        "do": "set",
+        "key": "hope",
+        "value": "stadium"
+       }
+      ],
+      "hope_moor": [
+       {
+        "do": "set",
+        "key": "hope",
+        "value": "moor"
+       }
+      ],
+      "hope_pokemon": [
+       {
+        "do": "set",
+        "key": "hope",
+        "value": "pokemon"
+       }
+      ],
+      "meet": [
+       {
+        "do": "starter",
+        "by": "hope",
+        "texts": {
+         "stadium": "그레이스 박사의 몬스터볼에서 {pokemon}이(가) 나왔다. 언젠가 함께 경기장 함성을 들을 길동무다.",
+         "moor": "{pokemon}와(과) 함께 박사의 오두막을 나섰다. 안개 너머 황야가 우리를 기다린다.",
+         "pokemon": "그레이스 박사가 {pokemon}을(를) 소개해 주었다. 알비아에서의 첫 만남이다."
+        }
+       },
+       {
+        "do": "give",
+        "item": "cobblemon:poke_ball",
+        "count": 10,
+        "when": {
+         "not_tag": "cbv.a_prof"
+        }
+       },
+       {
+        "do": "give",
+        "item": "cobblemon:potion",
+        "count": 3,
+        "when": {
+         "not_tag": "cbv.a_prof"
+        }
+       },
+       {
+        "do": "run",
+        "command": "give @s minecraft:paper[minecraft:custom_name='{\"text\":\"왕관 리그 추천장\",\"color\":\"gold\",\"italic\":false}',minecraft:lore=['{\"text\":\"그레이스 박사가 써 준 추천장\",\"color\":\"gray\",\"italic\":false}','{\"text\":\"알비아 리그 도전자 등록\",\"color\":\"gray\",\"italic\":false}'],minecraft:enchantment_glint_override=true,minecraft:custom_data={cbv_aletter:1b},minecraft:max_stack_size=1] 1",
+        "when": {
+         "not_tag": "cbv.a_prof"
+        }
+       },
+       {
+        "do": "tag",
+        "add": "cbv.a_prof"
+       },
+       {
+        "do": "journal",
+        "type": "story",
+        "key": "a_pro_meet",
+        "when": {
+         "var": "starter_new",
+         "is": "no"
+        },
+        "text": "헤더브룩에서 그레이스 박사를 만나 왕관 리그 추천장을 받았다. 알비아의 길을 걷기 시작했다."
+       },
+       {
+        "do": "dialogue",
+        "id": "a_pro_finn_enter",
+        "delay": 100
+       },
+       {
+        "do": "next"
+       }
+      ]
+     }
+    },
+    {
+     "id": "finn",
+     "goal": "마을 서쪽 양치기 집 앞의 핀에게 말을 걸어 보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       958.5,
+       75,
+       1331.5
+      ]
+     },
+     "talk": {
+      "afinn": "a_pro_finn",
+      "agrace": "a_grace_wait"
+     },
+     "on": {
+      "promise": [
+       {
+        "do": "journal",
+        "type": "story",
+        "key": "a_pro_finn",
+        "text": "양치기 집 아들 핀을 만났다. 밀브리지 체육관 앞에서 승부하기로 약속했다."
+       },
+       {
+        "do": "sound",
+        "id": "minecraft:entity.player.levelup",
+        "volume": 0.6,
+        "pitch": 1.3
+       },
+       {
+        "do": "next"
+       }
+      ]
+     }
+    },
+    {
+     "id": "to_millbridge",
+     "goal": "1번 도로를 따라 서쪽 밀브리지시티로 가 보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       728.5,
+       73,
+       1210.5
+      ]
+     },
+     "auto": {
+      "arrive": 40
+     },
+     "talk": {
+      "afinn": "a_finn_idle",
+      "agrace": "a_grace_idle"
+     },
+     "on": {
+      "arrive": [
+       {
+        "do": "title",
+        "title": "밀브리지시티",
+        "subtitle": "물레방아와 운하의 마을"
+       },
+       {
+        "do": "dialogue",
+        "id": "a_pro_millbridge",
+        "delay": 30
+       },
+       {
+        "do": "journal",
+        "type": "story",
+        "key": "a_pro_end",
+        "text": "1번 도로를 따라 밀브리지에 닿았다. 핀과 약속한 첫 체육관이 이 마을에 있다."
+       },
+       {
+        "do": "next"
+       }
+      ]
+     }
+    }
+   ],
+   "complete": []
+  }
+ ],
+ "dialogues": {
+  "a_pro_arthur": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "arthur",
+     "lines": [
+      "헤더브룩, 헤더브룩역입니다. 잊은 물건 없이 내리세요.",
+      "처음 보는 얼굴이구나. 알비아는 처음이니?"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "arthur",
+     "lines": [
+      "이 동네 언덕 위 오두막에 그레이스 박사가 산단다. 포켓몬이 철새처럼 지방을 오가는 길을 연구하는 사람이지.",
+      "알비아를 걸으려면 먼저 박사한테 인사부터 하렴. 역에서 나가 서쪽 언덕길로 가면 돼."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "a_pro_grace_intro": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "hello",
+     "speaker": "grace",
+     "lines": [
+      {
+       "type": "expression",
+       "expression": "'어서 와요, ' + q.player.username + '! 기차 소리 듣고 기다리고 있었어요.'"
+      },
+      "나는 그레이스예요. 포켓몬이 철새처럼 지방을 오가는 길을 연구하고 있어요."
+     ],
+     "input": "q.dialogue.set_page('land');"
+    },
+    {
+     "id": "land",
+     "speaker": "grace",
+     "lines": [
+      "알비아는 비와 안개의 지방이에요. 돌담길과 벽돌 도시, 그리고 경기장마다 관중이 가득한 리그가 있죠.",
+      "그런데 요즘 황야 곳곳에 '출입 금지' 팻말이 박히고 있어요. 원래 누구나 걸을 수 있던 길인데 말이에요."
+     ],
+     "input": "q.dialogue.set_page('ask');"
+    },
+    {
+     "id": "ask",
+     "speaker": "grace",
+     "lines": [
+      "출발하기 전에 하나 물어볼게요. 알비아에서 제일 해 보고 싶은 게 뭐예요?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "경기장에서 관중 앞에 서 보기",
+        "value": "stadium",
+        "action": [
+         "q.player.run_command('cbvq hope_stadium');",
+         "q.dialogue.set_page('a1');"
+        ]
+       },
+       {
+        "text": "안개 낀 황야를 걸어 보기",
+        "value": "moor",
+        "action": [
+         "q.player.run_command('cbvq hope_moor');",
+         "q.dialogue.set_page('a2');"
+        ]
+       },
+       {
+        "text": "처음 보는 포켓몬 만나기",
+        "value": "pokemon",
+        "action": [
+         "q.player.run_command('cbvq hope_pokemon');",
+         "q.dialogue.set_page('a3');"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "a1",
+     "speaker": "grace",
+     "lines": [
+      "좋아요! 첫 체육관은 밀브리지에 있어요. 관중석 함성은 한 번 들으면 잊지 못할 거예요."
+     ],
+     "input": "q.dialogue.set_page('partner');"
+    },
+    {
+     "id": "a2",
+     "speaker": "grace",
+     "lines": [
+      "황야는 알비아의 심장이에요. 다만 안개가 짙은 날엔 꼭 팻말을 보고 걸어요."
+     ],
+     "input": "q.dialogue.set_page('partner');"
+    },
+    {
+     "id": "a3",
+     "speaker": "grace",
+     "lines": [
+      "그럼 풀숲과 양떼 언덕을 잘 살펴봐요. 철새처럼 다른 지방에서 건너온 아이들도 있거든요."
+     ],
+     "input": "q.dialogue.set_page('partner');"
+    },
+    {
+     "id": "partner",
+     "speaker": "grace",
+     "lines": [
+      "자, 이 몬스터볼 안에 당신과 함께 걸을 길동무가 있어요.",
+      "어떤 아이일지는 나도 몰라요. 열어 볼래요?"
+     ],
+     "input": [
+      "q.player.run_command('cbvq meet');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "a_pro_grace_visit": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "hello",
+     "speaker": "grace",
+     "lines": [
+      {
+       "type": "expression",
+       "expression": "'어머, ' + q.player.username + '! 한울에서 왔다는 그 트레이너군요.'"
+      },
+      "다솜한테 이야기 많이 들었어요. 우리 대학 동기거든요. 나는 그레이스예요."
+     ],
+     "input": "q.dialogue.set_page('land');"
+    },
+    {
+     "id": "land",
+     "speaker": "grace",
+     "lines": [
+      "알비아는 비와 안개의 지방이에요. 돌담길과 벽돌 도시, 그리고 관중이 가득한 경기장 리그가 있죠.",
+      "그런데 요즘 황야 곳곳에 '출입 금지' 팻말이 박히고 있어요. 원래 누구나 걸을 수 있던 길인데 말이에요."
+     ],
+     "input": "q.dialogue.set_page('gift');"
+    },
+    {
+     "id": "gift",
+     "speaker": "grace",
+     "lines": [
+      "알비아에서 리그에 나가려면 추천장이 필요해요. 내가 써 줄게요.",
+      "길동무랑 같이 왔으니, 이번엔 이 땅의 길을 한번 실컷 걸어 봐요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq meet');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "a_pro_finn_enter": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "in",
+     "speaker": "finn",
+     "lines": [
+      "박사님! 기차에서 누가 내렸다던데, 너야?",
+      "나는 핀이야. 저 아래 양치기 집 아들. 챔피언 경기를 TV로만 보다가, 드디어 나도 리그 추천장을 받았어!"
+     ],
+     "input": "q.dialogue.set_page('dare');"
+    },
+    {
+     "id": "dare",
+     "speaker": "finn",
+     "lines": [
+      "나는 양 몇 마리 찾아 놓고 바로 밀브리지로 갈 거야. 거기 첫 체육관이 있거든.",
+      "볼 일 다 보면 마을 서쪽 길에서 나한테 말 걸어 줘!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "a_pro_finn": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "finn",
+     "lines": [
+      "왔구나! 우리 둘 다 오늘부터 리그 도전자야.",
+      "밀브리지 체육관 앞에서 다시 만나자. 그때는 진짜 승부야! 내 응원단장 실력, 배틀로 보여 줄게."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "finn",
+     "lines": [
+      "아, 그리고 1번 도로 양떼 언덕에서 우리 집 양을 보면 알려 줘. 다섯 마리나 없어졌거든.",
+      "밀브리지는 1번 도로를 따라 서쪽으로 쭉 가면 나와. 먼저 간다!"
+     ],
+     "input": [
+      "q.player.run_command('cbvq promise');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "a_grace_idle": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "grace",
+     "lines": [
+      "길은 누구에게나 열려 있어야 해요. 다치지 말고 잘 다녀와요."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "a_grace_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "grace",
+     "lines": [
+      "핀은 마을 서쪽 양치기 집 앞에 있을 거예요. 인사하고 가요."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "a_finn_idle": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "finn",
+     "lines": [
+      "밀브리지 체육관 앞에서 보자! 그때까지 더 세져 있을 거야."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "a_finn_before": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "finn",
+     "lines": [
+      "어? 박사님한테 먼저 가 봐. 언덕 위 오두막이야!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "a_arthur_idle": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "arthur",
+     "lines": [
+      "이 기관차는 서른 해째 달리고 있단다. 북쪽 선로만 다시 이어지면 어디든 데려다주마."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "a_pro_millbridge": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "player",
+     "lines": [
+      "운하 위로 물레방아가 도는 마을이 보인다. 밀브리지다.",
+      "핀과 약속한 첫 체육관이 이 마을 어딘가에 있다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  }
+ },
+ "sides": []
+}
