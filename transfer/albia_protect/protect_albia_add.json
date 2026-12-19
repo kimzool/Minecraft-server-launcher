@@ -1,0 +1,44 @@
+{
+  "_설명": "protect.json 의 worlds 에 이 두 줄을 추가만 해요. 나머지는 그대로.",
+  "worlds_add": [
+    {
+      "dim": "cbv:albia",
+      "profile": "region",
+      "build_permission": "cbv.build.albia"
+    },
+    {
+      "dim": "cbv:albia_gym",
+      "profile": "gym",
+      "build_permission": "cbv.build.gym",
+      "world_effects": {
+        "_설명": "체육관 월드 전체: 폭발로 블록이 부서지지 않고, 불이 번지지 않고, 덩굴·잔디·균사체 등이 저절로 자라거나 번지지 않아요.",
+        "no_explosion_damage": true,
+        "no_fire_spread": true,
+        "no_growth": [
+          "minecraft:vine",
+          "minecraft:grass_block",
+          "minecraft:mycelium",
+          "#minecraft:nylium",
+          "minecraft:cave_vines",
+          "minecraft:cave_vines_plant",
+          "minecraft:weeping_vines",
+          "minecraft:twisting_vines",
+          "minecraft:glow_lichen",
+          "minecraft:sculk_vein",
+          "minecraft:moss_block",
+          "#minecraft:leaves",
+          "minecraft:sugar_cane",
+          "minecraft:bamboo",
+          "minecraft:kelp",
+          "minecraft:cactus",
+          "minecraft:sweet_berry_bush",
+          "#minecraft:saplings",
+          "#minecraft:crops",
+          "minecraft:ice",
+          "minecraft:snow",
+          "minecraft:farmland"
+        ]
+      }
+    }
+  ]
+}
