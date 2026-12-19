@@ -1,0 +1,646 @@
+{
+ "speakers": {
+  "dd_worker": {
+   "name": "복구 작업자"
+  },
+  "dd_curator": {
+   "name": "박물관 관장"
+  },
+  "dd_fossil": {
+   "name": "화석 연구원"
+  },
+  "dd_guard": {
+   "name": "마을 입구 경비원"
+  },
+  "neon_cafe": {
+   "name": "카페 주인"
+  }
+ },
+ "npcs": {
+  "dd_worker": {
+   "tag": "cbv.q.dd_worker"
+  },
+  "dd_curator": {
+   "tag": "cbv.q.dd_curator"
+  },
+  "dd_fossil": {
+   "tag": "cbv.q.dd_fossil"
+  },
+  "dd_guard": {
+   "tag": "cbv.q.dd_guard"
+  },
+  "neon_cafe": {
+   "tag": "cbv.q.neon_cafe"
+  }
+ },
+ "sides": [
+  {
+   "id": "stone",
+   "name": "돌 속의 발자국",
+   "need_badges": 0,
+   "by": "tag",
+   "started": "cbv.q.st0",
+   "done": "cbv.q.st4",
+   "desc": [
+    "돌담시티 복구 작업자가 낙석 더미에서",
+    "커다란 발자국이 찍힌 돌판을 찾았어요."
+   ],
+   "done_text": [
+    "발자국 돌판은 '이름 없는 발자국'으로",
+    "돌담 박물관에 전시되었다."
+   ],
+   "start": {
+    "goal": "돌담시티 북쪽의 복구 작업자에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:hanul",
+     "pos": [
+      563.5,
+      74,
+      733.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "tag": "cbv.q.st0",
+     "goal": "발자국 돌판을 박물관 관장에게 보여 주자",
+     "at": {
+      "dim": "cbv:hanul",
+      "pos": [
+       617.5,
+       74,
+       753.5
+      ]
+     }
+    },
+    {
+     "tag": "cbv.q.st1",
+     "goal": "박물관의 화석 연구원에게 돌판을 보여 주자",
+     "at": {
+      "dim": "cbv:hanul",
+      "pos": [
+       609.5,
+       74,
+       747.5
+      ]
+     }
+    },
+    {
+     "tag": "cbv.q.st2",
+     "goal": "돌담의 옛이야기를 아는 마을 입구 경비원을 찾아가자",
+     "at": {
+      "dim": "cbv:hanul",
+      "pos": [
+       472.5,
+       71,
+       793.5
+      ]
+     }
+    },
+    {
+     "tag": "cbv.q.st3",
+     "goal": "알아낸 이야기를 박물관 관장에게 전하자",
+     "at": {
+      "dim": "cbv:hanul",
+      "pos": [
+       617.5,
+       74,
+       753.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sign",
+   "name": "전기 없이 켜진 간판",
+   "need_badges": 3,
+   "by": "tag",
+   "started": "cbv.q.sg0",
+   "done": "cbv.q.sg3",
+   "desc": [
+    "네온시티 야시장의 끊긴 간판이",
+    "밤마다 혼자 켜진대요."
+   ],
+   "done_text": [
+    "밤마다 지나가는 보랏빛 빛줄기가 간판을 켰다.",
+    "간판은 '길잡이 불'이 되었다."
+   ],
+   "start": {
+    "goal": "네온시티 야시장 상인 단비에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:hanul",
+     "pos": [
+      1520.5,
+      72,
+      447.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "tag": "cbv.q.sg0",
+     "goal": "파출소 경찰관에게 간판 이야기를 물어보자",
+     "at": {
+      "dim": "cbv:hanul",
+      "pos": [
+       1445.5,
+       72,
+       406.5
+      ]
+     }
+    },
+    {
+     "tag": "cbv.q.sg1",
+     "goal": "밤늦게까지 문을 여는 카페 주인에게 물어보자",
+     "at": {
+      "dim": "cbv:hanul",
+      "pos": [
+       1529.5,
+       72,
+       408.5
+      ]
+     }
+    },
+    {
+     "tag": "cbv.q.sg2",
+     "goal": "알아낸 것을 단비에게 전하자",
+     "at": {
+      "dim": "cbv:hanul",
+      "pos": [
+       1520.5,
+       72,
+       447.5
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "dialogues": {
+  "sd_stone_0": [
+   {
+    "id": "p0",
+    "speaker": "dd_worker",
+    "lines": [
+     "어이, 잠깐만요. 낙석을 치우다가 이상한 걸 찾았어요.",
+     "이 돌판 좀 봐요. 사람 발보다 훨씬 큰 발자국이 찍혀 있죠?"
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "dd_worker",
+    "lines": [
+     "돌담 돌은 매일 만지지만 이런 건 처음이에요.",
+     "박물관 관장님이라면 뭔지 아실 거예요. 대신 좀 가져다줄래요? 저는 여기를 비울 수가 없어서요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_stone_0');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_stone_0w": [
+   {
+    "id": "p0",
+    "speaker": "dd_worker",
+    "lines": [
+     "돌판은 박물관 관장님께 보여 드렸어요?",
+     "박물관은 시티 북쪽, 커다란 뼈대가 있는 건물이에요."
+    ],
+    "input": "q.dialogue.close();"
+   }
+  ],
+  "sd_stone_1": [
+   {
+    "id": "p0",
+    "speaker": "dd_curator",
+    "lines": [
+     "복구 현장에서 나온 돌판이라고요? 어디 봅시다.",
+     "…이상하네요. 우리 박물관의 어떤 화석과도 맞지 않아요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "dd_curator",
+    "lines": [
+     "발가락 모양도, 보폭도 처음 보는 거예요.",
+     "옆에 있는 화석 연구원에게 보여 주세요. 돌 자체를 보면 뭔가 알 수 있을지도 몰라요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_stone_1');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_stone_1w": [
+   {
+    "id": "p0",
+    "speaker": "dd_curator",
+    "lines": [
+     "돌판 이야기, 뭔가 알아내면 꼭 들려주세요."
+    ],
+    "input": "q.dialogue.close();"
+   }
+  ],
+  "sd_stone_2": [
+   {
+    "id": "p0",
+    "speaker": "dd_fossil",
+    "lines": [
+     "이 돌… 돌담 근처 돌이 아니에요. 화산에서 굳은 돌이에요.",
+     "그리고 만져 봐요. 발자국 안쪽만 아직 미지근해요. 몇백 년은 묵었을 텐데요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "dd_fossil",
+    "lines": [
+     "화석으로는 설명이 안 돼요.",
+     "마을 입구 경비원 아저씨가 돌담의 옛이야기를 잘 알아요. 한번 물어보세요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_stone_2');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_stone_2w": [
+   {
+    "id": "p0",
+    "speaker": "dd_fossil",
+    "lines": [
+     "발자국 안쪽이 미지근한 돌이라니, 아직도 믿기지 않아요."
+    ],
+    "input": "q.dialogue.close();"
+   }
+  ],
+  "sd_stone_3": [
+   {
+    "id": "p0",
+    "speaker": "dd_guard",
+    "lines": [
+     "발자국 찍힌 돌이라… 할아버지한테 들은 이야기가 하나 있지.",
+     "돌담의 맨 처음 돌들은 남쪽 바다 건너 불의 섬에서 실어 왔다더군."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "dd_guard",
+    "lines": [
+     "그 섬에는 길이 나기 전부터 산과 들을 달리던 커다란 짐승이 있었대.",
+     "돌을 나르던 사람들이 그 발자국을 따라 길을 냈다는 거야."
+    ],
+    "input": "q.dialogue.set_page('p2');"
+   },
+   {
+    "id": "p2",
+    "speaker": "dd_guard",
+    "lines": [
+     "그리고 이런 말도 있었지. 그 짐승은 주먹으로 맞붙어 싸우는 이만 곁에 두었다고.",
+     "관장님께 전해 드려. 그 돌판, 아무 돌이 아니야."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_stone_3');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_stone_4": [
+   {
+    "id": "p0",
+    "speaker": "dd_curator",
+    "lines": [
+     "불의 섬에서 온 돌, 길보다 먼저 달린 짐승… 그런 이야기였군요.",
+     "이 돌판은 '이름 없는 발자국'으로 박물관에 전시할게요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "dd_curator",
+    "lines": [
+     "언젠가 이 발자국의 주인을 만나는 사람이 있다면, 아마 당신일 거예요.",
+     "이건 고마움의 표시예요. 돌판과 같은 곳에서 나온 단단한 돌이에요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_stone_4');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_sign_0": [
+   {
+    "id": "p0",
+    "speaker": "danbi",
+    "lines": [
+     "아, 마침 잘 왔어요. 이상한 일이 있어서요.",
+     "야시장 끝에 있는 낡은 간판 말이에요. 위험해서 전선을 끊어 뒀거든요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "danbi",
+    "lines": [
+     "그런데 밤마다 혼자 켜져요. 전기가 안 들어가는데도요.",
+     "설마 또 고요단일까요? 파출소 경찰관님께 한번 물어봐 줄래요?"
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_sign_0');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_sign_1": [
+   {
+    "id": "p0",
+    "speaker": "police4",
+    "lines": [
+     "야시장 간판이요? 신고는 저도 받았어요.",
+     "그런데 고요단은 요즘 조용해요. 밤에 순찰을 돌아도 간판 근처엔 아무도 없었고요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "police4",
+    "lines": [
+     "밤늦게까지 문을 여는 카페 주인이 간판 쪽을 매일 본대요.",
+     "그분께 물어보는 게 빠를 거예요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_sign_1');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_sign_1w": [
+   {
+    "id": "p0",
+    "speaker": "danbi",
+    "lines": [
+     "간판 일, 뭔가 알아냈어요? 고요단만 아니면 좋겠는데…"
+    ],
+    "input": "q.dialogue.close();"
+   }
+  ],
+  "sd_sign_2": [
+   {
+    "id": "p0",
+    "speaker": "neon_cafe",
+    "lines": [
+     "그 간판이요? 저 매일 봐요. 손님 없는 밤이면 창밖만 보거든요.",
+     "자정쯤 되면 보랏빛 빛줄기가 거리를 스치듯 달려가요. 그게 간판 앞을 지나면 불이 들어와요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "neon_cafe",
+    "lines": [
+     "간판 밑 바닥에 길게 그을린 자국도 있어요. 바퀴 자국 같기도 하고요.",
+     "빛은 늘 남서쪽, 하늘타워 쪽으로 사라져요. 아, 그리고…"
+    ],
+    "input": "q.dialogue.set_page('p2');"
+   },
+   {
+    "id": "p2",
+    "speaker": "neon_cafe",
+    "lines": [
+     "손님이 전기 포켓몬을 데리고 오는 날엔 간판이 유난히 밝았어요.",
+     "꼭 그 빛이 전기 포켓몬을 알아보고 인사하는 것처럼요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_sign_2');",
+     "q.dialogue.close();"
+    ]
+   }
+  ],
+  "sd_sign_3": [
+   {
+    "id": "p0",
+    "speaker": "danbi",
+    "lines": [
+     "고요단이 아니라 빛이 지나가면서 켜는 거였군요.",
+     "무섭기보다… 왠지 길을 비춰 주는 것 같네요."
+    ],
+    "input": "q.dialogue.set_page('p1');"
+   },
+   {
+    "id": "p1",
+    "speaker": "danbi",
+    "lines": [
+     "간판은 끄지 않고 '길잡이 불'로 둘게요.",
+     "이건 고마워서 드리는 거예요. 야시장에서 파는 충전지예요."
+    ],
+    "input": [
+     "q.player.run_command('cbvq sd_sign_3');",
+     "q.dialogue.close();"
+    ]
+   }
+  ]
+ },
+ "on": {
+  "sd_stone_0": [
+   {
+    "do": "tag",
+    "add": "cbv.q.st0"
+   },
+   {
+    "do": "journal",
+    "key": "side:hanul:stone",
+    "text": "돌담시티 복구 작업자가 낙석 더미에서 커다란 발자국이 찍힌 돌판을 찾았다. 박물관 관장에게 가져다주기로 했다."
+   }
+  ],
+  "sd_stone_1": [
+   {
+    "do": "tag",
+    "add": "cbv.q.st1"
+   }
+  ],
+  "sd_stone_2": [
+   {
+    "do": "tag",
+    "add": "cbv.q.st2"
+   }
+  ],
+  "sd_stone_3": [
+   {
+    "do": "tag",
+    "add": "cbv.q.st3"
+   }
+  ],
+  "sd_stone_4": [
+   {
+    "do": "tag",
+    "add": "cbv.q.st4"
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:hard_stone",
+    "count": 1
+   },
+   {
+    "do": "reward",
+    "text": "단단한돌 1개"
+   },
+   {
+    "do": "journal",
+    "key": "side:hanul:stone",
+    "text": "발자국 돌판은 '이름 없는 발자국'으로 돌담 박물관에 전시되었다. 길보다 먼저 달린 짐승은 주먹으로 싸우는 이만 곁에 두었다고 한다."
+   }
+  ],
+  "sd_sign_0": [
+   {
+    "do": "tag",
+    "add": "cbv.q.sg0"
+   },
+   {
+    "do": "journal",
+    "key": "side:hanul:sign",
+    "text": "네온시티 야시장 상인 단비가 전선을 끊어 둔 간판이 밤마다 혼자 켜진다고 걱정했다. 파출소 경찰관에게 물어보기로 했다."
+   }
+  ],
+  "sd_sign_1": [
+   {
+    "do": "tag",
+    "add": "cbv.q.sg1"
+   }
+  ],
+  "sd_sign_2": [
+   {
+    "do": "tag",
+    "add": "cbv.q.sg2"
+   }
+  ],
+  "sd_sign_3": [
+   {
+    "do": "tag",
+    "add": "cbv.q.sg3"
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:cell_battery",
+    "count": 1
+   },
+   {
+    "do": "reward",
+    "text": "충전지 1개"
+   },
+   {
+    "do": "journal",
+    "key": "side:hanul:sign",
+    "text": "밤마다 보랏빛 빛줄기가 지나가며 간판을 켰다. 빛은 하늘타워 쪽으로 사라지고, 전기 포켓몬을 데리고 오는 날엔 더 밝았다고 한다. 간판은 '길잡이 불'이 되었다."
+   }
+  ]
+ },
+ "rules": [
+  {
+   "npc": "dd_worker",
+   "when": {
+    "not_tag": "cbv.q.st0"
+   },
+   "dialogue": "sd_stone_0"
+  },
+  {
+   "npc": "dd_worker",
+   "when": {
+    "tag": "cbv.q.st0",
+    "not_tag": "cbv.q.st1"
+   },
+   "dialogue": "sd_stone_0w"
+  },
+  {
+   "npc": "dd_curator",
+   "when": {
+    "tag": "cbv.q.st0",
+    "not_tag": "cbv.q.st1"
+   },
+   "dialogue": "sd_stone_1"
+  },
+  {
+   "npc": "dd_curator",
+   "when": {
+    "tag": "cbv.q.st1",
+    "not_tag": "cbv.q.st3"
+   },
+   "dialogue": "sd_stone_1w"
+  },
+  {
+   "npc": "dd_fossil",
+   "when": {
+    "tag": "cbv.q.st1",
+    "not_tag": "cbv.q.st2"
+   },
+   "dialogue": "sd_stone_2"
+  },
+  {
+   "npc": "dd_fossil",
+   "when": {
+    "tag": "cbv.q.st2",
+    "not_tag": "cbv.q.st4"
+   },
+   "dialogue": "sd_stone_2w"
+  },
+  {
+   "npc": "dd_guard",
+   "when": {
+    "tag": "cbv.q.st2",
+    "not_tag": "cbv.q.st3"
+   },
+   "dialogue": "sd_stone_3"
+  },
+  {
+   "npc": "dd_curator",
+   "when": {
+    "tag": "cbv.q.st3",
+    "not_tag": "cbv.q.st4"
+   },
+   "dialogue": "sd_stone_4"
+  },
+  {
+   "npc": "danbi",
+   "when": {
+    "not_tag": "cbv.q.sg0"
+   },
+   "dialogue": "sd_sign_0"
+  },
+  {
+   "npc": "police4",
+   "when": {
+    "tag": "cbv.q.sg0",
+    "not_tag": "cbv.q.sg1"
+   },
+   "dialogue": "sd_sign_1"
+  },
+  {
+   "npc": "danbi",
+   "when": {
+    "tag": "cbv.q.sg0",
+    "not_tag": "cbv.q.sg2"
+   },
+   "dialogue": "sd_sign_1w"
+  },
+  {
+   "npc": "neon_cafe",
+   "when": {
+    "tag": "cbv.q.sg1",
+    "not_tag": "cbv.q.sg2"
+   },
+   "dialogue": "sd_sign_2"
+  },
+  {
+   "npc": "danbi",
+   "when": {
+    "tag": "cbv.q.sg2",
+    "not_tag": "cbv.q.sg3"
+   },
+   "dialogue": "sd_sign_3"
+  }
+ ]
+}
