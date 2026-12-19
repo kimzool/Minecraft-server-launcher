@@ -21,7 +21,10 @@ for n in q["npcs"].values():
     if "rules" in n: n["rules"] = [x for x in n["rules"] if x.get("dialogue") not in mine]
 ins = {}
 for r in add["rules"]: ins.setdefault(r["npc"], []).append({"when": r["when"], "dialogue": r["dialogue"]})
-for npc, rs in ins.items(): q["npcs"][npc]["rules"] = rs + q["npcs"][npc].get("rules", [])
+for npc, rs in ins.items():
+    cur = q["npcs"][npc].get("rules", [])
+    lg = [x for x in cur if str(x.get("dialogue", "")).startswith("lgd_")]  # 히든 전설 단서는 앞에 둠 (받으면 저절로 빠짐)
+    q["npcs"][npc]["rules"] = lg + rs + [x for x in cur if x not in lg]
 json.dump(q, open(qp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 t = json.load(open(tp, encoding="utf-8")); new = json.load(open(os.path.join(here, "titles_add.json"), encoding="utf-8"))
 tid = {x["id"] for x in new}
