@@ -1,0 +1,2 @@
+9d7805bed55015eca479c7148a7f3c5e7aaceda11f3afed2b2b4d8f0c29c3f14  cbv_albia_story.zip
+344401689cd5a92261eb4c39f35b55568e3479bea785ec0df77fdbef5fe6fbb5  quest.albia.json
