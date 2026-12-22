@@ -306,7 +306,7 @@
    "lose": "아직 교수님 앞에 서긴 일러."
   },
   {
-   "id": "hiker_daryl_0248",
+   "id": "a_r5_gregory",
    "route": "5",
    "name": "등산가 그레고리",
    "dim": "cbv:albia",
@@ -322,7 +322,7 @@
    "lose": "산 사나이는 안개도 안 무서워!"
   },
   {
-   "id": "pokemon_ranger_allison_0549",
+   "id": "a_r5_hailey",
    "route": "5",
    "name": "레인저 헤일리",
    "dim": "cbv:albia",
@@ -338,7 +338,7 @@
    "lose": "조금 더 단련하고 넘어가!"
   },
   {
-   "id": "psychic_abigail_050b",
+   "id": "a_r5_celine",
    "route": "5",
    "name": "초능력자 셀린",
    "dim": "cbv:albia",
@@ -354,7 +354,7 @@
    "lose": "내 예감이 맞았네."
   },
   {
-   "id": "ace_trainer_alexa_0194",
+   "id": "a_r5_rowan",
    "route": "5",
    "name": "엘리트 트레이너 로완",
    "dim": "cbv:albia",
@@ -370,7 +370,7 @@
    "lose": "저택의 초상화들이 비웃겠어."
   },
   {
-   "id": "hiker_dudley_00bd",
+   "id": "a_mn_malcolm",
    "route": "moor_n",
    "name": "등산가 맬컴",
    "dim": "cbv:albia",
@@ -386,7 +386,7 @@
    "lose": "황야 바위보다 내가 단단했지!"
   },
   {
-   "id": "psychic_abigail_050c",
+   "id": "a_mn_agnes",
    "route": "moor_n",
    "name": "초능력자 아그네스",
    "dim": "cbv:albia",
@@ -402,7 +402,7 @@
    "lose": "종이 울렸어. 내가 이겼다는 뜻이야."
   },
   {
-   "id": "pokemon_ranger_allison_054a",
+   "id": "a_mn_fergus",
    "route": "moor_n",
    "name": "레인저 퍼거스",
    "dim": "cbv:albia",

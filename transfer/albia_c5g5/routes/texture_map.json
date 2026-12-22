@@ -1,0 +1,12 @@
+{
+ "_설명": "새 알비아 고유 ID -> 그림을 빌려 올 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png 로 복사",
+ "map": {
+  "a_r5_gregory": "hiker_daryl_0248",
+  "a_r5_hailey": "pokemon_ranger_allison_0549",
+  "a_r5_celine": "psychic_abigail_050b",
+  "a_r5_rowan": "ace_trainer_alexa_0194",
+  "a_mn_malcolm": "hiker_dudley_00bd",
+  "a_mn_agnes": "psychic_abigail_050c",
+  "a_mn_fergus": "pokemon_ranger_allison_054a"
+ }
+}
