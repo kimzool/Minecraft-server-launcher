@@ -645,6 +645,242 @@
      "dialogue": "sp_bench_empty"
     }
    ]
+  },
+  "s_rosalind": {
+   "tag": "cbv.q.as_rosalind",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": ""
+     },
+     "dialogue": "sbp_ros_start"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "asked"
+     },
+     "dialogue": "sbp_ros_wait"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "grave"
+     },
+     "dialogue": "sbp_ros_wait"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "note"
+     },
+     "dialogue": "sbp_ros_wait"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "hugo"
+     },
+     "dialogue": "sbp_ros_end"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "done"
+     },
+     "dialogue": "sbp_ros_done"
+    }
+   ]
+  },
+  "s_enid": {
+   "tag": "cbv.q.as_enid",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "asked"
+     },
+     "dialogue": "sbp_enid"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "grave"
+     },
+     "dialogue": "sbp_enid_wait"
+    }
+   ]
+  },
+  "s_lamphugo": {
+   "tag": "cbv.q.as_lamphugo",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "note"
+     },
+     "dialogue": "sbp_hugo"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "hugo"
+     },
+     "dialogue": "sbp_hugo_wait"
+    }
+   ]
+  },
+  "s_basil": {
+   "tag": "cbv.q.as_basil",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_post",
+      "is": ""
+     },
+     "dialogue": "sbq_basil_start"
+    },
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "asked"
+     },
+     "dialogue": "sbq_basil_wait"
+    },
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "inn"
+     },
+     "dialogue": "sbq_basil_wait"
+    },
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "chapel"
+     },
+     "dialogue": "sbq_basil_wait"
+    },
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "fish"
+     },
+     "dialogue": "sbq_basil_wait"
+    },
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "done"
+     },
+     "dialogue": "sbq_basil_done"
+    }
+   ]
+  },
+  "s_mordred": {
+   "tag": "cbv.q.as_mordred",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "asked"
+     },
+     "dialogue": "sbq_mordred"
+    }
+   ]
+  },
+  "s_ambrose": {
+   "tag": "cbv.q.as_ambrose",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "inn"
+     },
+     "dialogue": "sbq_ambrose"
+    }
+   ]
+  },
+  "s_gilbert": {
+   "tag": "cbv.q.as_gilbert",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "chapel"
+     },
+     "dialogue": "sbq_gilbert"
+    }
+   ]
+  },
+  "s_percival": {
+   "tag": "cbv.q.as_percival",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_post",
+      "is": "fish"
+     },
+     "dialogue": "sbq_percival"
+    }
+   ]
+  },
+  "s_oldpic": {
+   "tag": "cbv.q.as_oldpic",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "grave"
+     },
+     "dialogue": "sbp_oldpic"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": ""
+     },
+     "dialogue": "sbp_oldpic_idle"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "asked"
+     },
+     "dialogue": "sbp_oldpic_idle"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "note"
+     },
+     "dialogue": "sbp_oldpic_idle"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "hugo"
+     },
+     "dialogue": "sbp_oldpic_idle"
+    },
+    {
+     "when": {
+      "var": "sd_portrait",
+      "is": "done"
+     },
+     "dialogue": "sbp_oldpic_idle"
+    }
+   ]
   }
  },
  "on": {
@@ -1734,6 +1970,452 @@
     "when": {
      "var": "sd_row",
      "is": "tea"
+    }
+   }
+  ],
+  "sbp_ask": [
+   {
+    "do": "set",
+    "key": "sd_portrait",
+    "value": "asked",
+    "when": {
+     "var": "sd_portrait",
+     "is": ""
+    }
+   }
+  ],
+  "sbp_enid": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_portrait",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_portrait",
+    "value": "grave",
+    "when": {
+     "var": "sd_portrait",
+     "is": "asked"
+    }
+   }
+  ],
+  "sbp_note": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_portrait",
+     "is": "grave"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_portrait",
+    "value": "note",
+    "when": {
+     "var": "sd_portrait",
+     "is": "grave"
+    }
+   }
+  ],
+  "sbp_hugo": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_portrait",
+     "is": "note"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_portrait",
+    "value": "hugo",
+    "when": {
+     "var": "sd_portrait",
+     "is": "note"
+    }
+   }
+  ],
+  "sbp_end": [
+   {
+    "do": "money",
+    "amount": 8000,
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   },
+   {
+    "do": "give_random",
+    "pick": 1,
+    "items": [
+     {
+      "item": "cobblemon:ability_capsule",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:exp_candy_l",
+      "count": 2,
+      "weight": 3
+     },
+     {
+      "item": "cobblemon:exp_candy_xl",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:dusk_stone",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:reaper_cloth",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:spell_tag",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:timid_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:adamant_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:modest_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:jolly_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:leftovers",
+      "count": 1,
+      "weight": 1
+     }
+    ],
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   },
+   {
+    "do": "give_random",
+    "pick": 1,
+    "items": [
+     {
+      "item": "cobblemon:ability_capsule",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:exp_candy_l",
+      "count": 2,
+      "weight": 3
+     },
+     {
+      "item": "cobblemon:exp_candy_xl",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:dusk_stone",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:reaper_cloth",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:spell_tag",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:timid_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:adamant_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:modest_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:jolly_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:leftovers",
+      "count": 1,
+      "weight": 1
+     }
+    ],
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   },
+   {
+    "do": "give_random",
+    "pick": 1,
+    "items": [
+     {
+      "item": "cobblemon:ability_capsule",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:exp_candy_l",
+      "count": 2,
+      "weight": 3
+     },
+     {
+      "item": "cobblemon:exp_candy_xl",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:dusk_stone",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:reaper_cloth",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:spell_tag",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:timid_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:adamant_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:modest_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:jolly_mint",
+      "count": 1,
+      "weight": 2
+     },
+     {
+      "item": "cobblemon:leftovers",
+      "count": 1,
+      "weight": 1
+     }
+    ],
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "8,000 코블달러, 화랑 창고의 귀한 물건 3개",
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:portrait",
+    "text": "블랙모어 화랑의 이름 없는 초상화가 첫 가스등지기 에드먼드라는 것을 밝혀 이름표를 달았다.",
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_portrait",
+    "value": "done",
+    "when": {
+     "var": "sd_portrait",
+     "is": "hugo"
+    }
+   }
+  ],
+  "sbq_ask": [
+   {
+    "do": "set",
+    "key": "sd_post",
+    "value": "asked",
+    "when": {
+     "var": "sd_post",
+     "is": ""
+    }
+   }
+  ],
+  "sbq_inn": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_post",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_post",
+    "value": "inn",
+    "when": {
+     "var": "sd_post",
+     "is": "asked"
+    }
+   }
+  ],
+  "sbq_chapel": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_post",
+     "is": "inn"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_post",
+    "value": "chapel",
+    "when": {
+     "var": "sd_post",
+     "is": "inn"
+    }
+   }
+  ],
+  "sbq_fish": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_post",
+     "is": "chapel"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_post",
+    "value": "fish",
+    "when": {
+     "var": "sd_post",
+     "is": "chapel"
+    }
+   }
+  ],
+  "sbq_end": [
+   {
+    "do": "money",
+    "amount": 3000,
+    "when": {
+     "var": "sd_post",
+     "is": "fish"
+    }
+   },
+   {
+    "do": "give",
+    "item": "cobblemon:rare_candy",
+    "count": 2,
+    "when": {
+     "var": "sd_post",
+     "is": "fish"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "3,000 코블달러, 이상한사탕 2개",
+    "when": {
+     "var": "sd_post",
+     "is": "fish"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "side:albia:postman",
+    "text": "안개에 길 잃은 우편배달부 바질 대신 블랙모어에 편지 세 통을 전했다.",
+    "when": {
+     "var": "sd_post",
+     "is": "fish"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "sd_post",
+     "is": "fish"
+    }
+   },
+   {
+    "do": "set",
+    "key": "sd_post",
+    "value": "done",
+    "when": {
+     "var": "sd_post",
+     "is": "fish"
     }
    }
   ]
@@ -3720,6 +4402,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -3871,6 +4580,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -4098,6 +4834,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -4264,6 +5027,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -4415,6 +5205,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -4569,6 +5386,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -4710,6 +5554,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -4851,6 +5722,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -4992,6 +5890,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -5133,6 +6058,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -5274,6 +6226,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -5416,6 +6395,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -5586,6 +6592,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -5737,6 +6770,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -5879,6 +6939,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -6020,6 +7107,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -6193,6 +7307,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -6335,6 +7476,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -6477,6 +7645,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -6618,6 +7813,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -6772,6 +7994,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -6913,6 +8162,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -7055,6 +8331,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -7217,6 +8520,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -7358,6 +8688,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -7511,6 +8868,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -7653,6 +9037,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -7822,6 +9233,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -7972,6 +9410,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -8113,6 +9578,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -8254,6 +9746,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -8427,6 +9946,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -8569,6 +10115,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -8711,6 +10284,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -8852,6 +10452,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -9006,6 +10633,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -9147,6 +10801,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -9289,6 +10970,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -9450,6 +11158,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -9591,6 +11326,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -9760,6 +11522,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -9910,6 +11699,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -10051,6 +11867,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -10192,6 +12035,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -10354,6 +12224,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -10495,6 +12392,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -10664,6 +12588,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -10814,6 +12765,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -10955,6 +12933,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -11096,6 +13101,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -11249,6 +13281,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -11390,6 +13449,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -11531,6 +13617,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -11684,6 +13797,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -11825,6 +13965,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -11966,6 +14133,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -12108,6 +14302,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -12261,6 +14482,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -12402,6 +14650,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -12555,6 +14830,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -12696,6 +14998,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -12865,6 +15194,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -13015,6 +15371,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -13156,6 +15539,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -13297,6 +15707,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -13450,6 +15887,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -13591,6 +16055,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -13733,6 +16224,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -13886,6 +16404,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -14027,6 +16572,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -14169,6 +16741,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -14337,6 +16936,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -14479,6 +17105,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -14621,6 +17274,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -14762,6 +17442,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -14915,6 +17622,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -15056,6 +17790,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -15223,6 +17984,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -15373,6 +18161,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -15514,6 +18329,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -15655,6 +18497,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -15805,6 +18674,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -15947,6 +18843,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -16100,6 +19023,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -16241,6 +19191,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -16419,6 +19396,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -16560,6 +19564,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -16712,6 +19743,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -16865,6 +19923,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -17010,6 +20095,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -17188,6 +20300,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -17329,6 +20468,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -17482,6 +20648,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -17627,6 +20820,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -17780,6 +21000,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -17958,6 +21205,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -18099,6 +21373,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -18251,6 +21552,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -18392,6 +21720,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -18544,6 +21899,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -18696,6 +22078,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -18837,6 +22246,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -18989,6 +22425,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -19174,6 +22637,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -19315,6 +22805,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -19467,6 +22984,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -19619,6 +23163,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -19760,6 +23331,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -19913,6 +23511,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -20090,6 +23715,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -20231,6 +23883,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -20384,6 +24063,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -20537,6 +24243,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -20690,6 +24423,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -20843,6 +24603,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -20996,6 +24783,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -21149,6 +24963,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -21326,6 +25167,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -21467,6 +25335,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -21619,6 +25514,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -21772,6 +25694,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -21925,6 +25874,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -22284,6 +26260,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -22634,6 +26637,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -22811,6 +26841,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -22952,6 +27009,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -23105,6 +27189,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -23257,6 +27368,33 @@
     },
     "dorothy": {
      "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
     }
    },
    "pages": [
@@ -23321,6 +27459,3158 @@
       "q.player.run_command('cbvq sh_row_end');",
       "q.dialogue.close();"
      ]
+    }
+   ]
+  },
+  "sbp_ros_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "rosalind",
+     "lines": [
+      "이 화랑엔 마을 사람들의 옛 초상화가 다 걸려 있어요. 그런데 딱 한 점, 이름표가 없는 그림이 있어요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "rosalind",
+     "lines": [
+      "은빛 머리 신사가 커다란 열쇠 꾸러미를 들고 있는 그림이에요. 누군지 알아봐 줄래요? 묘지기 이니드라면 옛 이름을 다 알 거예요."
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "알아볼게요",
+        "value": "sbp_ask",
+        "action": [
+         "q.player.run_command('cbvq sbp_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "다음에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "rosalind",
+     "lines": [
+      "고마워요. 묘지는 예배당 동쪽이에요. 그림 속 신사는 큰 열쇠 꾸러미를 들고 있었다고 전해 주세요."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbp_ros_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "rosalind",
+     "lines": [
+      "이름표 자리를 비워 두고 기다릴게요. 묘지기 이니드부터 만나 봐요."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbp_enid": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "enid",
+     "lines": [
+      "열쇠 꾸러미를 든 은빛 머리 신사라... 비석에 열쇠가 새겨진 집안이 하나 있어요. 블랙모어 가스등을 처음 켠 집안이죠."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "enid",
+     "lines": [
+      "그 집안이 살던 집이 저택 동쪽의 빈집이에요. 거기 초상화 한 점이 아직 걸려 있다더군요. 뒷면을 살펴봐요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbp_enid');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbp_enid_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "enid",
+     "lines": [
+      "빈집 안쪽 동쪽 벽이에요. 거미줄 조심하고요."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbp_oldpic": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "oldpic",
+     "lines": [
+      "빛바랜 갈색 깃발 그림 뒤에 작은 쪽지가 꽂혀 있다.",
+      "'아버지 에드먼드에게. 첫 가스등을 켠 밤을 기억하며. 화랑의 큰 초상화와 한 쌍.' 이름은 에드먼드다. 가스등 이야기라면 가스등지기에게 물어보자."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbp_note');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbp_oldpic_idle": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "oldpic",
+     "lines": [
+      "빛바랜 갈색 깃발 그림이 걸려 있다. 먼지가 두껍게 쌓였다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbp_hugo": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "lamphugo",
+     "lines": [
+      "에드먼드! 그 이름을 오랜만에 듣는군. 블랙모어에 처음 가스등을 세운 분이야. 내 증조할아버지의 스승이셨지."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "lamphugo",
+     "lines": [
+      "안개에 길 잃은 사람이 없게 하려고 마을 끝까지 등을 세웠대. 그 열쇠 꾸러미는 가스등 열쇠야. 지금 내가 쓰는 것도 그분 열쇠를 본뜬 거고.",
+      "로절린드에게 전해 줘. 이름표엔 '에드먼드, 블랙모어의 첫 가스등지기'라고 써 달라고."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbp_hugo');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbp_hugo_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "lamphugo",
+     "lines": [
+      "로절린드에게 이름을 전해 줘. 나도 해 질 녘에 화랑에 들러 보지."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbp_ros_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "rosalind",
+     "lines": [
+      "에드먼드, 블랙모어의 첫 가스등지기... 그래서 열쇠 꾸러미를 들고 있었군요!",
+      "지금 바로 이름표를 달게요. 백 년 만에 이름을 찾았네요."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "rosalind",
+     "lines": [
+      "화랑 창고에서 오래 묵은 물건 몇 가지를 꺼내 왔어요. 여행에 쓸모가 있을 거예요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbp_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbp_ros_done": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "rosalind",
+     "lines": [
+      "에드먼드 씨 초상화 앞에 꽃이 놓여 있었어요. 가스등지기 휴고 씨일까요?"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbq_basil_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "basil",
+     "lines": [
+      "어이쿠, 사람이구나! 안개 때문에 한 시간째 같은 바위만 맴돌았어.",
+      "블랙모어로 가는 편지가 세 통 있는데, 이 안개에 또 길을 잃을까 봐 겁나."
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "basil",
+     "lines": [
+      "대신 전해 줄 수 있어? 여관, 예배당, 낚시 가게 순서야. 끝나면 우체국장님께 알려 주면 돼."
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "맡겨 줘요",
+        "value": "sbq_ask",
+        "action": [
+         "q.player.run_command('cbvq sbq_ask');",
+         "q.dialogue.set_page('c');"
+        ]
+       },
+       {
+        "text": "다음에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "speaker": "basil",
+     "lines": [
+      "고마워! 먼저 마지막 여관의 모드레드 씨야. 마을 광장 남쪽 큰 목조 건물이야."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbq_basil_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "basil",
+     "lines": [
+      "안개가 걷힐 때까지 여기서 쉬고 있을게. 편지 부탁해!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbq_mordred": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "mordred",
+     "lines": [
+      "편지라고? 이 안개를 뚫고? ...아, 남쪽 황야에 사는 동생이 보냈군. 고마워.",
+      "다음은 예배당이지? 앰브로즈 목사님은 호숫가 북쪽 예배당에 계셔."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbq_inn');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbq_ambrose": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "ambrose",
+     "lines": [
+      "오, 옥스웰 대학에서 온 편지로군요. 종 고치는 부품 이야기일 겁니다.",
+      "마지막은 길버트네 낚시 가게죠? 호숫가 서쪽 끝이에요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbq_chapel');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbq_gilbert": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "gilbert",
+     "lines": [
+      "내 앞으로 편지가? ...주문한 밤낚시 찌가 다음 주에 온다는군. 바질 녀석, 이번엔 안 늦었네.",
+      "우체국장 퍼시벌한테 다 전했다고 말해 줘."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbq_fish');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbq_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "basil",
+     "lines": [
+      "다음 편지도 부탁해!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "sbq_percival": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "percival",
+     "lines": [
+      "세 통 모두 전했다고요? 바질이 또 길을 잃었군요. 대신 수고해 줘서 고마워요.",
+      "우체국에서 드리는 작은 감사 표시예요. 바질한테는 제가 나침반을 하나 사 줘야겠네요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq sbq_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "sbq_basil_done": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "grace": {
+     "name": "그레이스 박사"
+    },
+    "finn": {
+     "name": "핀"
+    },
+    "arthur": {
+     "name": "아서 기관사"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    },
+    "grunt": {
+     "name": "블랙우드 상회 직원"
+    },
+    "fan": {
+     "name": "운하 뱃사공"
+    },
+    "sailor": {
+     "name": "수상한 선원"
+    },
+    "joe": {
+     "name": "늙은 어부 조"
+    },
+    "hugh": {
+     "name": "공장 노동자 휴"
+    },
+    "bram": {
+     "name": "시계공 브램"
+    },
+    "hugo": {
+     "name": "상회 사무장 휴고"
+    },
+    "arabella": {
+     "name": "둥근 도서관 사서 아서벨"
+    },
+    "theo": {
+     "name": "학자 시어도어"
+    },
+    "edwin": {
+     "name": "에드윈 교수"
+    },
+    "silas": {
+     "name": "수도원 터의 화가 실라스"
+    },
+    "mort": {
+     "name": "상회 간부 모티머"
+    },
+    "evelyn": {
+     "name": "에블린"
+    },
+    "ivy": {
+     "name": "양봉가 할머니 아이비"
+    },
+    "margaret": {
+     "name": "찻집 주인 마거릿"
+    },
+    "walter": {
+     "name": "옛 역장 월터"
+    },
+    "miller": {
+     "name": "방앗간 주인"
+    },
+    "boat": {
+     "name": "운하 뱃사공"
+    },
+    "market": {
+     "name": "시장 상인"
+    },
+    "maud": {
+     "name": "갈매기 여관 주인 모드"
+    },
+    "edna": {
+     "name": "항구 관리인 에드나"
+    },
+    "lamp": {
+     "name": "등대 꼭대기 등실"
+    },
+    "pippa": {
+     "name": "갈모매를 쫓는 아이 피파"
+    },
+    "bench": {
+     "name": "곶 위의 벤치"
+    },
+    "olly": {
+     "name": "수습 시계공 올리"
+    },
+    "cstation": {
+     "name": "코퍼게이트역 역무원"
+    },
+    "henry": {
+     "name": "학예사 헨리"
+    },
+    "clara": {
+     "name": "지배인 클라라"
+    },
+    "bess": {
+     "name": "톱니 찻집 주인 베스"
+    },
+    "ned": {
+     "name": "용광로 펍 주인 네드"
+    },
+    "tip": {
+     "name": "굴뚝 청소부 아이 팁"
+    },
+    "rosie": {
+     "name": "빵집 주인 로지"
+    },
+    "percy": {
+     "name": "기관차 정비사 퍼시"
+    },
+    "quentin": {
+     "name": "퀴즈 진행자 퀜틴"
+    },
+    "bertie": {
+     "name": "조정부 코치 버티"
+    },
+    "wallace": {
+     "name": "수문지기 월리스"
+    },
+    "dorothy": {
+     "name": "찻집 주인 도로시"
+    },
+    "rosalind": {
+     "name": "화랑 관리인 로절린드"
+    },
+    "enid": {
+     "name": "묘지기 이니드"
+    },
+    "oldpic": {
+     "name": "빈집의 초상화"
+    },
+    "lamphugo": {
+     "name": "가스등지기 휴고"
+    },
+    "basil": {
+     "name": "안개 속 우편배달부 바질"
+    },
+    "mordred": {
+     "name": "마지막 여관 주인 모드레드"
+    },
+    "ambrose": {
+     "name": "호숫가 예배당 목사 앰브로즈"
+    },
+    "gilbert": {
+     "name": "낚시 가게 주인 길버트"
+    },
+    "percival": {
+     "name": "우체국장 퍼시벌"
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "basil",
+     "lines": [
+      "퍼시벌 국장님이 나침반을 사 주셨어! 이제 안개 따위 무섭지 않... 어, 여기가 어디지?"
+     ],
+     "input": "q.dialogue.close();"
     }
    ]
   }
@@ -23857,6 +31147,158 @@
        1257.5,
        73,
        1147.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "portrait",
+   "name": "초상화 주인 찾기",
+   "need_badges": 4,
+   "var": "sd_portrait",
+   "done": "done",
+   "desc": [
+    "블랙모어 화랑에 이름표 없는",
+    "초상화가 한 점 걸려 있어요."
+   ],
+   "done_text": [
+    "이름 없는 초상화의 주인이",
+    "첫 가스등지기 에드먼드임을 밝혔다."
+   ],
+   "start": {
+    "goal": "블랙모어 초상화 화랑의 관리인 로절린드에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      1145.5,
+      81,
+      568.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "예배당 동쪽 묘지의 묘지기 이니드에게 물어보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1116.5,
+       81,
+       530.5
+      ]
+     }
+    },
+    {
+     "is": "grave",
+     "goal": "저택 동쪽 빈집 안쪽 벽의 그림을 살펴보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1145.5,
+       82,
+       530.5
+      ]
+     }
+    },
+    {
+     "is": "note",
+     "goal": "광장 남쪽의 가스등지기 휴고에게 에드먼드에 대해 물어보자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1098.5,
+       81,
+       585.5
+      ]
+     }
+    },
+    {
+     "is": "hugo",
+     "goal": "화랑의 로절린드에게 이름을 전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1145.5,
+       81,
+       568.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "postman",
+   "name": "안개 속 우편배달부",
+   "need_badges": 4,
+   "var": "sd_post",
+   "done": "done",
+   "desc": [
+    "대황야 북부에서 우편배달부 바질이",
+    "안개에 길을 잃었어요."
+   ],
+   "done_text": [
+    "바질 대신 블랙모어에",
+    "편지 세 통을 전했다."
+   ],
+   "start": {
+    "goal": "블랙모어 남쪽 황야 길의 우편배달부 바질에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:albia",
+     "pos": [
+      1106.5,
+      82,
+      676.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "마지막 여관 주인 모드레드에게 첫 편지를 전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1094.5,
+       81,
+       572.5
+      ]
+     }
+    },
+    {
+     "is": "inn",
+     "goal": "호숫가 예배당의 앰브로즈 목사에게 편지를 전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1101.5,
+       81,
+       527.5
+      ]
+     }
+    },
+    {
+     "is": "chapel",
+     "goal": "호숫가 낚시 가게 길버트에게 편지를 전하자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1068.5,
+       81,
+       622.5
+      ]
+     }
+    },
+    {
+     "is": "fish",
+     "goal": "우체국장 퍼시벌에게 다 전했다고 알리자",
+     "at": {
+      "dim": "cbv:albia",
+      "pos": [
+       1111.5,
+       81,
+       572.5
       ]
      }
     }

@@ -1,0 +1,421 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 줄들을 더해요 (한울 줄은 그대로)",
+ "trainers": [
+  {
+   "id": "youngster_ben_0065",
+   "route": "1",
+   "name": "반바지 꼬마 올리버",
+   "dim": "cbv:albia",
+   "pos": [
+    908.5,
+    76,
+    1307.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "양떼 언덕에서 제일 센 건 나야! 승부!",
+   "win": "으앙, 양들이 보고 있었는데...",
+   "lose": "내가 이겼다! 센터에서 쉬고 와."
+  },
+  {
+   "id": "lass_ali_007b",
+   "route": "1",
+   "name": "아가씨 에밀리",
+   "dim": "cbv:albia",
+   "pos": [
+    872.5,
+    78,
+    1289.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "돌담 너머에서 지켜봤어. 나랑 한 판 해!",
+   "win": "털이 복슬복슬한데도 졌네.",
+   "lose": "후후, 내 양이 더 복슬복슬했지?"
+  },
+  {
+   "id": "bug_catcher_01ee",
+   "route": "1",
+   "name": "곤충채집 소년 해리",
+   "dim": "cbv:albia",
+   "pos": [
+    834.5,
+    78,
+    1272.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "풀숲에서 잡은 벌레 포켓몬 보여 줄게!",
+   "win": "다음엔 더 큰 벌레를 잡을 거야!",
+   "lose": "벌레 포켓몬 최고!"
+  },
+  {
+   "id": "picnicker_alicia_009a",
+   "route": "1",
+   "name": "피크닉 소녀 루시",
+   "dim": "cbv:albia",
+   "pos": [
+    807.5,
+    75,
+    1253.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "소풍 도시락 먹기 전에 한 판!",
+   "win": "졌다! 샌드위치 하나 먹고 가.",
+   "lose": "이겼다! 이제 샌드위치 먹어야지."
+  },
+  {
+   "id": "fisherman_andrew_00e9",
+   "route": "2",
+   "name": "낚시꾼 잭",
+   "dim": "cbv:albia",
+   "pos": [
+    571.5,
+    77,
+    1259.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "운하 둑에서 낚은 녀석들이야. 한번 붙어 볼까?",
+   "win": "오늘은 입질이 안 좋구먼.",
+   "lose": "월척이다! 아니, 승리다!"
+  },
+  {
+   "id": "bird_keeper_audrey_0493",
+   "route": "2",
+   "name": "버드키퍼 엘라",
+   "dim": "cbv:albia",
+   "pos": [
+    505.5,
+    76,
+    1293.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "바닷바람이 좋은 날엔 새들이 신나지!",
+   "win": "바람이 반대로 불었어...",
+   "lose": "바람을 탄 건 내 새들이었지!"
+  },
+  {
+   "id": "camper_anthony_0304",
+   "route": "2",
+   "name": "캠퍼 조지",
+   "dim": "cbv:albia",
+   "pos": [
+    437.5,
+    76,
+    1324.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "갈대밭에서 야영 중이야. 심심하던 참이었어!",
+   "win": "텐트로 돌아가서 다시 연습해야겠다.",
+   "lose": "캠프파이어처럼 뜨거운 승부였어!"
+  },
+  {
+   "id": "sailor_huey_008a",
+   "route": "2",
+   "name": "선원 해미시",
+   "dim": "cbv:albia",
+   "pos": [
+    376.5,
+    76,
+    1352.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "솔트클리프로 가는 길이냐? 바다 사나이를 이겨야 지나가지!",
+   "win": "허, 바다보다 센 녀석이로군.",
+   "lose": "파도는 내 편이야!"
+  },
+  {
+   "id": "hiker_alan_00b9",
+   "route": "3",
+   "name": "등산가 오웬",
+   "dim": "cbv:albia",
+   "pos": [
+    374.5,
+    76,
+    1259.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "철길 계곡 바위는 내가 다 알지!",
+   "win": "바위처럼 단단했는데...",
+   "lose": "산 사나이의 힘이다!"
+  },
+  {
+   "id": "worker_braden_0460",
+   "route": "3",
+   "name": "철도 보선원 아치",
+   "dim": "cbv:albia",
+   "pos": [
+    451.5,
+    79,
+    1164.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "선로 점검 중이다. 지나가려면 실력을 보여!",
+   "win": "선로처럼 곧게 졌군.",
+   "lose": "기적 소리처럼 시원한 승리야!"
+  },
+  {
+   "id": "biker_0212",
+   "route": "3",
+   "name": "폭주족 리스",
+   "dim": "cbv:albia",
+   "pos": [
+    558.5,
+    76,
+    1100.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "철교 아래는 우리 구역이야!",
+   "win": "쳇, 오늘은 그냥 보내 준다.",
+   "lose": "부릉부릉! 내가 이겼다!"
+  },
+  {
+   "id": "lass_andrea_0081",
+   "route": "3",
+   "name": "아가씨 플로렌스",
+   "dim": "cbv:albia",
+   "pos": [
+    662.5,
+    76,
+    1033.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "코퍼게이트에 가요? 저도 거기 살아요. 그 전에 한 판!",
+   "win": "도시 애들은 이런 데서 지는구나.",
+   "lose": "코퍼게이트 사람은 강철처럼 강하죠."
+  },
+  {
+   "id": "pokemon_ranger_allison_0548",
+   "route": "moor",
+   "name": "레인저 브리짓",
+   "dim": "cbv:albia",
+   "pos": [
+    868.5,
+    85,
+    876.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "황야는 안개가 짙어. 길 잃지 않게 실력부터 볼게!",
+   "win": "황야를 걸을 자격이 있구나.",
+   "lose": "황야는 아직 위험해. 돌아가서 쉬어!"
+  },
+  {
+   "id": "hiker_allen_00be",
+   "route": "moor",
+   "name": "등산가 이언",
+   "dim": "cbv:albia",
+   "pos": [
+    1143.5,
+    84,
+    903.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "선돌 고리까지 갔다 오는 길이야. 몸 좀 풀어 볼까!",
+   "win": "하하, 다리가 풀렸네.",
+   "lose": "황야 바람보다 내가 셌지!"
+  },
+  {
+   "id": "psychic_abigail_0345",
+   "route": "moor",
+   "name": "초능력자 모건",
+   "dim": "cbv:albia",
+   "pos": [
+    956.5,
+    81,
+    949.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "안개 속에서 너를 기다리고 있었어...",
+   "win": "예언이 빗나갔군...",
+   "lose": "내 예언대로야."
+  },
+  {
+   "id": "school_kid_brunore_001e",
+   "route": "4",
+   "name": "학생 에드워드",
+   "dim": "cbv:albia",
+   "pos": [
+    769.5,
+    80,
+    1006.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "옥스웰 대학 입학 시험보다 이게 더 쉽지!",
+   "win": "시험보다 어렵네...",
+   "lose": "만점이다!"
+  },
+  {
+   "id": "swimmer_adrian_035e",
+   "route": "4",
+   "name": "수영 선수 그레이스",
+   "dim": "cbv:albia",
+   "pos": [
+    884.5,
+    82,
+    1045.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "수문 계단 물살에서 훈련 중이야!",
+   "win": "물이 차가워서 그랬어!",
+   "lose": "물살은 내 편이었지!"
+  },
+  {
+   "id": "gentleman_jeremy_032d",
+   "route": "4",
+   "name": "신사 윈스턴",
+   "dim": "cbv:albia",
+   "pos": [
+    1007.5,
+    79,
+    1075.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "오후의 산책엔 품격 있는 승부가 제격이지.",
+   "win": "훌륭하군, 젊은이.",
+   "lose": "품격의 차이일세."
+  },
+  {
+   "id": "ace_trainer_abel_04a5",
+   "route": "4",
+   "name": "엘리트 트레이너 아멜리아",
+   "dim": "cbv:albia",
+   "pos": [
+    1127.5,
+    76,
+    1089.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "옥스웰 경기장에 도전할 거라면, 나부터 넘어서!",
+   "win": "좋아, 너라면 교수님과도 겨룰 만해.",
+   "lose": "아직 교수님 앞에 서긴 일러."
+  },
+  {
+   "id": "hiker_daryl_0248",
+   "route": "5",
+   "name": "등산가 그레고리",
+   "dim": "cbv:albia",
+   "pos": [
+    1302.5,
+    78,
+    957.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "고갯마루까지 단숨에 올라왔지! 몸 풀기 한 판 어때?",
+   "win": "숨이 차서 그래, 숨이...",
+   "lose": "산 사나이는 안개도 안 무서워!"
+  },
+  {
+   "id": "pokemon_ranger_allison_0549",
+   "route": "5",
+   "name": "레인저 헤일리",
+   "dim": "cbv:albia",
+   "pos": [
+    1294.5,
+    85,
+    904.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "안개 고갯길은 미끄러워. 실력부터 확인할게!",
+   "win": "좋아, 이 정도면 황야도 문제없겠어.",
+   "lose": "조금 더 단련하고 넘어가!"
+  },
+  {
+   "id": "psychic_abigail_050b",
+   "route": "5",
+   "name": "초능력자 셀린",
+   "dim": "cbv:albia",
+   "pos": [
+    1281.5,
+    84,
+    848.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "안개 속에서 네 발소리가 들렸어...",
+   "win": "앞날이 흐릿하게 보였는데...",
+   "lose": "내 예감이 맞았네."
+  },
+  {
+   "id": "ace_trainer_alexa_0194",
+   "route": "5",
+   "name": "엘리트 트레이너 로완",
+   "dim": "cbv:albia",
+   "pos": [
+    1260.5,
+    88,
+    796.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "블랙모어 저택에 도전하려고? 그럼 나를 먼저 넘어 봐!",
+   "win": "좋아, 에블린 님 앞에서도 그렇게 싸워.",
+   "lose": "저택의 초상화들이 비웃겠어."
+  },
+  {
+   "id": "hiker_dudley_00bd",
+   "route": "moor_n",
+   "name": "등산가 맬컴",
+   "dim": "cbv:albia",
+   "pos": [
+    1206.5,
+    86,
+    744.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "북부 황야는 바위투성이야. 다리 힘 좀 보자!",
+   "win": "하하, 내 다리가 먼저 풀렸네.",
+   "lose": "황야 바위보다 내가 단단했지!"
+  },
+  {
+   "id": "psychic_abigail_050c",
+   "route": "moor_n",
+   "name": "초능력자 아그네스",
+   "dim": "cbv:albia",
+   "pos": [
+    1151.5,
+    93,
+    713.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "수도원 종소리가 들려... 너도 들리니?",
+   "win": "종소리가 멈췄어...",
+   "lose": "종이 울렸어. 내가 이겼다는 뜻이야."
+  },
+  {
+   "id": "pokemon_ranger_allison_054a",
+   "route": "moor_n",
+   "name": "레인저 퍼거스",
+   "dim": "cbv:albia",
+   "pos": [
+    1106.5,
+    82,
+    670.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "울타리 때문에 양들이 길을 잃고 있어. 기분이 안 좋은데, 한 판 하자!",
+   "win": "속이 좀 풀렸어. 고마워.",
+   "lose": "울타리보다 내가 더 단단하지!"
+  }
+ ]
+}
