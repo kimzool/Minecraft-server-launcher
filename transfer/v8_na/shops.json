@@ -1,0 +1,170 @@
+{
+ "_설명": "통합 상점(/시장, 태그 cbv.market 이 붙은 NPC). hub.slots: 첫 화면의 칸. type 은 sell(농작물 팔기) / prices(시세 보기) / gacha(캡슐 뽑기) / shop(shops 의 가게) / soon(준비 중). shops: 가게 한 묶음. enabled 켜기·끄기, name, icon, color, currency(won=돈, shard=빛조각, 그 밖에는 점수판 이름), currency_name(점수판일 때 보이는 이름), need_badges 필요한 배지 수, daily_limit 가게 전체 하루 구매 횟수(0=없음), items: item, count, price, components, label, daily_limit(품목 하루 구매 횟수), effect(쓰면 고른 포켓몬이 바뀌는 물건의 효과 이름. 모드에 효과가 만들어지기 전에는 준비 중으로만 보여요). 돈으로 파는 물건은 되팔아 이득이 나지 않게 값이 자동으로 정가의 1.5배보다 높아져요. 고친 뒤 /cbvcore reload.",
+ "hub": {
+  "title": "통합 상점",
+  "rows": 3,
+  "slots": [
+   {
+    "slot": 10,
+    "type": "sell",
+    "icon": "minecraft:wheat",
+    "name": "농작물 팔기",
+    "color": "green",
+    "lore": [
+     "기른 농작물을 언제나 돈으로 팔아요"
+    ]
+   },
+   {
+    "slot": 11,
+    "type": "prices",
+    "icon": "minecraft:clock",
+    "name": "시세 보기",
+    "color": "gold",
+    "lore": [
+     "정각마다 바뀌어요"
+    ]
+   },
+   {
+    "slot": 13,
+    "type": "shop",
+    "shop": "seeds"
+   },
+   {
+    "slot": 15,
+    "type": "gacha",
+    "icon": "minecraft:ender_eye",
+    "name": "캡슐 뽑기",
+    "color": "light_purple",
+    "lore": [
+     "빛조각으로 메가·Z·다이맥스·테라 물건을 뽑아요"
+    ]
+   },
+   {
+    "slot": 16,
+    "type": "soon",
+    "icon": "minecraft:gray_dye",
+    "name": "준비 중",
+    "color": "gray",
+    "lore": [
+     "새 가게가 들어올 자리예요"
+    ]
+   }
+  ]
+ },
+ "shops": {
+  "seeds": {
+   "enabled": true,
+   "name": "씨앗·묘목 가게",
+   "icon": "minecraft:oak_sapling",
+   "color": "aqua",
+   "lore": [
+    "돈으로 씨앗과 묘목을 사요"
+   ],
+   "currency": "won",
+   "need_badges": 0,
+   "daily_limit": 0,
+   "items": [
+    {
+     "item": "minecraft:wheat_seeds",
+     "count": 16,
+     "price": 150
+    },
+    {
+     "item": "minecraft:carrot",
+     "count": 8,
+     "price": 400
+    },
+    {
+     "item": "minecraft:potato",
+     "count": 8,
+     "price": 750
+    },
+    {
+     "item": "minecraft:beetroot_seeds",
+     "count": 16,
+     "price": 200
+    },
+    {
+     "item": "minecraft:pumpkin_seeds",
+     "count": 4,
+     "price": 400
+    },
+    {
+     "item": "minecraft:melon_seeds",
+     "count": 4,
+     "price": 400
+    },
+    {
+     "item": "minecraft:sugar_cane",
+     "count": 4,
+     "price": 200
+    },
+    {
+     "item": "minecraft:cocoa_beans",
+     "count": 4,
+     "price": 300
+    },
+    {
+     "item": "minecraft:sweet_berries",
+     "count": 4,
+     "price": 150
+    },
+    {
+     "item": "minecraft:bone_meal",
+     "count": 16,
+     "price": 300
+    },
+    {
+     "item": "cobblemon:oran_berry",
+     "count": 2,
+     "price": 600
+    },
+    {
+     "item": "cobblemon:pecha_berry",
+     "count": 2,
+     "price": 600
+    },
+    {
+     "item": "cobblemon:red_apricorn_seed",
+     "count": 1,
+     "price": 800
+    },
+    {
+     "item": "cobblemon:blue_apricorn_seed",
+     "count": 1,
+     "price": 800
+    },
+    {
+     "item": "cobblemon:medicinal_leek",
+     "count": 2,
+     "price": 1200
+    },
+    {
+     "item": "cobblemon:vivichoke_seeds",
+     "count": 2,
+     "price": 1200
+    },
+    {
+     "item": "minecraft:oak_sapling",
+     "count": 2,
+     "price": 200
+    },
+    {
+     "item": "minecraft:cherry_sapling",
+     "count": 1,
+     "price": 500
+    },
+    {
+     "item": "minecraft:flower_pot",
+     "count": 4,
+     "price": 200
+    },
+    {
+     "item": "minecraft:lantern",
+     "count": 4,
+     "price": 400
+    }
+   ]
+  }
+ }
+}
