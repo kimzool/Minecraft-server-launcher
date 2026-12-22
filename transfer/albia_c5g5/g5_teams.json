@@ -1,0 +1,233 @@
+{
+ "channeler_tasha_01d0": [
+  {
+   "species": "misdreavus",
+   "level": 30,
+   "nature": "hardy",
+   "ability": "levitate",
+   "moveset": [
+    "confuseray",
+    "meanlook",
+    "hex",
+    "psybeam"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "gastly",
+   "level": 31,
+   "nature": "hardy",
+   "ability": "levitate",
+   "moveset": [
+    "spite",
+    "curse",
+    "hex",
+    "nightshade"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "ruin_maniac_gerald_0434": [
+  {
+   "species": "sinistea",
+   "level": 31,
+   "nature": "hardy",
+   "ability": "weakarmor",
+   "moveset": [
+    "aromaticmist",
+    "megadrain",
+    "suckerpunch",
+    "sweetscent"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "shuppet",
+   "level": 31,
+   "nature": "hardy",
+   "ability": "insomnia",
+   "moveset": [
+    "feintattack",
+    "hex",
+    "curse",
+    "shadowball"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "duskull",
+   "level": 32,
+   "nature": "hardy",
+   "ability": "levitate",
+   "moveset": [
+    "payback",
+    "willowisp",
+    "meanlook",
+    "hex"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "channeler_stacy_01cf": [
+  {
+   "species": "litwick",
+   "level": 32,
+   "nature": "hardy",
+   "ability": "flashfire",
+   "moveset": [
+    "flameburst",
+    "firespin",
+    "nightshade",
+    "curse"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "phantump",
+   "level": 32,
+   "nature": "hardy",
+   "ability": "naturalcure",
+   "moveset": [
+    "hex",
+    "growth",
+    "hornleech",
+    "curse"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "haunter",
+   "level": 33,
+   "nature": "hardy",
+   "ability": "levitate",
+   "moveset": [
+    "spite",
+    "curse",
+    "hex",
+    "nightshade"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "madame_reina_0525": [
+  {
+   "species": "dusclops",
+   "level": 33,
+   "nature": "impish",
+   "ability": "pressure",
+   "moveset": [
+    "payback",
+    "willowisp",
+    "meanlook",
+    "hex"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   }
+  },
+  {
+   "species": "mimikyu",
+   "level": 34,
+   "nature": "jolly",
+   "ability": "disguise",
+   "moveset": [
+    "doubleteam",
+    "babydolleyes",
+    "mimic",
+    "honeclaws"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   }
+  },
+  {
+   "species": "mismagius",
+   "level": 35,
+   "nature": "timid",
+   "ability": "levitate",
+   "moveset": [
+    "phantomforce",
+    "meanlook",
+    "perishsong",
+    "confusion"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   },
+   "heldItem": [
+    "cobblemon:sitrus_berry"
+   ]
+  }
+ ]
+}
