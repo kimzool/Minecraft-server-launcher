@@ -2,7 +2,7 @@
  "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 4줄을 더해요 (올리바 3줄 포함 다른 줄은 그대로).",
  "trainers": [
   {
-   "id": "picnicker_alicia_0280",
+   "id": "picnicker_alicia_0281",
    "route": "aegea_r2",
    "name": "피크닉 소녀 아이린",
    "dim": "cbv:aegea",
@@ -18,7 +18,7 @@
    "lose": "이겼다! 이제 도시락 먹어야지."
   },
   {
-   "id": "worker_brendon_0461",
+   "id": "worker_jackson_039a",
    "route": "aegea_r2",
    "name": "포도밭 일꾼 디오",
    "dim": "cbv:aegea",
