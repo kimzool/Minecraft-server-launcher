@@ -1,0 +1,785 @@
+{
+ "_설명": "에게아 이야기 (cbvcore 퀘스트, quest.aegea.json). 지금은 메인 이야기 없이 중요 퀘스트 「테라스탈 오브」만 있어요. 인물·결정 자리는 개체 태그(cbv.q.ek_*)로 알아보고, 태그는 cbv_aegea_story 데이터팩이 10초마다 붙여요.",
+ "enabled": true,
+ "region": "aegea",
+ "dims": [
+  "cbv:aegea"
+ ],
+ "badge_objective": "cbv.ebadges",
+ "menu_slot": 31,
+ "bar": {
+  "enabled": true,
+  "interval": 40,
+  "near": 30
+ },
+ "banner": false,
+ "texts": {
+  "chapter_done": "이야기가 계속 이어져요",
+  "not_started": "에게아의 이야기는 아직 준비 중이에요",
+  "no_more": "에게아의 이야기는 여기까지예요. 다음 이야기를 기다려 주세요"
+ },
+ "npcs": {
+  "k_marios": {
+   "tag": "cbv.q.ek_marios",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": ""
+     },
+     "dialogue": "kter_mar_start"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "asked"
+     },
+     "dialogue": "kter_mar_wait"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c1"
+     },
+     "dialogue": "kter_mar_wait"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c2"
+     },
+     "dialogue": "kter_mar_wait"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c3"
+     },
+     "dialogue": "kter_mar_end"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "done"
+     },
+     "dialogue": "kter_mar_done"
+    }
+   ]
+  },
+  "k_cry1": {
+   "tag": "cbv.q.ek_cry1",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": ""
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "asked"
+     },
+     "dialogue": "kter_cry1"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c1"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c2"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c3"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "done"
+     },
+     "dialogue": "kter_cry_idle"
+    }
+   ]
+  },
+  "k_cry2": {
+   "tag": "cbv.q.ek_cry2",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": ""
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "asked"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c1"
+     },
+     "dialogue": "kter_cry2"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c2"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c3"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "done"
+     },
+     "dialogue": "kter_cry_idle"
+    }
+   ]
+  },
+  "k_cry3": {
+   "tag": "cbv.q.ek_cry3",
+   "idle": "",
+   "rules": [
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": ""
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "asked"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c1"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c2"
+     },
+     "dialogue": "kter_cry3"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "c3"
+     },
+     "dialogue": "kter_cry_idle"
+    },
+    {
+     "when": {
+      "var": "kq_tera",
+      "is": "done"
+     },
+     "dialogue": "kter_cry_idle"
+    }
+   ]
+  }
+ },
+ "on": {
+  "kter_ask": [
+   {
+    "do": "set",
+    "key": "kq_tera",
+    "value": "asked",
+    "when": {
+     "var": "kq_tera",
+     "is": ""
+    }
+   }
+  ],
+  "kter_c1": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "kq_tera",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "set",
+    "key": "kq_tera",
+    "value": "c1",
+    "when": {
+     "var": "kq_tera",
+     "is": "asked"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.chime",
+    "volume": 1.0,
+    "pitch": 1.2,
+    "when": {
+     "var": "kq_tera",
+     "is": "c1"
+    }
+   }
+  ],
+  "kter_c2": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "kq_tera",
+     "is": "c1"
+    }
+   },
+   {
+    "do": "set",
+    "key": "kq_tera",
+    "value": "c2",
+    "when": {
+     "var": "kq_tera",
+     "is": "c1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.chime",
+    "volume": 1.0,
+    "pitch": 1.2,
+    "when": {
+     "var": "kq_tera",
+     "is": "c2"
+    }
+   }
+  ],
+  "kter_c3": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.note_block.chime",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "when": {
+     "var": "kq_tera",
+     "is": "c2"
+    }
+   },
+   {
+    "do": "set",
+    "key": "kq_tera",
+    "value": "c3",
+    "when": {
+     "var": "kq_tera",
+     "is": "c2"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.chime",
+    "volume": 1.0,
+    "pitch": 1.2,
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   }
+  ],
+  "kter_end": [
+   {
+    "do": "money",
+    "amount": 3000,
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   },
+   {
+    "do": "title",
+    "title": "테라스탈 오브",
+    "subtitle": "액세서리 칸에 끼워 두세요",
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   },
+   {
+    "do": "give",
+    "item": "mega_showdown:tera_orb",
+    "count": 1,
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   },
+   {
+    "do": "reward",
+    "text": "테라스탈 오브, 3,000 코블달러",
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "key:aegea:tera",
+    "text": "페트라 박물관의 마리오스와 세 곳의 유적에서 테라 결정 조각을 모아, 아테나 관장에게서 테라스탈 오브를 받았다. 액세서리 칸에 끼워야 쓸 수 있다.",
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:entity.player.levelup",
+    "volume": 0.7,
+    "pitch": 1.2,
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   },
+   {
+    "do": "set",
+    "key": "kq_tera",
+    "value": "done",
+    "when": {
+     "var": "kq_tera",
+     "is": "c3"
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "dialogues": {
+  "kter_mar_start": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "marios",
+     "lines": [
+      "아, 체육관 배지를 단 트레이너네! 혹시 다프니 관장의 포켓몬이 배틀 중에 보석처럼 빛났다는 얘기 들었어?"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "marios",
+     "lines": [
+      "성채 북쪽 절벽에서 주운 이 둥근 돌 조각, 관장님은 화석이 아니라고 하셨지. 맞아. 이건 옛 에게아 사람들이 '빛의 결정'이라 부른 테라 결정이야."
+     ],
+     "input": "q.dialogue.set_page('c');"
+    },
+    {
+     "id": "c",
+     "speaker": "marios",
+     "lines": [
+      "비문에 따르면 결정은 신전과 극장, 바다를 내려다보는 곳에 하나씩 묻혔대. 세 조각을 모으면 관장님이 테라스탈 오브로 다듬어 주실 수 있어. 찾아 줄래?"
+     ],
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "찾아 올게요",
+        "value": "kter_ask",
+        "action": [
+         "q.player.run_command('cbvq kter_ask');",
+         "q.dialogue.set_page('d');"
+        ]
+       },
+       {
+        "text": "다음에요",
+        "value": "x",
+        "action": [
+         "q.dialogue.close();"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "d",
+     "speaker": "marios",
+     "lines": [
+      "고마워! 먼저 성채 꼭대기, 아크로폴리스 신전 앞 사진 명소부터 살펴봐. 결정은 햇빛을 받으면 무지갯빛으로 반짝여."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "kter_mar_wait": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "marios",
+     "lines": [
+      "아크로폴리스 신전 앞, 원형 극장 무대, 3번 도로 바다 전망 절벽. 사진 명소 표식 위를 잘 살펴봐. 순서대로 찾으면 다음 조각이 어디서 빛나는지 보일 거야."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "kter_mar_end": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "marios",
+     "lines": [
+      "세 조각 다 모았구나! 관장님, 이것 좀 보세요!"
+     ],
+     "input": "q.dialogue.set_page('b');"
+    },
+    {
+     "id": "b",
+     "speaker": "athena",
+     "lines": [
+      "(박물관장 아테나가 조각 세 개를 맞대자, 무지갯빛이 하나로 모여 둥근 구슬이 된다.)",
+      "테라스탈 오브예요. 포켓몬이 지닌 빛을 한 번, 보석처럼 꺼내 줄 거예요."
+     ],
+     "input": "q.dialogue.set_page('c');"
+    },
+    {
+     "id": "c",
+     "speaker": "athena",
+     "lines": [
+      "오브는 꼭 액세서리 칸에 끼워 두세요. 손에 들거나 가방에만 넣어 두면 힘이 깨어나지 않아요.",
+      "배틀에서 한 번 쓰면 빛이 사그라들고, 포켓몬센터에서 회복하면 다시 차올라요."
+     ],
+     "input": [
+      "q.player.run_command('cbvq kter_end');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "kter_mar_done": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "marios",
+     "lines": [
+      "테라스탈 오브는 액세서리 칸에 잘 끼워 뒀지? 다음 체육관 관장들도 테라스탈을 쓸 테니 준비 단단히 해!"
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "kter_cry_idle": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "crystal",
+     "lines": [
+      "사진 명소 표식이다. 지금은 특별한 것이 보이지 않는다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "kter_cry1": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "crystal",
+     "lines": [
+      "'아크로폴리스 신전 앞' 표식 옆 돌 틈에서 무지갯빛으로 반짝이는 결정 조각을 주웠다. (결정 조각 1/3)",
+      "다음 조각은 '원형 극장 무대' 쪽에서 반짝이는 것 같다."
+     ],
+     "input": [
+      "q.player.run_command('cbvq kter_c1');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "kter_cry2": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "crystal",
+     "lines": [
+      "'원형 극장 무대' 표식 옆 돌 틈에서 무지갯빛으로 반짝이는 결정 조각을 주웠다. (결정 조각 2/3)",
+      "다음 조각은 '3번 도로 바다 전망 절벽' 쪽에서 반짝이는 것 같다."
+     ],
+     "input": [
+      "q.player.run_command('cbvq kter_c2');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  },
+  "kter_cry3": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "marios": {
+     "name": "발굴 조수 마리오스"
+    },
+    "athena": {
+     "name": "박물관장 아테나"
+    },
+    "crystal": {
+     "name": "빛나는 결정 조각"
+    },
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "a",
+     "speaker": "crystal",
+     "lines": [
+      "'3번 도로 바다 전망 절벽' 표식 옆 돌 틈에서 무지갯빛으로 반짝이는 결정 조각을 주웠다. (결정 조각 3/3)",
+      "세 조각이 모였다. 페트라 박물관의 마리오스에게 돌아가자."
+     ],
+     "input": [
+      "q.player.run_command('cbvq kter_c3');",
+      "q.dialogue.close();"
+     ]
+    }
+   ]
+  }
+ },
+ "sides": [
+  {
+   "id": "tera",
+   "name": "테라스탈 오브",
+   "need_badges": 1,
+   "var": "kq_tera",
+   "done": "done",
+   "desc": [
+    "페트라 박물관의 마리오스가 테라 결정",
+    "세 조각으로 테라스탈 오브를 만든대요."
+   ],
+   "done_text": [
+    "테라 결정 세 조각을 모아",
+    "테라스탈 오브를 받았다."
+   ],
+   "start": {
+    "goal": "페트라 고고학 박물관의 발굴 조수 마리오스에게 말을 걸어 보자",
+    "at": {
+     "dim": "cbv:aegea",
+     "pos": [
+      723.5,
+      91,
+      1234.5
+     ]
+    }
+   },
+   "stages": [
+    {
+     "is": "asked",
+     "goal": "아크로폴리스 신전 앞 사진 명소에서 테라 결정 조각을 찾자",
+     "at": {
+      "dim": "cbv:aegea",
+      "pos": [
+       774.5,
+       94,
+       1189.5
+      ]
+     }
+    },
+    {
+     "is": "c1",
+     "goal": "원형 극장 무대 사진 명소에서 테라 결정 조각을 찾자",
+     "at": {
+      "dim": "cbv:aegea",
+      "pos": [
+       809.5,
+       91,
+       1293.5
+      ]
+     }
+    },
+    {
+     "is": "c2",
+     "goal": "3번 도로 바다 전망 절벽 사진 명소에서 테라 결정 조각을 찾자",
+     "at": {
+      "dim": "cbv:aegea",
+      "pos": [
+       914.5,
+       80,
+       1219.5
+      ]
+     }
+    },
+    {
+     "is": "c3",
+     "goal": "페트라 박물관의 마리오스에게 돌아가자",
+     "at": {
+      "dim": "cbv:aegea",
+      "pos": [
+       723.5,
+       91,
+       1234.5
+      ]
+     }
+    }
+   ],
+   "kind": "key"
+  }
+ ]
+}
