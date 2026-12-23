@@ -12,7 +12,7 @@
   },
   "server": {
     "name": "김줄몬",
-    "address": "kimzool.r-e.kr"
+    "address": "kimzool.r-e.kr:50440"
   },
   "optionalGroups": [
     {
