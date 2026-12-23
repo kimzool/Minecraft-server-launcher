@@ -1,0 +1,80 @@
+{
+ "e_g2_lykos": {
+  "name": "견습 석공 리코스",
+  "t1": [
+   "geodude 16 (rockthrow, magnitude, defensecurl, rollout)",
+   "rolycoly 17 (rapidspin, smackdown, smokescreen, ancientpower)"
+  ],
+  "t2": [
+   "golem 53 (earthquake, stoneedge, heavyslam, stealthrock)",
+   "coalossal 54 (heatcrash, stoneedge, flamethrower, rapidspin)",
+   "garganacl 54 (saltcure, stoneedge, earthquake, recover)"
+  ],
+  "t3": [
+   "golem 77 (earthquake, stoneedge, heavyslam, stealthrock)",
+   "coalossal 77 (heatcrash, stoneedge, flamethrower, rapidspin)",
+   "garganacl 78 (saltcure, stoneedge, earthquake, recover)",
+   "stonjourner 78 (stoneedge, heatcrash, highhorsepower, wideguard)"
+  ]
+ },
+ "e_g2_ianthe": {
+  "name": "발굴가 이안테",
+  "t1": [
+   "anorith 17 (furycutter, smackdown, harden, metalclaw)",
+   "lileep 17 (ancientpower, astonish, acid, constrict)"
+  ],
+  "t2": [
+   "armaldo 54 (xscissor, stoneedge, crushclaw, swordsdance)",
+   "cradily 54 (ancientpower, gigadrain, sludgebomb, stockpile)",
+   "kabutops 54 (stoneedge, waterfall, xscissor, aquajet)"
+  ],
+  "t3": [
+   "armaldo 78 (xscissor, stoneedge, crushclaw, swordsdance)",
+   "cradily 78 (ancientpower, gigadrain, sludgebomb, stockpile)",
+   "kabutops 78 (stoneedge, waterfall, xscissor, aquajet)",
+   "omastar 78 (hydropump, ancientpower, icebeam, shellsmash)"
+  ]
+ },
+ "e_g2_kleon": {
+  "name": "역사학자 클레온",
+  "t1": [
+   "bonsly 17 (rockthrow, copycat, lowkick, flail)",
+   "nacli 17 (rockthrow, mudshot, headbutt, harden)",
+   "dwebble 18 (smackdown, bugbite, withdraw, sandattack)"
+  ],
+  "t2": [
+   "sudowoodo 54 (woodhammer, rockslide, suckerpunch, lowkick)",
+   "crustle 54 (rockslide, xscissor, shellsmash, earthquake)",
+   "carbink 55 (powergem, moonblast, reflect, stealthrock)"
+  ],
+  "t3": [
+   "sudowoodo 78 (woodhammer, headsmash, suckerpunch, lowkick)",
+   "crustle 78 (stoneedge, xscissor, shellsmash, earthquake)",
+   "carbink 78 (powergem, moonblast, reflect, stealthrock)",
+   "relicanth 79 (headsmash, waterfall, earthquake, yawn)"
+  ]
+ },
+ "e_g2_petros": {
+  "name": "관장 페트로스",
+  "t1": [
+   "roggenrola 18 (rockblast, headbutt, irondefense, sandattack)",
+   "rockruff 19 (rockthrow, tackle, howl, doubleteam)",
+   "tyrunt 20 (ancientpower, bite, roar, dragontail)"
+  ],
+  "t2": [
+   "lycanroc 55 (stoneedge, crunch, accelerock, swordsdance)",
+   "gigalith 56 (stoneedge, earthquake, heavyslam, stealthrock)",
+   "aerodactyl 56 (rockslide, crunch, skyattack, ironhead)",
+   "bastiodon 57 (ironhead, stoneedge, protect, irondefense)",
+   "tyrantrum 58 (rockslide, dragonclaw, crunch, earthquake)"
+  ],
+  "t3": [
+   "lycanroc 79 (stoneedge, crunch, accelerock, swordsdance)",
+   "gigalith 80 (stoneedge, earthquake, heavyslam, stealthrock)",
+   "aerodactyl 80 (stoneedge, crunch, skyattack, ironhead)",
+   "bastiodon 80 (ironhead, stoneedge, protect, irondefense)",
+   "rampardos 81 (headsmash, zenheadbutt, earthquake, firepunch)",
+   "tyrantrum 82 (headsmash, dragonclaw, crunch, earthquake)"
+  ]
+ }
+}
