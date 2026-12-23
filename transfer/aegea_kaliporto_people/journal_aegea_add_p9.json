@@ -1,0 +1,88 @@
+{
+ "_설명": "journal.json 에 더할 P9 줄. places 4줄(칼리포르토, 사진 명소 3), advancements 스탬프 1줄. 앞서 넣은 줄은 그대로 두고 추가만 해요. 칼리포르토는 3번 도로 너머라 배지 2개 기준.",
+ "places": [
+  {
+   "id": "kaliporto",
+   "region": "aegea",
+   "name": "칼리포르토시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    985,
+    970,
+    1222,
+    1120
+   ],
+   "need_badges": 2,
+   "lines": [
+    "바다로 열린 하얀 항구, 칼리포르토에 도착했다.",
+    "갈매기 소리 가득한 칼리포르토시티를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "spot_ka_fountain",
+   "region": "aegea",
+   "name": "조개 분수 광장",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1079,
+    1052,
+    1081,
+    1054
+   ],
+   "need_badges": 2,
+   "lines": [
+    "조개 분수 물소리를 들으며 광장을 거닐었다.",
+    "분수에 동전을 던지고 소원을 빌었다."
+   ]
+  },
+  {
+   "id": "spot_ka_lighthouse",
+   "region": "aegea",
+   "name": "빨간 줄무늬 등대",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1198,
+    1041,
+    1200,
+    1043
+   ],
+   "need_badges": 2,
+   "lines": [
+    "빨강·흰 줄무늬 등대 아래에 섰다.",
+    "등대를 올려다보다 목이 아팠다."
+   ]
+  },
+  {
+   "id": "spot_ka_pier",
+   "region": "aegea",
+   "name": "연락선 잔교 끝",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1181,
+    1065,
+    1183,
+    1067
+   ],
+   "need_badges": 2,
+   "lines": [
+    "나무 잔교 끝에서 항구를 둘러보았다.",
+    "잔교 끝에 앉아 출렁이는 물을 내려다보았다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.kaliporto",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "칼리포르토시티 스탬프",
+   "lines": [
+    "칼리포르토시티 스탬프대에서 조개 분수 도장을 찍었다."
+   ]
+  }
+ ]
+}

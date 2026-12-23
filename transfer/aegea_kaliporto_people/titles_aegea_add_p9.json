@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P9 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "aegea_white_harbor",
+   "name": "⚓ 하얀 항구의 손님",
+   "grade": "common",
+   "desc": "바다로 열린 항구 도시 칼리포르토에 들렀다.",
+   "condition": {
+    "type": "key",
+    "key": "place:kaliporto"
+   }
+  },
+  {
+   "id": "aegea_lighthouse_night",
+   "name": "✦ 등대 위의 밤바다",
+   "grade": "rare",
+   "desc": "밤에 칼리포르토 등대 꼭대기 난간에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     1196,
+     94,
+     1032,
+     1202,
+     97,
+     1038
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 2
+   },
+   "hidden": true
+  }
+ ]
+}
