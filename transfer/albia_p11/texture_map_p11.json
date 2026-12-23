@@ -1,0 +1,16 @@
+{
+ "_설명": "새 알비아 고유 ID -> 그림을 빌려 올 RCT 기본 ID. 리소스팩 keys2 위에 assets/rctmod/textures/trainers/single/<새 ID>.png 로 복사 (2·3단계 _t2/_t3 도 같은 그림)",
+ "map": {
+  "a_r9_imogen": "ace_trainer_alicia_03a9",
+  "a_r9_lionel": "veteran_armando_03fb",
+  "a_r9_philippa": "lady_melissa_0541",
+  "a_r9_aubrey": "pokemon_ranger_ashlee_054b",
+  "a_r9_terrence": "ace_trainer_allen_03b2",
+  "a_lg_rowena": "swimmer_cassandra_0378",
+  "a_lg_barnaby": "veteran_brenden_045e",
+  "a_lg_augusta": "skier_andrea_0352",
+  "a_lg_winifred": "psychic_daisy_04b2",
+  "a_lg_avery": "ace_trainer_ariana_04a7",
+  "a_blackwood_c9": "gentleman_arthur_01a6"
+ }
+}

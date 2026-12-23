@@ -1,0 +1,106 @@
+{
+ "_설명": "journal.json 에 더할 P11 줄. places 에 5줄(장소 2 + 사진 명소 3), advancements 에 스탬프 1줄. 추가만 해요.",
+ "places": [
+  {
+   "id": "albia_r9",
+   "region": "albia",
+   "name": "9번 도로 · 왕관가도",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    1784,
+    944,
+    1832,
+    1160
+   ],
+   "need_badges": 8,
+   "lines": [
+    "붉은 왕관가도를 따라 북쪽으로 걸었다.",
+    "깃발이 늘어선 큰길 끝에 개선문이 보였다."
+   ]
+  },
+  {
+   "id": "albia_league",
+   "region": "albia",
+   "name": "왕립 대경기장",
+   "kind": "city",
+   "dim": "cbv:albia",
+   "box": [
+    1752,
+    790,
+    1862,
+    946
+   ],
+   "need_badges": 8,
+   "lines": [
+    "고원 위 왕립 대경기장에 도착했다.",
+    "쌍둥이 탑 사이로 알비아 리그 본관이 보였다."
+   ]
+  },
+  {
+   "id": "spot_r9_arch",
+   "region": "albia",
+   "name": "왕관가도 개선문",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1797,
+    992,
+    1799,
+    994
+   ],
+   "need_badges": 8,
+   "lines": [
+    "금빛 왕관이 올라앉은 개선문을 올려다보았다.",
+    "붉은 왕관가도 한가운데서 개선문을 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_lg_front",
+   "region": "albia",
+   "name": "대경기장 우승컵 광장",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1796,
+    932,
+    1798,
+    934
+   ],
+   "need_badges": 8,
+   "lines": [
+    "쌍둥이 탑 사이 리그 본관 앞에 섰다.",
+    "광장 한가운데 시즌 우승컵을 올려다보았다."
+   ]
+  },
+  {
+   "id": "spot_lg_pitch",
+   "region": "albia",
+   "name": "결승 무대 한가운데",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1805,
+    839,
+    1807,
+    841
+   ],
+   "need_badges": 8,
+   "lines": [
+    "관중석에 둘러싸인 결승 무대 한가운데 섰다.",
+    "네 개의 조명탑 아래 잔디 위에서 하늘을 올려다보았다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.league",
+   "type": "stamp",
+   "region": "albia",
+   "name": "왕립 대경기장 스탬프",
+   "lines": [
+    "왕립 대경기장 스탬프대에서 대경기장 도장을 찍었다."
+   ]
+  }
+ ]
+}

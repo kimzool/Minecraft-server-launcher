@@ -1,0 +1,22 @@
+{
+ "_설명": "merchant.albia.json 의 spots 에 더할 대경기장 자리 1곳.",
+ "spots": [
+  {
+   "id": "albia_league",
+   "name": "우승컵 광장 노점",
+   "place": "왕립 대경기장",
+   "dim": "cbv:albia",
+   "pos": [
+    1794,
+    78,
+    934
+   ],
+   "yaw": 90,
+   "need_badges": 8,
+   "greet": [
+    "결승 날엔 손님이 넘쳐서 나도 대목이야.",
+    "리그에 도전하기 전에 좋은 물건 하나 챙겨 가."
+   ]
+  }
+ ]
+}

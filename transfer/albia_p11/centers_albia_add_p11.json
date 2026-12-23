@@ -1,0 +1,23 @@
+{
+ "_설명": "config/cbv/regions.json 의 albia centers 에 더할 리그 본관 포켓몬센터 1곳",
+ "centers": [
+  {
+   "id": "albia_league",
+   "name": "왕립 대경기장",
+   "box": [
+    1783,
+    78,
+    886,
+    1799,
+    81,
+    894
+   ],
+   "pos": [
+    1790,
+    78,
+    892
+   ],
+   "yaw": 180
+  }
+ ]
+}
