@@ -1,0 +1,10 @@
+{
+ "_설명": "7번 도로 새 ID -> RCT 기본 그림 (리소스팩에 _t2, _t3 포함 복사)",
+ "map": {
+  "a_r7_david": "fisherman_elliot_00e4",
+  "a_r7_bradley": "hiker_franklin_00b6",
+  "a_r7_francis": "bird_keeper_audrey_04e6",
+  "a_r7_bran": "dragon_tamer_andre_0388",
+  "a_r7_evans": "sailor_luther_036d"
+ }
+}
