@@ -1,0 +1,203 @@
+{
+  "title": "한울지방 배지",
+  "advancements": [
+    "cbv:hbadges/badge1",
+    "cbv:hbadges/badge2",
+    "cbv:hbadges/badge3",
+    "cbv:hbadges/badge4",
+    "cbv:hbadges/badge5",
+    "cbv:hbadges/badge6",
+    "cbv:hbadges/badge7",
+    "cbv:hbadges/badge8"
+  ],
+  "slots": [
+    10,
+    12,
+    14,
+    16,
+    28,
+    30,
+    32,
+    34
+  ],
+  "got": [
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"돌담 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"돌담시티 체육관 · 바위 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 석담에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7801
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"물보라 배지\", \"color\": \"aqua\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"물보라시티 체육관 · 물 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 해라에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7802
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"뱃고동 배지\", \"color\": \"yellow\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"뱃고동항 체육관 · 전기 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 빛나에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7803
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"새순 배지\", \"color\": \"green\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"네온시티 체육관 · 풀 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 송이에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7804
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"가시 배지\", \"color\": \"dark_purple\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"들녘시티 체육관 · 독 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 가시에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7805
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"별빛 배지\", \"color\": \"light_purple\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"하늘타워시티 체육관 · 에스퍼 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 별하에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7806
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"불씨 배지\", \"color\": \"red\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"불씨섬 체육관 · 불꽃 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 노을에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7807
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"협곡 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"바위골시티 체육관 · 땅 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 한모에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7808
+      }
+    }
+  ],
+  "not": [
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"1번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"돌담시티 체육관 · 바위 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 석담 (Lv.17~21)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7901
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"2번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"물보라시티 체육관 · 물 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 해라 (Lv.25~28)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7902
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"3번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"뱃고동항 체육관 · 전기 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 빛나 (Lv.33~37)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7903
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"4번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"네온시티 체육관 · 풀 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 송이 (Lv.41~45)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7904
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"5번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"들녘시티 체육관 · 독 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 가시 (Lv.49~53)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7905
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"6번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"하늘타워시티 체육관 · 에스퍼 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 별하 (Lv.57~61)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7906
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"7번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"불씨섬 체육관 · 불꽃 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 노을 (Lv.65~69)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7907
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"8번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"바위골시티 체육관 · 땅 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 한모 (Lv.73~77)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7908
+      }
+    }
+  ]
+}

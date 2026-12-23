@@ -1,0 +1,211 @@
+{
+  "title": "알비아지방 배지",
+  "advancements": [
+    "cbv_albia:abadges/badge1",
+    "cbv_albia:abadges/badge2",
+    "cbv_albia:abadges/badge3",
+    "cbv_albia:abadges/badge4",
+    "cbv_albia:abadges/badge5",
+    "cbv_albia:abadges/badge6",
+    "cbv_albia:abadges/badge7",
+    "cbv_albia:abadges/badge8"
+  ],
+  "slots": [
+    10,
+    12,
+    14,
+    16,
+    28,
+    30,
+    32,
+    34
+  ],
+  "got": [
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"벌집 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"밀브리지 체육관 · 벌레 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 헤이즐에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7811
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"바람개비 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"솔트클리프 체육관 · 비행 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 코라에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7812
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"톱니 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"코퍼게이트 체육관 · 강철 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 브램에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7813
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"책갈피 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"옥스웰 체육관 · 악 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에드윈 교수에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7814
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"푸른 등불 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"블랙모어 체육관 · 고스트 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에블린에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7815
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"엉겅퀴 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"글렌하트 체육관 · 격투 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 앵거스에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7816
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"붉은 용 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"카르웬 체육관 · 드래곤 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 그웬에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7817
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"왕관 장미 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"크라운헤이븐 체육관 · 페어리 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 로잘린드에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7818
+      }
+    }
+  ],
+  "not": [
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"1번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"밀브리지 체육관 · 벌레 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 헤이즐 · 꽃가루 나르기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.15 / 55 / 80 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7911
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"2번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"솔트클리프 체육관 · 비행 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 코라 · 풍향계\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.20 / 58 / 82 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7912
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"3번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"코퍼게이트 체육관 · 강철 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 브램 · 시계탑 톱니\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.25 / 61 / 84 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7913
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"4번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"옥스웰 체육관 · 악 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에드윈 교수 · 비밀 서가\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.30 / 64 / 86 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7914
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"5번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"블랙모어 체육관 · 고스트 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에블린 · 초상화의 시선\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.35 / 67 / 88 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7915
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"6번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"글렌하트 체육관 · 격투 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 앵거스 · 하일랜드 게임\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.40 / 70 / 90 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7916
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"7번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"카르웬 체육관 · 드래곤 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 그웬 · 저울 성문\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.45 / 73 / 93 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7917
+      }
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "components": {
+        "minecraft:custom_name": "{\"text\": \"8번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+        "minecraft:lore": [
+          "{\"text\": \"크라운헤이븐 체육관 · 페어리 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 로잘린드 · 왕실 티파티\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+          "{\"text\": \"관장 에이스 Lv.50 / 75 / 95 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 7918
+      }
+    }
+  ]
+}
