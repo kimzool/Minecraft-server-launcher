@@ -47926,9 +47926,27 @@
      "id": "a",
      "speaker": "finn",
      "lines": [
-      "준비됐으면 말 걸어 줘. 개선문 앞에서 기다릴게!"
+      "포켓몬은 다 쉬었어? 준비됐으면 다시 한 판 하자. 이번에도 봐주기 없기야!"
      ],
-     "input": "q.dialogue.close();"
+     "input": {
+      "type": "option",
+      "vertical": true,
+      "options": [
+       {
+        "text": "좋아, 다시 하자!",
+        "value": "y",
+        "action": [
+         "q.player.run_command('cbvq c9_fight_f');",
+         "q.dialogue.close();"
+        ]
+       },
+       {
+        "text": "조금 있다가요",
+        "value": "n",
+        "action": "q.dialogue.close();"
+       }
+      ]
+     }
     }
    ]
   },
