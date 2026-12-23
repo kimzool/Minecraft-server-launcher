@@ -2,7 +2,7 @@
  "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 3줄을 더해요 (다른 줄은 그대로).",
  "trainers": [
   {
-   "id": "youngster_ben_0059",
+   "id": "youngster_ben_01f2",
    "route": "aegea_r1",
    "name": "반바지 꼬마 디노",
    "dim": "cbv:aegea",
