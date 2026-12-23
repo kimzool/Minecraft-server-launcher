@@ -1,0 +1,124 @@
+{
+ "_설명": "journal.json 에 더할 P8 줄. places 에 6줄(장소 2 + 사진 명소 4), advancements 에 스탬프 1줄. 이미 넣은 알비아 줄과 한울 줄은 바꾸지 않고 추가만 해요.",
+ "places": [
+  {
+   "id": "albia_r6",
+   "region": "albia",
+   "name": "6번 도로 · 옛 성벽길",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    950,
+    316,
+    1100,
+    510
+   ],
+   "need_badges": 5,
+   "lines": [
+    "블랙모어의 안개를 뒤로하고 옛 성벽길을 올랐다.",
+    "무너진 국경 돌벽을 지나 고원으로 들어섰다."
+   ]
+  },
+  {
+   "id": "glenhart",
+   "region": "albia",
+   "name": "글렌하트시티",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    740,
+    145,
+    1000,
+    315
+   ],
+   "need_badges": 5,
+   "lines": [
+    "호수와 고성의 고지대 도시 글렌하트에 도착했다.",
+    "타탄 깃발이 펄럭이는 글렌하트의 거리를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "spot_r6_gate",
+   "region": "albia",
+   "name": "옛 성벽 문터",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1047,
+    442,
+    1049,
+    444
+   ],
+   "need_badges": 5,
+   "lines": [
+    "무너진 옛 성벽의 문터를 지나 고원으로 들어섰다.",
+    "이끼 낀 국경 돌벽 앞에서 지나온 황야를 돌아보았다."
+   ]
+  },
+  {
+   "id": "spot_gl_castle",
+   "region": "albia",
+   "name": "호숫가 고성 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    794,
+    249,
+    796,
+    251
+   ],
+   "need_badges": 5,
+   "lines": [
+    "호숫가 언덕 위 고성이 물에 비치는 것을 보았다.",
+    "바람 부는 언덕에서 고성과 호수를 한참 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_gl_cross",
+   "region": "albia",
+   "name": "장터 십자 기둥",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    889,
+    245,
+    891,
+    247
+   ],
+   "need_badges": 5,
+   "lines": [
+    "타탄 깃발이 펄럭이는 광장에서 장터 십자 기둥을 올려다보았다.",
+    "백파이프 소리가 울리는 글렌하트 광장에 섰다."
+   ]
+  },
+  {
+   "id": "spot_gl_field",
+   "region": "albia",
+   "name": "하일랜드 경기 마당",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    943,
+    159,
+    945,
+    161
+   ],
+   "need_badges": 5,
+   "lines": [
+    "통나무와 돌이 놓인 하일랜드 경기 마당을 바라보았다.",
+    "고원의 장사들이 겨루는 경기 마당 옆에 섰다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.glenhart",
+   "type": "stamp",
+   "region": "albia",
+   "name": "글렌하트 스탬프",
+   "lines": [
+    "글렌하트 스탬프대에서 타탄 무늬 도장을 찍었다."
+   ]
+  }
+ ]
+}

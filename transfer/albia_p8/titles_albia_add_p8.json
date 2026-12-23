@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P8 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "albia_old_wall",
+   "name": "🧱 옛 성벽을 넘은 자",
+   "grade": "common",
+   "desc": "무너진 국경 돌벽을 지나 고원에 들어섰다.",
+   "condition": {
+    "type": "key",
+    "key": "place:albia_r6"
+   }
+  },
+  {
+   "id": "albia_castle_night",
+   "name": "☾ 고성의 밤",
+   "grade": "rare",
+   "desc": "밤에 글렌하트 고성 본성 안에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:albia",
+    "box": [
+     769,
+     93,
+     263,
+     775,
+     96,
+     269
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 5
+   },
+   "hidden": true
+  }
+ ]
+}
