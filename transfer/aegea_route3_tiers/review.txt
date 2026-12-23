@@ -1,0 +1,38 @@
+[youngster_ben_01f2_t2] 반바지 꼬마 디노: arboliva 50, talonflame 50, oinkologne 49
+[youngster_ben_01f2_t3] 반바지 꼬마 디노: arboliva 75, talonflame 75, oinkologne 74, staraptor 75
+
+[lass_ann_007e_t2] 아가씨 다프네: ribombee 49, oinkologne 50, clefable 50
+[lass_ann_007e_t3] 아가씨 다프네: ribombee 74, oinkologne 74, clefable 75, florges 75
+
+[bug_catcher_01ed_t2] 곤충채집 소년 페트로스: ariados 49, ribombee 50, butterfree 50
+[bug_catcher_01ed_t3] 곤충채집 소년 페트로스: ariados 74, ribombee 74, butterfree 75, scizor 76
+
+[picnicker_alicia_0281_t2] 피크닉 소녀 아이린: lilligant 53, tsareena 54, whimsicott 54
+[picnicker_alicia_0281_t3] 피크닉 소녀 아이린: lilligant 78, tsareena 78, whimsicott 78, comfey 79
+
+[worker_jackson_039a_t2] 포도밭 일꾼 디오: lokix 54, oinkologne 54, gogoat 55
+[worker_jackson_039a_t3] 포도밭 일꾼 디오: lokix 78, oinkologne 78, gogoat 78, conkeldurr 79
+
+[camper_chris_0094_t2] 캠퍼 레온: gogoat 53, talonflame 54, sawsbuck 54
+[camper_chris_0094_t3] 캠퍼 레온: gogoat 78, talonflame 78, sawsbuck 78, arcanine 79
+
+[aroma_lady_angela_039e_t2] 아로마 아가씨 미르토: lurantis 54, arboliva 54, ribombee 54, roserade 55
+[aroma_lady_angela_039e_t3] 아로마 아가씨 미르토: lurantis 78, arboliva 79, ribombee 78, roserade 78, florges 79
+
+[e_r3_tassos_t2] 등산가 타소스: garganacl 57, coalossal 57, golem 56
+[e_r3_tassos_t3] 등산가 타소스: garganacl 80, coalossal 80, golem 80, gigalith 81
+
+[e_r3_stavros_t2] 낚시꾼 스타브로스: pelipper 56, kingler 57, gyarados 57
+[e_r3_stavros_t3] 낚시꾼 스타브로스: pelipper 80, kingler 80, gyarados 81, whiscash 80
+
+[e_r3_herodotos_t2] 유적 마니아 헤로도토스: crustle 57, palossand 57, sigilyph 57
+[e_r3_herodotos_t3] 유적 마니아 헤로도토스: crustle 80, palossand 80, sigilyph 80, runerigus 81
+
+[e_r3_artemis_t2] 새 조련사 아르테미스: pelipper 57, corviknight 57, flamigo 57
+[e_r3_artemis_t3] 새 조련사 아르테미스: pelipper 80, corviknight 81, flamigo 80, staraptor 80, noivern 80
+
+[e_r3_naias_t2] 수영 선수 나이아스: gastrodon 57, palafin 57, floatzel 57
+[e_r3_naias_t3] 수영 선수 나이아스: gastrodon 80, palafin 81, floatzel 80, lapras 80
+
+[e_r3_dion_t2] 선원 디온: kilowattrel 58, tentacruel 57, crawdaunt 58
+[e_r3_dion_t3] 선원 디온: kilowattrel 81, tentacruel 80, crawdaunt 81, sharpedo 80, gyarados 81

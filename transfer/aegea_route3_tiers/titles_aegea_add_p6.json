@@ -1,0 +1,27 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P6 칭호 1개 (숨은 칭호).",
+ "titles": [
+  {
+   "id": "aegea_cliff_sunset",
+   "name": "☀ 절벽 위의 노을",
+   "grade": "rare",
+   "desc": "해 질 녘 3번 도로 바다 전망대에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     913,
+     79,
+     1218,
+     918,
+     82,
+     1222
+    ],
+    "weather": "any",
+    "time": "dusk",
+    "need_badges": 2
+   },
+   "hidden": true
+  }
+ ]
+}

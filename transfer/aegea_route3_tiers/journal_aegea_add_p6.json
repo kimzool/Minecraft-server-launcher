@@ -1,0 +1,42 @@
+{
+ "_설명": "journal.json 에 더할 P6 줄. places 2줄(3번 도로, 사진 명소 1). 3번 도로는 배지 2개 기준(페트라 체육관 다음).",
+ "places": [
+  {
+   "id": "aegea_r3",
+   "region": "aegea",
+   "name": "3번 도로 · 해안 절벽길",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    852,
+    1060,
+    1000,
+    1262
+   ],
+   "need_badges": 2,
+   "lines": [
+    "바다를 끼고 내려가는 절벽길을 걸었다.",
+    "갈매기 소리 들리는 해안 절벽길을 지났다."
+   ]
+  },
+  {
+   "id": "spot_r3_cliff",
+   "region": "aegea",
+   "name": "바다 전망 절벽",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    913,
+    1218,
+    915,
+    1220
+   ],
+   "need_badges": 2,
+   "lines": [
+    "3번 도로 절벽 끝에서 에게아 바다를 내려다보았다.",
+    "바다 전망대 울타리에 기대어 파도 소리를 들었다."
+   ]
+  }
+ ],
+ "advancements": []
+}

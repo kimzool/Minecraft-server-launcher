@@ -1,0 +1,11 @@
+{
+ "_설명": "에게아 3번 도로 고유 트레이너 ID -> 그림을 빌려 온 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png",
+ "map": {
+  "e_r3_tassos": "hiker_alan_00b9",
+  "e_r3_stavros": "fisherman_andrew_00e9",
+  "e_r3_herodotos": "ruin_maniac_bryan_0342",
+  "e_r3_artemis": "bird_keeper_alexandra_0326",
+  "e_r3_naias": "swimmer_aubree_0375",
+  "e_r3_dion": "sailor_duncan_0089"
+ }
+}

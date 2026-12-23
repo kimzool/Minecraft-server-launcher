@@ -1,0 +1,31 @@
+{
+ "_설명": "리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png (2·3단계 그림, 1단계와 같은 그림)",
+ "map": {
+  "youngster_ben_01f2_t2": "youngster_ben_01f2",
+  "youngster_ben_01f2_t3": "youngster_ben_01f2",
+  "lass_ann_007e_t2": "lass_ann_007e",
+  "lass_ann_007e_t3": "lass_ann_007e",
+  "bug_catcher_01ed_t2": "bug_catcher_01ed",
+  "bug_catcher_01ed_t3": "bug_catcher_01ed",
+  "picnicker_alicia_0281_t2": "picnicker_alicia_0281",
+  "picnicker_alicia_0281_t3": "picnicker_alicia_0281",
+  "worker_jackson_039a_t2": "worker_jackson_039a",
+  "worker_jackson_039a_t3": "worker_jackson_039a",
+  "camper_chris_0094_t2": "camper_chris_0094",
+  "camper_chris_0094_t3": "camper_chris_0094",
+  "aroma_lady_angela_039e_t2": "aroma_lady_angela_039e",
+  "aroma_lady_angela_039e_t3": "aroma_lady_angela_039e",
+  "e_r3_tassos_t2": "hiker_alan_00b9",
+  "e_r3_tassos_t3": "hiker_alan_00b9",
+  "e_r3_stavros_t2": "fisherman_andrew_00e9",
+  "e_r3_stavros_t3": "fisherman_andrew_00e9",
+  "e_r3_herodotos_t2": "ruin_maniac_bryan_0342",
+  "e_r3_herodotos_t3": "ruin_maniac_bryan_0342",
+  "e_r3_artemis_t2": "bird_keeper_alexandra_0326",
+  "e_r3_artemis_t3": "bird_keeper_alexandra_0326",
+  "e_r3_naias_t2": "swimmer_aubree_0375",
+  "e_r3_naias_t3": "swimmer_aubree_0375",
+  "e_r3_dion_t2": "sailor_duncan_0089",
+  "e_r3_dion_t3": "sailor_duncan_0089"
+ }
+}

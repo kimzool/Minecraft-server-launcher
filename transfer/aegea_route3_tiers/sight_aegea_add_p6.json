@@ -1,0 +1,101 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 6줄을 더해요 (다른 줄은 그대로).",
+ "trainers": [
+  {
+   "id": "e_r3_tassos",
+   "route": "aegea_r3",
+   "name": "등산가 타소스",
+   "dim": "cbv:aegea",
+   "pos": [
+    868.5,
+    90,
+    1226.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "페트라 돌계단으로 다리를 단련했지. 한 판 붙자!",
+   "win": "바위처럼 버텼는데...",
+   "lose": "돌보다 단단한 승리다!"
+  },
+  {
+   "id": "e_r3_stavros",
+   "route": "aegea_r3",
+   "name": "낚시꾼 스타브로스",
+   "dim": "cbv:aegea",
+   "pos": [
+    902.5,
+    82,
+    1216.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "절벽 낚시는 기다림이야. 기다리다 지쳤어, 승부!",
+   "win": "놓친 물고기가 더 크다더니...",
+   "lose": "오늘은 대어를 낚았네!"
+  },
+  {
+   "id": "e_r3_herodotos",
+   "route": "aegea_r3",
+   "name": "유적 마니아 헤로도토스",
+   "dim": "cbv:aegea",
+   "pos": [
+    923.5,
+    80,
+    1185.5
+   ],
+   "facing": "east",
+   "range": 6,
+   "intro": "이 망루 돌은 페트라 성벽과 같은 돌이야! 알아챘어?",
+   "win": "유적 이야기를 더 하고 싶었는데...",
+   "lose": "역사는 이긴 자가 쓰는 법!"
+  },
+  {
+   "id": "e_r3_artemis",
+   "route": "aegea_r3",
+   "name": "새 조련사 아르테미스",
+   "dim": "cbv:aegea",
+   "pos": [
+    940.5,
+    79,
+    1170.5
+   ],
+   "facing": "east",
+   "range": 6,
+   "intro": "바닷바람을 타는 새들을 봐! 우리도 날아오를 거야!",
+   "win": "날개가 꺾였네...",
+   "lose": "바람은 우리 편이었어!"
+  },
+  {
+   "id": "e_r3_naias",
+   "route": "aegea_r3",
+   "name": "수영 선수 나이아스",
+   "dim": "cbv:aegea",
+   "pos": [
+    963.5,
+    76,
+    1140.5
+   ],
+   "facing": "east",
+   "range": 6,
+   "intro": "바다 수영 끝나고 몸 말리는 중이야. 덤벼!",
+   "win": "물 밖에선 약하다니까...",
+   "lose": "파도처럼 밀어붙였지!"
+  },
+  {
+   "id": "e_r3_dion",
+   "route": "aegea_r3",
+   "name": "선원 디온",
+   "dim": "cbv:aegea",
+   "pos": [
+    986.5,
+    74,
+    1106.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "칼리포르토 항구 앞을 지키는 건 나야! 지나가려면 이겨 봐!",
+   "win": "항구까지 잘 가라...",
+   "lose": "바다 사나이는 지지 않아!"
+  }
+ ]
+}
