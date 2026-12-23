@@ -1,0 +1,61 @@
+# 알비아 2·3단계 팀 (손으로 짬). 2단계 개체값 20, 3단계 28
+
+[a_blackwood_c6_t2] 상회 측량단장 크리스핀: mightyena 66, skuntank 66, crawdaunt 67, toxicroak 67, drapion 68
+[a_blackwood_c6_t3] 상회 측량단장 크리스핀: mightyena 86, skuntank 86, crawdaunt 87, toxicroak 87, weavile 87, drapion 88
+
+[a_blackwood_c7_t2] 상회 채굴감독 레지널드: honchkrow 70, garbodor 70, skarmory 70, excadrill 71, kingambit 72
+[a_blackwood_c7_t3] 상회 채굴감독 레지널드: honchkrow 90, garbodor 90, skarmory 90, excadrill 91, tyranitar 91, kingambit 92
+
+[a_g6_angus_t2] 앵거스: hariyama 68, hawlucha 69, pangoro 69, conkeldurr 69, machamp 70
+[a_g6_angus_t3] 앵거스: hariyama 88, hawlucha 89, pangoro 89, conkeldurr 89, lucario 89, machamp 90
+
+[a_g6_gordon_t2] 줄다리기 장사 고든: conkeldurr 68, throh 68, sawk 68, scrafty 69
+[a_g6_gordon_t3] 줄다리기 장사 고든: conkeldurr 88, throh 88, sawk 88, poliwrath 88, scrafty 89
+
+[a_g6_katie_t2] 하일랜드 선수 케이티: mienshao 68, hariyama 68, medicham 68
+[a_g6_katie_t3] 하일랜드 선수 케이티: mienshao 88, hariyama 88, medicham 88, hitmonlee 88
+
+[a_g6_rona_t2] 돌 나르기 선수 로나: pangoro 68, hitmontop 68, gallade 68, machamp 69
+[a_g6_rona_t3] 돌 나르기 선수 로나: pangoro 88, hitmontop 88, gallade 88, breloom 88, machamp 89
+
+[a_g7_gwen_t2] 그웬: flapple 71, altaria 72, drampa 72, goodra 72, haxorus 73
+[a_g7_gwen_t3] 그웬: flapple 91, altaria 92, drampa 92, goodra 92, kommoo 92, haxorus 93
+
+[a_g7_elis_t2] 성채 수습기사 엘리스: garchomp 70, salamence 70, dragonite 70, noivern 71
+[a_g7_elis_t3] 성채 수습기사 엘리스: garchomp 90, salamence 90, dragonite 90, hydreigon 90, noivern 91
+
+[a_g7_gareth_t2] 광석 운반꾼 가레스: salamence 71, garchomp 71, flygon 71, kommoo 72
+[a_g7_gareth_t3] 광석 운반꾼 가레스: salamence 91, garchomp 91, flygon 91, tyrantrum 91, kommoo 92
+
+[a_g7_lynette_t2] 성문지기 리넷: dragonite 71, kingdra 71, goodra 72, flygon 72
+[a_g7_lynette_t3] 성문지기 리넷: dragonite 91, kingdra 91, dragalge 91, goodra 92, flygon 92
+
+[a_r6_alistair_t2] 엘리트 트레이너 알리스테어: corviknight 67, boltund 67, toxtricity 67, sawk 68
+[a_r6_alistair_t3] 엘리트 트레이너 알리스테어: corviknight 87, boltund 87, toxtricity 87, grimmsnarl 87, sawk 88
+
+[a_r6_briony_t2] 레인저 브리오니: eldegoss 67, bewear 67, sylveon 67, dubwool 68
+[a_r6_briony_t3] 레인저 브리오니: eldegoss 87, bewear 87, sylveon 87, leafeon 87, dubwool 88
+
+[a_r6_harold_t2] 등산가 해럴드: sudowoodo 66, golem 66, gigalith 67
+[a_r6_harold_t3] 등산가 해럴드: sudowoodo 86, golem 86, rhyperior 86, gigalith 87
+
+[a_r6_niall_t2] 검은띠 니얼: hitmonchan 66, scrafty 67, machamp 67
+[a_r6_niall_t3] 검은띠 니얼: hitmonchan 86, scrafty 87, conkeldurr 86, machamp 87
+
+[a_r6_shona_t2] 배틀걸 쇼나: mienshao 66, lopunny 66, pangoro 67
+[a_r6_shona_t3] 배틀걸 쇼나: mienshao 86, lopunny 86, medicham 86, pangoro 87
+
+[a_r7_bradley_t2] 등산가 브래들리: golem 69, steelix 69, rhyperior 69, coalossal 70
+[a_r7_bradley_t3] 등산가 브래들리: golem 89, steelix 89, rhyperior 89, gigalith 89, coalossal 90
+
+[a_r7_bran_t2] 드래곤 조련사 브랜: dragalge 69, flygon 70, dragonite 70
+[a_r7_bran_t3] 드래곤 조련사 브랜: dragalge 89, haxorus 89, flygon 90, dragonite 90
+
+[a_r7_david_t2] 낚시꾼 데이비드: quagsire 69, whiscash 69, drednaw 70
+[a_r7_david_t3] 낚시꾼 데이비드: quagsire 89, whiscash 89, gyarados 89, drednaw 90
+
+[a_r7_evans_t2] 뱃사람 이완스: pelipper 70, cramorant 70, gyarados 70, barraskewda 71
+[a_r7_evans_t3] 뱃사람 이완스: pelipper 90, cramorant 90, gyarados 90, sharpedo 90, barraskewda 91
+
+[a_r7_francis_t2] 조류 관찰가 프랜시스: noctowl 70, swoobat 70, staraptor 70, corviknight 71
+[a_r7_francis_t3] 조류 관찰가 프랜시스: noctowl 90, swoobat 90, staraptor 90, talonflame 90, corviknight 91
