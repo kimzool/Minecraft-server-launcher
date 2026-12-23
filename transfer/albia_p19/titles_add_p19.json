@@ -1,0 +1,66 @@
+[
+ {
+  "id": "lgd_zygarde",
+  "name": "⬢ 황야의 질서를 깨운 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "맑은 새벽 선돌 고리에서 황야를 지키는 것을 만났다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#14532D",
+   "#22C55E",
+   "#111827"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_cresselia",
+  "name": "☾ 달빛 꿈을 걷는 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "안개 고갯길 꼭대기에서 꿈의 주인을 만났다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#A78BFA",
+   "#F9A8D4",
+   "#FDE68A"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_calyrex",
+  "name": "♛ 작은 왕의 손님",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "빈 왕좌 앞에서 풍요의 작은 왕을 알현했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#15803D",
+   "#FACC15",
+   "#F8FAFC"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_eternatus",
+  "name": "✹ 붉은 박동을 잠재운 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "옛 갱도 너머에서 다이맥스 힘의 뿌리를 만났다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#4C0519",
+   "#E11D48",
+   "#3B0764"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ }
+]

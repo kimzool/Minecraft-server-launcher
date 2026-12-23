@@ -1,0 +1,365 @@
+{
+ "legends": [
+  {
+   "id": "zygarde",
+   "name": "지가르데",
+   "pokemon": "zygarde level=30",
+   "dim": "cbv:albia",
+   "pos": [
+    1010.5,
+    85,
+    932.5
+   ],
+   "yaw": 0,
+   "radius": 9,
+   "keep": 40,
+   "title": "lgd_zygarde",
+   "region_name": "알비아지방",
+   "moves": [
+    "dragonbreath",
+    "bulldoze",
+    "bite",
+    "glare"
+   ],
+   "need": {
+    "badges": 3,
+    "badge_objective": "cbv.abadges",
+    "tags": [
+     "cbv.q.zg_1",
+     "cbv.q.zg_2",
+     "cbv.q.zg_3"
+    ],
+    "lead_type": "ground"
+   },
+   "when": {
+    "time": [
+     22800,
+     1000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "⬢",
+    "subtitle": "초록 조각들이 선돌 사이로 모여든다",
+    "sound": "minecraft:block.beacon.activate"
+   },
+   "refuse": "바람만 지나간다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "황야를 지키는 것",
+    "need_tags": [
+     "cbv.alg.b3"
+    ],
+    "clues": [
+     {
+      "id": "cell",
+      "text": "대학생 프레디: 그레이무어 풀밭에서 초록색으로 꿈틀대는 작은 것들이 선돌 고리 쪽으로 기어갔다.",
+      "auto_tags": [
+       "cbv.q.zg_1"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "sun",
+      "text": "앨피 할아버지: 선돌은 해가 뜨는 쪽으로 틈이 나 있다. 맑은 날 첫 햇살이 지날 때 무언가 깬다.",
+      "auto_tags": [
+       "cbv.q.zg_2"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "note",
+      "text": "바위틈의 쪽지: 땅을 딛고 선 친구를 앞세운 사람에게만 모습을 보인다.",
+      "auto_tags": [
+       "cbv.q.zg_3"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     }
+    ]
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "맑은 새벽 선돌 고리에서 황야의 질서를 지키는 것과 마주 섰다.",
+    "catch": "초록 조각들의 주인이 내 곁에서 황야를 지키기 시작했다.",
+    "release": "그 포켓몬을 다시 황야로 돌려보냈다."
+   }
+  },
+  {
+   "id": "cresselia",
+   "name": "크레세리아",
+   "pokemon": "cresselia level=40",
+   "dim": "cbv:albia",
+   "pos": [
+    1219.5,
+    89,
+    742.5
+   ],
+   "yaw": 0,
+   "radius": 9,
+   "keep": 40,
+   "title": "lgd_cresselia",
+   "region_name": "알비아지방",
+   "moves": [
+    "psychocut",
+    "moonblast",
+    "moonlight",
+    "icebeam"
+   ],
+   "need": {
+    "badges": 5,
+    "badge_objective": "cbv.abadges",
+    "tags": [
+     "cbv.q.cr_1",
+     "cbv.q.cr_2",
+     "cbv.q.cr_3"
+    ],
+    "lead_type": "psychic"
+   },
+   "when": {
+    "time": [
+     13000,
+     23000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "☾",
+    "subtitle": "안개 위로 초승달 같은 빛이 떠오른다",
+    "sound": "minecraft:block.amethyst_block.chime"
+   },
+   "refuse": "바람만 지나간다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "나쁜 꿈을 걷어 가는 이",
+    "need_tags": [
+     "cbv.alg.b5"
+    ],
+    "clues": [
+     {
+      "id": "dream",
+      "text": "도보 여행자 도리스: 고갯길 꼭대기에서 잠든 밤, 꿈이 유난히 좋았다. 옆에 달빛 같은 깃털이 있었다.",
+      "auto_tags": [
+       "cbv.q.cr_1"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "book",
+      "text": "엉겅퀴 여관 방명록: 달이 안개 위로 올라오는 맑은 밤, 고갯길에서 가장 높은 돌 옆.",
+      "auto_tags": [
+       "cbv.q.cr_2"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "mind",
+      "text": "묘지기 이니드: 마음을 읽는 포켓몬을 앞세우면 꿈의 주인도 마음을 연다.",
+      "auto_tags": [
+       "cbv.q.cr_3"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     }
+    ]
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "맑은 밤 안개 고갯길 꼭대기에서 꿈의 주인과 마주 섰다.",
+    "catch": "달빛 같은 포켓몬이 내 꿈 곁을 지키기 시작했다.",
+    "release": "그 포켓몬을 다시 안개 위 달빛 속으로 돌려보냈다."
+   }
+  },
+  {
+   "id": "calyrex",
+   "name": "버드렉스",
+   "pokemon": "calyrex level=45",
+   "dim": "cbv:albia",
+   "pos": [
+    772.5,
+    93,
+    266.5
+   ],
+   "yaw": -90,
+   "radius": 7,
+   "keep": 40,
+   "title": "lgd_calyrex",
+   "region_name": "알비아지방",
+   "moves": [
+    "gigadrain",
+    "psychic",
+    "lifedew",
+    "energyball"
+   ],
+   "need": {
+    "badges": 6,
+    "badge_objective": "cbv.abadges",
+    "tags": [
+     "cbv.q.cx_key"
+    ],
+    "lead_type": "grass"
+   },
+   "when": {
+    "time": [
+     13000,
+     23000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "♛",
+    "subtitle": "빈 왕좌 둘레의 풀이 일제히 고개를 숙인다",
+    "sound": "minecraft:block.azalea_leaves.place"
+   },
+   "refuse": "빈 왕좌는 조용하다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "빈 왕좌의 작은 왕",
+    "need_tags": [
+     "cbv.alg.b6"
+    ],
+    "clues": [
+     {
+      "id": "grass",
+      "text": "고성 관리인 더글러스: 본성 안 빈 왕좌 둘레에 밤마다 풀이 자란다.",
+      "auto_tags": [
+       "cbv.q.cx_1"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "crest",
+      "text": "왕좌 옆 문장: 커다란 왕관을 쓴 작은 왕과 당근 한 다발. 빈손으로 온 자는 왕을 볼 수 없다.",
+      "auto_tags": [
+       "cbv.q.cx_2"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "song",
+      "text": "펍 주인 로리: 작은 왕은 구름 없는 밤, 풀과 함께 오는 손님만 맞는다.",
+      "auto_tags": [
+       "cbv.q.cx_3"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「황금 당근」을 받았다. 맑은 밤 당근을 지니고 고성 본성의 빈 왕좌 앞에 서자."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:golden_carrot",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"작은 왕의 황금 당근\", \"color\": \"#FACC15\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"막 캐낸 것처럼 싱싱한 오래된 당근\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "맑은 밤 호숫가 고성의 빈 왕좌 앞에서 풍요의 작은 왕을 알현했다.",
+    "catch": "작은 왕이 왕좌에서 내려와 나와 함께 걷기 시작했다.",
+    "release": "작은 왕을 다시 고성의 왕좌로 돌려보냈다."
+   }
+  },
+  {
+   "id": "eternatus",
+   "name": "무한다이노",
+   "pokemon": "eternatus level=55",
+   "dim": "cbv:albia",
+   "pos": [
+    256.5,
+    47,
+    651.5
+   ],
+   "yaw": -90,
+   "radius": 12,
+   "keep": 40,
+   "title": "lgd_eternatus",
+   "region_name": "알비아지방",
+   "moves": [
+    "dynamaxcannon",
+    "sludgebomb",
+    "flamethrower",
+    "recover"
+   ],
+   "need": {
+    "badges": 0,
+    "badge_objective": "cbv.abadges",
+    "tags": [
+     "cbv.alg.champ",
+     "cbv.q.et_3"
+    ],
+    "lead_type": "dragon",
+    "journal": [
+     "key:albia:dynamax"
+    ]
+   },
+   "when": {
+    "weather": "any"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✹",
+    "subtitle": "붉은 뼈대가 땅속에서 천천히 몸을 일으킨다",
+    "sound": "minecraft:entity.warden.emerge"
+   },
+   "refuse": "박동이 멀어진다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "땅속의 붉은 박동",
+    "need_tags": [
+     "cbv.alg.champ"
+    ],
+    "clues": [
+     {
+      "id": "mine",
+      "text": "채석장 반장 오웨인: 옛 갱도를 막은 건 무너져서가 아니라 바닥이 붉게 빛나서였다.",
+      "auto_tags": [
+       "cbv.q.et_1"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "song",
+      "text": "하프 연주자 앙하라드: 붉은 용은 용이 아니라 별에서 떨어져 땅속에 묻힌 것이었다.",
+      "auto_tags": [
+       "cbv.q.et_2"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "root",
+      "text": "그레이스 박사: 파워스팟의 힘은 모두 카르웬 채석장 밑으로 이어진다. 다이맥스 밴드를 지니고 용의 힘을 아는 포켓몬을 앞세우자.",
+      "auto_tags": [
+       "cbv.q.et_3"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     }
+    ]
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "카르웬 옛 갱도 너머에서 다이맥스 힘의 뿌리와 마주 섰다.",
+    "catch": "땅속에서 붉게 숨 쉬던 것이 내 곁에서 잠잠해졌다.",
+    "release": "그 포켓몬을 다시 깊은 땅속으로 돌려보냈다."
+   }
+  }
+ ]
+}
