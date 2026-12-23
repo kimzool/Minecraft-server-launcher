@@ -17,7 +17,7 @@ export const LAUNCHER = {
   /** 디스코드 초대 링크 (화면의 [디스코드] 버튼) */
   discordUrl: '',
   /** 서버 주소. manifest 의 server.address 가 있으면 그쪽이 우선 */
-  serverAddress: 'kimzool.r-e.kr',
+  serverAddress: 'kimzool.r-e.kr:50440',
 };
 
 /** 런처 루트 폴더: Windows %APPDATA%\Cobbleverse, macOS ~/Library/Application Support/Cobbleverse, Linux ~/.local/share/cobbleverse */
