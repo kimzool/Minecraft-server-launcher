@@ -1,0 +1,16 @@
+{
+ "_설명": "글렌하트 묶음에서 새로 생긴 알비아 고유 ID 11개 -> 그림을 빌려 올 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png (와 _t2, _t3) 로 복사",
+ "map": {
+  "a_g6_katie": "battle_girl_kelsey_02f6",
+  "a_g6_gordon": "black_belt_davon_04b4",
+  "a_g6_rona": "battle_girl_tylor_0403",
+  "a_g6_angus": "black_belt_hugh_022a",
+  "a_r6_harold": "hiker_earl_0245",
+  "a_r6_niall": "black_belt_aaron_0140",
+  "a_r6_shona": "battle_girl_helen_0308",
+  "a_r6_briony": "pokemon_ranger_ashlee_04bb",
+  "a_r6_alistair": "ace_trainer_alexa_05d7",
+  "a_blackwood_c6": "gentleman_jeremy_051d",
+  "a_c6_moira": "aroma_lady_violet_022e"
+ }
+}

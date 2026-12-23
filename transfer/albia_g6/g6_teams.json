@@ -1,0 +1,253 @@
+{
+ "a_g6_katie": [
+  {
+   "species": "mienfoo",
+   "level": 36,
+   "nature": "jolly",
+   "ability": "innerfocus",
+   "moveset": [
+    "furyswipes",
+    "forcepalm",
+    "uturn",
+    "drainpunch"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "makuhita",
+   "level": 36,
+   "nature": "adamant",
+   "ability": "thickfat",
+   "moveset": [
+    "forcepalm",
+    "knockoff",
+    "bulkup",
+    "seismictoss"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "a_g6_gordon": [
+  {
+   "species": "gurdurr",
+   "level": 37,
+   "nature": "adamant",
+   "ability": "guts",
+   "moveset": [
+    "bulkup",
+    "slam",
+    "scaryface",
+    "dynamicpunch"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "throh",
+   "level": 37,
+   "nature": "impish",
+   "ability": "guts",
+   "moveset": [
+    "revenge",
+    "bulkup",
+    "stormthrow",
+    "vitalthrow"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "scraggy",
+   "level": 38,
+   "nature": "adamant",
+   "ability": "shedskin",
+   "moveset": [
+    "beatup",
+    "scaryface",
+    "brickbreak",
+    "swagger"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "a_g6_rona": [
+  {
+   "species": "pancham",
+   "level": 37,
+   "nature": "adamant",
+   "ability": "ironfist",
+   "moveset": [
+    "slash",
+    "vitalthrow",
+    "crunch",
+    "bodyslam"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "hitmontop",
+   "level": 38,
+   "nature": "jolly",
+   "ability": "intimidate",
+   "moveset": [
+    "suckerpunch",
+    "agility",
+    "dig",
+    "closecombat"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  },
+  {
+   "species": "machoke",
+   "level": 39,
+   "nature": "adamant",
+   "ability": "guts",
+   "moveset": [
+    "scaryface",
+    "vitalthrow",
+    "strength",
+    "dualchop"
+   ],
+   "ivs": {
+    "hp": 10,
+    "atk": 10,
+    "def": 10,
+    "spa": 10,
+    "spd": 10,
+    "spe": 10
+   }
+  }
+ ],
+ "a_g6_angus": [
+  {
+   "species": "hariyama",
+   "level": 38,
+   "nature": "adamant",
+   "ability": "thickfat",
+   "moveset": [
+    "fakeout",
+    "knockoff",
+    "bulkup",
+    "forcepalm"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   }
+  },
+  {
+   "species": "hawlucha",
+   "level": 39,
+   "nature": "jolly",
+   "ability": "limber",
+   "moveset": [
+    "aerialace",
+    "brickbreak",
+    "bounce",
+    "taunt"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   }
+  },
+  {
+   "species": "pangoro",
+   "level": 39,
+   "nature": "adamant",
+   "ability": "ironfist",
+   "moveset": [
+    "crunch",
+    "circlethrow",
+    "bulletpunch",
+    "slash"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   }
+  },
+  {
+   "species": "machamp",
+   "level": 40,
+   "nature": "adamant",
+   "ability": "guts",
+   "moveset": [
+    "crosschop",
+    "knockoff",
+    "bulletpunch",
+    "rockslide"
+   ],
+   "ivs": {
+    "hp": 12,
+    "atk": 12,
+    "def": 12,
+    "spa": 12,
+    "spd": 12,
+    "spe": 12
+   },
+   "heldItem": [
+    "cobblemon:sitrus_berry"
+   ]
+  }
+ ]
+}
