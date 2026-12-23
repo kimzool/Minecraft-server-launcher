@@ -1,0 +1,88 @@
+{
+ "_설명": "journal.json 에 더할 P5 줄. places 4줄(페트라, 사진 명소 3), advancements 스탬프 1줄. 앞서 넣은 올리바·미르토스 줄은 그대로 두고 추가만 해요. 페트라는 2번 도로 너머라 배지 1개 기준.",
+ "places": [
+  {
+   "id": "petra",
+   "region": "aegea",
+   "name": "페트라시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    684,
+    1156,
+    851,
+    1320
+   ],
+   "need_badges": 1,
+   "lines": [
+    "바위 성채의 도시 페트라에 도착했다.",
+    "아크로폴리스가 내려다보는 페트라시티를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "spot_pe_acro",
+   "region": "aegea",
+   "name": "아크로폴리스 신전 앞",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    773,
+    1188,
+    775,
+    1190
+   ],
+   "need_badges": 1,
+   "lines": [
+    "아크로폴리스 꼭대기, 신전 기둥 앞에 섰다.",
+    "성채 꼭대기에서 페트라 지붕들을 내려다보았다."
+   ]
+  },
+  {
+   "id": "spot_pe_agora",
+   "region": "aegea",
+   "name": "장군 석상 광장",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    765,
+    1257,
+    767,
+    1259
+   ],
+   "need_badges": 1,
+   "lines": [
+    "장군 석상이 선 페트라 광장을 거닐었다.",
+    "석상 코에 손을 뻗어 보았다. 닿지 않았다."
+   ]
+  },
+  {
+   "id": "spot_pe_theater",
+   "region": "aegea",
+   "name": "원형 극장 무대",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    808,
+    1292,
+    810,
+    1294
+   ],
+   "need_badges": 1,
+   "lines": [
+    "원형 극장 무대 한가운데 섰다.",
+    "무대에서 속삭인 말이 맨 뒷줄까지 울렸다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.petra",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "페트라시티 스탬프",
+   "lines": [
+    "페트라시티 스탬프대에서 장군 석상 도장을 찍었다."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P5 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "aegea_stone_citadel",
+   "name": "▲ 바위 성채의 손님",
+   "grade": "common",
+   "desc": "아크로폴리스가 내려다보는 페트라에 들렀다.",
+   "condition": {
+    "type": "key",
+    "key": "place:petra"
+   }
+  },
+  {
+   "id": "aegea_theater_night",
+   "name": "☾ 한밤의 무대",
+   "grade": "rare",
+   "desc": "밤에 원형 극장 무대 한가운데 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     808,
+     90,
+     1292,
+     816,
+     94,
+     1300
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 1
+   },
+   "hidden": true
+  }
+ ]
+}
