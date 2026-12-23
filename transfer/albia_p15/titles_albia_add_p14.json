@@ -1,0 +1,15 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P14 칭호 1개 (key 조건).",
+ "titles": [
+  {
+   "id": "albia_onsen_egg",
+   "name": "🥚 온천 달걀 장인",
+   "grade": "common",
+   "desc": "토르윅섬 따뜻한 바위에서 완벽한 반숙 온천 달걀을 익혔다.",
+   "condition": {
+    "type": "key",
+    "key": "side:albia:egg"
+   }
+  }
+ ]
+}

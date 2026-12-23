@@ -1,0 +1,52 @@
+{
+ "_설명": "이미 있는 스켈레이섬 줄을 id 로 찾아 좌표를 바꿔 주세요 (섬이 64칸 서쪽으로 옮겨졌어요). 새로 더하지 않아요.",
+ "places": [
+  {
+   "id": "albia_skelay",
+   "region": "albia",
+   "name": "스켈레이섬",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    -60,
+    1376,
+    60,
+    1485
+   ],
+   "need_badges": 1,
+   "lines": [
+    "나룻배를 타고 청어잡이 섬 스켈레이에 닿았다.",
+    "훈제 청어 냄새와 바닷바람이 먼저 반겨 주었다."
+   ]
+  },
+  {
+   "id": "spot_sk_hill",
+   "region": "albia",
+   "name": "바람 언덕 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    -23,
+    1455,
+    -21,
+    1457
+   ],
+   "need_badges": 1,
+   "lines": [
+    "섬 언덕에 올라 끝없는 서쪽 바다를 바라보았다.",
+    "바람에 눕는 풀밭 너머로 지붕 여섯 개가 옹기종기 보였다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.skelay",
+   "type": "stamp",
+   "region": "albia",
+   "name": "스켈레이섬 스탬프",
+   "lines": [
+    "스켈레이섬 스탬프대에서 청어 도장을 찍었다."
+   ]
+  }
+ ]
+}

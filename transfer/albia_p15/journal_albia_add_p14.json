@@ -1,0 +1,52 @@
+{
+ "_설명": "journal.json 에 더할 P14 줄. places 에 2줄, advancements 에 스탬프 1줄. 추가만 해요.",
+ "places": [
+  {
+   "id": "albia_torwick",
+   "region": "albia",
+   "name": "토르윅섬",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    1612,
+    1434,
+    1748,
+    1564
+   ],
+   "need_badges": 7,
+   "lines": [
+    "왕도 남쪽 바다의 온천섬 토르윅에 닿았다.",
+    "따뜻한 물안개가 부두까지 흘러나왔다."
+   ]
+  },
+  {
+   "id": "spot_tw_pool",
+   "region": "albia",
+   "name": "노천탕 물안개",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1711,
+    1507,
+    1713,
+    1509
+   ],
+   "need_badges": 7,
+   "lines": [
+    "김이 피어오르는 노천탕 옆에 섰다.",
+    "물안개 너머로 온천 여관 지붕이 아른거렸다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.torwick",
+   "type": "stamp",
+   "region": "albia",
+   "name": "토르윅섬 스탬프",
+   "lines": [
+    "토르윅섬 스탬프대에서 온천 도장을 찍었다."
+   ]
+  }
+ ]
+}

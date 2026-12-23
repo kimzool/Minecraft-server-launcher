@@ -1,0 +1,22 @@
+{
+ "_설명": "merchant.albia.json 의 spots 에 더할 토르윅섬 자리 1곳.",
+ "spots": [
+  {
+   "id": "albia_torwick",
+   "name": "발 담그는 샘 노점",
+   "place": "토르윅섬",
+   "dim": "cbv:albia",
+   "pos": [
+    1675,
+    74,
+    1483
+   ],
+   "yaw": 90,
+   "need_badges": 7,
+   "greet": [
+    "장사하러 왔다가 온천에 눌러앉을 뻔했지 뭐야.",
+    "발 담그고 천천히 골라. 물건은 안 도망가."
+   ]
+  }
+ ]
+}
