@@ -1,0 +1,50 @@
+{
+ "_설명": "config/cbvcore/regions.json 의 regions 끝에 더할 에게아 한 줄. open 은 false 로 두었어요(서버에 아직 공개 안 함). 체육관이 생기면 badges 파일을 만들고, 공개할 때 open 을 true 로 바꿔요.",
+ "region": {
+  "id": "aegea",
+  "code": 3,
+  "name": "에게아지방",
+  "color": "aqua",
+  "icon": "cobblemon:premier_ball",
+  "open": false,
+  "desc": [
+   "하얀 집과 파란 바다, 유적의 지방",
+   "시작 마을: 올리바마을",
+   "체육관 배지 8개에 도전해요"
+  ],
+  "arrive": {
+   "dim": "cbv:aegea",
+   "x": 300.5,
+   "y": 75,
+   "z": 1262.5,
+   "yaw": 0,
+   "place": "올리바마을"
+  },
+  "fallback": {
+   "x": 300.5,
+   "y": 75,
+   "z": 1258.5
+  },
+  "badges": "badges_aegea.json",
+  "centers": [
+   {
+    "id": "oliva",
+    "name": "올리바마을",
+    "box": [
+     292,
+     75,
+     1237,
+     308,
+     78,
+     1245
+    ],
+    "pos": [
+     300,
+     75,
+     1243
+    ],
+    "yaw": 180
+   }
+  ]
+ }
+}

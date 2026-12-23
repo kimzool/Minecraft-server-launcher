@@ -1,0 +1,47 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 에게아 칭호 3개 (숨은 칭호 1개). 스탬프 모음·배지·지방 전체 칭호는 시티를 더 지은 뒤 더해요.",
+ "titles": [
+  {
+   "id": "aegea_first_step",
+   "name": "☀ 에게아의 첫 발자국",
+   "grade": "common",
+   "desc": "에게아지방에 첫발을 디뎠다.",
+   "condition": {
+    "type": "key",
+    "key": "place:aegea"
+   }
+  },
+  {
+   "id": "aegea_olive_road",
+   "name": "❦ 올리브 언덕을 걸은 자",
+   "grade": "common",
+   "desc": "올리브 숲 사이 1번 도로를 걸었다.",
+   "condition": {
+    "type": "key",
+    "key": "place:aegea_r1"
+   }
+  },
+  {
+   "id": "aegea_mill_night",
+   "name": "☾ 풍차의 밤바람",
+   "grade": "rare",
+   "desc": "밤에 올리바 풍차 안에서 바람 소리를 들었다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     250,
+     75,
+     1310,
+     254,
+     79,
+     1314
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 0
+   },
+   "hidden": true
+  }
+ ]
+}

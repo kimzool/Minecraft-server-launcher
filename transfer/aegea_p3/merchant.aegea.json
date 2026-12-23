@@ -1,0 +1,33 @@
+{
+ "_설명": "에게아 떠돌이 상인. merchant.json(한울)을 바탕으로 이 파일에 쓴 값만 바꿔요. 자리는 지금 올리바 한 곳뿐이라 늘 여기 있어요. 마을을 지을 때마다 spots 에 더해요. 고친 뒤 /cbvcore reload",
+ "enabled": true,
+ "region": "aegea",
+ "mode": "rotate",
+ "period_minutes": 60,
+ "rumor": true,
+ "seed": 20270303,
+ "texts": {
+  "reunion_tag": "",
+  "journal_first": "바다 건너 {place}에서 보따리를 다시 만났다. 에게아까지 장사하러 왔다니!",
+  "journal_spot": "{place}에서 보따리의 짐을 구경했다."
+ },
+ "spots": [
+  {
+   "id": "oliva",
+   "name": "올리바 광장 좌판",
+   "place": "올리바마을",
+   "dim": "cbv:aegea",
+   "pos": [
+    306,
+    75,
+    1263
+   ],
+   "yaw": 0,
+   "need_badges": 0,
+   "greet": [
+    "줄무늬 천막 아래가 제일 시원해. 짐 풀기 딱 좋지.",
+    "올리브 기름 냄새 나는 마을이네. 구경하고 가."
+   ]
+  }
+ ]
+}

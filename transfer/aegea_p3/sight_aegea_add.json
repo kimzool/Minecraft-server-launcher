@@ -1,0 +1,53 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 3줄을 더해요 (다른 줄은 그대로).",
+ "trainers": [
+  {
+   "id": "youngster_ben_0059",
+   "route": "aegea_r1",
+   "name": "반바지 꼬마 디노",
+   "dim": "cbv:aegea",
+   "pos": [
+    382.5,
+    76,
+    1224.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "올리브밭에서 제일 센 건 나야! 승부!",
+   "win": "으앙, 올리브가 다 떨어지겠어...",
+   "lose": "내가 이겼다! 연구소에서 쉬고 와."
+  },
+  {
+   "id": "lass_ann_007e",
+   "route": "aegea_r1",
+   "name": "아가씨 다프네",
+   "dim": "cbv:aegea",
+   "pos": [
+    403.5,
+    78,
+    1205.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "꽃길 걷다 만난 트레이너는 그냥 못 보내!",
+   "win": "꽃잎처럼 날아갔네...",
+   "lose": "후후, 내 꽃길이 더 예뻤지?"
+  },
+  {
+   "id": "bug_catcher_01ed",
+   "route": "aegea_r1",
+   "name": "곤충채집 소년 페트로스",
+   "dim": "cbv:aegea",
+   "pos": [
+    428.5,
+    78,
+    1183.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "쉼터 덩굴 밑에서 잡은 벌레 포켓몬이야!",
+   "win": "다음엔 더 큰 걸 잡아 올 거야!",
+   "lose": "벌레 포켓몬 최고!"
+  }
+ ]
+}

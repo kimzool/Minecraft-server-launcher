@@ -1,0 +1,136 @@
+{
+ "_설명": "journal.json 에 더할 에게아 줄. regions 1줄, places 6줄(지방 1, 마을 1, 도로 1, 사진 명소 3), advancements 스탬프 1줄. 다른 지방 줄은 그대로 두고 추가만 해요.",
+ "regions": [
+  {
+   "id": "aegea",
+   "name": "에게아지방",
+   "color": "aqua",
+   "dims": [
+    "cbv:aegea",
+    "cbv:aegea_gym",
+    "cbv:aegea_ruins"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "aegea",
+   "region": "aegea",
+   "name": "에게아지방",
+   "kind": "region",
+   "dim": "cbv:aegea",
+   "box": [
+    0,
+    0,
+    2047,
+    1535
+   ],
+   "need_badges": 0,
+   "lines": [
+    "에게아지방에 첫발을 디뎠다. 바닷바람에 올리브 향이 섞여 있었다.",
+    "하얀 벽과 파란 바다의 땅, 에게아지방에 도착했다."
+   ]
+  },
+  {
+   "id": "oliva",
+   "region": "aegea",
+   "name": "올리바마을",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    232,
+    1212,
+    362,
+    1326
+   ],
+   "need_badges": 0,
+   "lines": [
+    "하얀 집과 파란 대문의 올리바마을에 도착했다.",
+    "풍차가 도는 올리바마을의 돌길을 처음 걸었다."
+   ]
+  },
+  {
+   "id": "aegea_r1",
+   "region": "aegea",
+   "name": "1번 도로 · 올리브 언덕길",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    363,
+    1150,
+    452,
+    1245
+   ],
+   "need_badges": 0,
+   "lines": [
+    "올리브 숲 사이로 난 언덕길을 걸었다.",
+    "돌담 너머 올리브밭을 지나 1번 도로를 걸었다."
+   ]
+  },
+  {
+   "id": "spot_ol_plane",
+   "region": "aegea",
+   "name": "플라타너스 광장",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    296,
+    1269,
+    298,
+    1271
+   ],
+   "need_badges": 0,
+   "lines": [
+    "조약돌 모자이크 광장, 큰 플라타너스 그늘에 섰다.",
+    "하얀 집들에 둘러싸인 올리바 광장을 한 바퀴 둘러보았다."
+   ]
+  },
+  {
+   "id": "spot_ol_mill",
+   "region": "aegea",
+   "name": "풍차 언덕",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    257,
+    1316,
+    259,
+    1318
+   ],
+   "need_badges": 0,
+   "lines": [
+    "언덕 위 흰 풍차의 날개가 바닷바람에 도는 것을 보았다.",
+    "풍차 언덕에서 파란 지붕의 마을을 내려다보았다."
+   ]
+  },
+  {
+   "id": "spot_r1_shelter",
+   "region": "aegea",
+   "name": "포도 덩굴 쉼터",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    409,
+    1183,
+    411,
+    1185
+   ],
+   "need_badges": 0,
+   "lines": [
+    "올리브 숲 사이 포도 덩굴 쉼터에서 바다 쪽을 바라보았다.",
+    "1번 도로 쉼터 그늘에서 잠깐 쉬어 갔다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.oliva",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "올리바마을 스탬프",
+   "lines": [
+    "올리바마을 스탬프대에서 올리브 가지 도장을 찍었다."
+   ]
+  }
+ ]
+}
