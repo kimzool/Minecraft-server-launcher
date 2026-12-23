@@ -1,0 +1,29 @@
+{
+ "_설명": "titles.json 에: albia_eight_badges 는 새로 추가, albia_champion 은 P11 에 넣은 같은 id 줄을 이걸로 바꿔요(등급 rare -> legend, 이름에 ♛). 한울 eight_badges 와 같은 형식.",
+ "titles": [
+  {
+   "id": "albia_eight_badges",
+   "name": "♛ 알비아의 정복자",
+   "grade": "legend",
+   "desc": "알비아 배지 8개를 모두 모았다.",
+   "condition": {
+    "type": "count",
+    "entry_types": [
+     "badge"
+    ],
+    "region": "albia",
+    "min": 8
+   }
+  },
+  {
+   "id": "albia_champion",
+   "name": "♛ 알비아 챔피언",
+   "grade": "legend",
+   "desc": "왕립 대경기장에서 사천왕과 챔피언 에이버리를 꺾고 알비아 리그 전당에 이름을 올렸다.",
+   "condition": {
+    "type": "key",
+    "key": "albia_hof"
+   }
+  }
+ ]
+}
