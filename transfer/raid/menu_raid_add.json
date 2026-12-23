@@ -1,0 +1,19 @@
+{
+ "_설명": "menu.json 의 items 끝에 더해요 (31번 칸)",
+ "item": {
+  "slot": 31,
+  "item": "cobblemon:master_ball",
+  "components": {
+   "minecraft:custom_name": "{\"text\": \"레이드 스폿\", \"color\": \"light_purple\", \"bold\": true, \"italic\": false}",
+   "minecraft:lore": [
+    "{\"text\": \"매일 밤 8시부터 9시까지 굴이 열려요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+    "{\"text\": \"셋이서 강한 포켓몬에 도전해요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+    "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+    "{\"text\": \"▶ 클릭해서 이동\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+   ]
+  },
+  "action": {
+   "type": "raid"
+  }
+ }
+}

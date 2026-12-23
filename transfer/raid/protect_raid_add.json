@@ -1,0 +1,15 @@
+{
+ "_설명": "protect.json 의 worlds 끝에 더해요",
+ "worlds_add": [
+  {
+   "dim": "cbv:isle",
+   "profile": "region",
+   "build_permission": "cbv.build.isle"
+  },
+  {
+   "dim": "cobblemonraiddens:raid_dimension",
+   "profile": "region",
+   "build_permission": "cbv.build.isle"
+  }
+ ]
+}

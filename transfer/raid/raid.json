@@ -1,0 +1,734 @@
+{
+ "_설명": "레이드. 숫자를 고친 뒤 /cbvcore reload. 시간은 서버 시계와 관계없이 timezone 기준이에요. stars.<별>.health 는 보스 체력 배수, groups 는 무리별 확률, ivs 는 31로 정해지는 능력 수, bst 는 종족값 합계 범위예요. 숨은 전설은 legend.json 에서 자동으로 빠지고, 더 뺄 것은 exclude 에 적어요. 관리자: /cbvraid status | open <분> | close | reroll | set <굴> <별> <종> | reset <이름> | test <번>",
+ "enabled": true,
+ "timezone": "Asia/Seoul",
+ "notice": "19:50",
+ "open": "20:00",
+ "last_call": "20:55",
+ "close": "21:00",
+ "daily_limit": 3,
+ "wait_seconds": 60,
+ "max_players": 3,
+ "party_size": 3,
+ "turn_seconds": 60,
+ "raid_minutes": 20,
+ "ball_seconds": 60,
+ "reroll_minutes": 10,
+ "heal_before": true,
+ "heal_after": true,
+ "boss_ai": "random",
+ "max_cheers": 3,
+ "boss_namespace": "cbv",
+ "texts": {
+  "notice": "10분 뒤 밤 8시에 레이드 굴이 열려요! 시설 월드의 레이드 스폿으로 모여 주세요.",
+  "open": "레이드 굴이 열렸어요! 밤 9시까지 도전할 수 있어요.",
+  "last_call": "5분 뒤 레이드 굴이 닫혀요. 하고 있던 레이드는 끝까지 할 수 있어요.",
+  "close": "레이드 굴이 닫혔어요. 내일 밤 8시에 다시 열려요."
+ },
+ "arrive": {
+  "dim": "cbv:isle",
+  "x": 0.5,
+  "y": 73,
+  "z": 80.5,
+  "yaw": 180,
+  "name": "레이드 섬"
+ },
+ "dens": [
+  {
+   "id": "green",
+   "name": "초록 굴",
+   "dim": "cbv:isle",
+   "pos": [
+    -40,
+    76,
+    -15
+   ],
+   "color": "green",
+   "stars": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "blue",
+   "name": "파랑 굴",
+   "dim": "cbv:isle",
+   "pos": [
+    -15,
+    76,
+    -40
+   ],
+   "color": "aqua",
+   "stars": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "orange",
+   "name": "주황 굴",
+   "dim": "cbv:isle",
+   "pos": [
+    15,
+    76,
+    -40
+   ],
+   "color": "gold",
+   "stars": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "purple",
+   "name": "보라 굴",
+   "dim": "cbv:isle",
+   "pos": [
+    40,
+    76,
+    -15
+   ],
+   "color": "light_purple",
+   "stars": [
+    7,
+    8
+   ]
+  }
+ ],
+ "stars": {
+  "1": {
+   "level": 20,
+   "need_cap": 20,
+   "health": 3,
+   "ivs": [
+    0,
+    0
+   ],
+   "ha": 0.05,
+   "catch": 1,
+   "groups": {
+    "normal": 100
+   },
+   "helper": {
+    "level": 18,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 250,
+    "bst_max": 400
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "xs",
+      "s",
+      "m"
+     ],
+     "count": [
+      1,
+      12
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      3
+     ]
+    },
+    "held": {
+     "chance": 0.3,
+     "kinds": 1,
+     "legendary": false
+    },
+    "tm": {
+     "chance": 0.3,
+     "kinds": 1
+    }
+   },
+   "bst_max": 319
+  },
+  "2": {
+   "level": 30,
+   "need_cap": 30,
+   "health": 3,
+   "ivs": [
+    1,
+    1
+   ],
+   "ha": 0.08,
+   "catch": 1,
+   "groups": {
+    "normal": 100
+   },
+   "helper": {
+    "level": 28,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 300,
+    "bst_max": 430
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "xs",
+      "s",
+      "m"
+     ],
+     "count": [
+      1,
+      18
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      6
+     ]
+    },
+    "held": {
+     "chance": 0.5,
+     "kinds": 1,
+     "legendary": false
+    },
+    "tm": {
+     "chance": 0.4,
+     "kinds": 1
+    }
+   },
+   "bst_min": 320,
+   "bst_max": 409
+  },
+  "3": {
+   "level": 40,
+   "need_cap": 40,
+   "health": 4,
+   "ivs": [
+    2,
+    2
+   ],
+   "ha": 0.2,
+   "catch": 1,
+   "groups": {
+    "normal": 100
+   },
+   "helper": {
+    "level": 38,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 380,
+    "bst_max": 480
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "s",
+      "m",
+      "l"
+     ],
+     "count": [
+      1,
+      12
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      6
+     ]
+    },
+    "held": {
+     "chance": 0.7,
+     "kinds": 1,
+     "legendary": false
+    },
+    "tm": {
+     "chance": 0.5,
+     "kinds": 1
+    },
+    "tera": {
+     "chance": 0.3,
+     "count": [
+      3,
+      7
+     ]
+    },
+    "silver": 0.1
+   },
+   "bst_min": 410,
+   "bst_max": 479
+  },
+  "4": {
+   "level": 50,
+   "need_cap": 50,
+   "health": 5,
+   "ivs": [
+    3,
+    4
+   ],
+   "ha": 0.4,
+   "catch": 1,
+   "groups": {
+    "normal": 100
+   },
+   "helper": {
+    "level": 48,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 420,
+    "bst_max": 500
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "m",
+      "l",
+      "xl"
+     ],
+     "count": [
+      1,
+      12
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      8
+     ]
+    },
+    "held": {
+     "chance": 0.8,
+     "kinds": 1,
+     "legendary": false
+    },
+    "tm": {
+     "chance": 0.7,
+     "kinds": 1
+    },
+    "tera": {
+     "chance": 0.5,
+     "count": [
+      5,
+      10
+     ]
+    },
+    "silver": 0.15,
+    "gold": 0.03
+   },
+   "bst_min": 480,
+   "bst_max": 519
+  },
+  "5": {
+   "level": 55,
+   "need_cap": 55,
+   "health": 6,
+   "ivs": [
+    4,
+    5
+   ],
+   "ha": 0.6,
+   "catch": 1,
+   "groups": {
+    "normal": 100
+   },
+   "helper": {
+    "level": 53,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 450,
+    "bst_max": 520
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "m",
+      "l",
+      "xl"
+     ],
+     "count": [
+      5,
+      12
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      8
+     ]
+    },
+    "held": {
+     "chance": 1,
+     "kinds": 1,
+     "legendary": false
+    },
+    "tm": {
+     "chance": 1,
+     "kinds": 1
+    },
+    "tera": {
+     "chance": 0.5,
+     "count": [
+      5,
+      10
+     ]
+    },
+    "stone": {
+     "chance": 1
+    },
+    "silver": 0.3,
+    "gold": 0.08
+   },
+   "bst_min": 520
+  },
+  "6": {
+   "level": 65,
+   "need_cap": 64,
+   "health": 6,
+   "ivs": [
+    3,
+    3
+   ],
+   "ha": 0.5,
+   "catch": 0.7,
+   "groups": {
+    "ultra": 40,
+    "paradox": 40,
+    "legendary": 20
+   },
+   "helper": {
+    "level": 62,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 480,
+    "bst_max": 535
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "m",
+      "l",
+      "xl"
+     ],
+     "count": [
+      8,
+      32
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      8
+     ]
+    },
+    "held": {
+     "chance": 1,
+     "kinds": 1,
+     "legendary": false
+    },
+    "tm": {
+     "chance": 1,
+     "kinds": 1
+    },
+    "tera": {
+     "chance": 0.5,
+     "count": [
+      5,
+      10
+     ]
+    },
+    "stone": {
+     "chance": 1
+    },
+    "silver": 0.3,
+    "gold": 0.1
+   }
+  },
+  "7": {
+   "level": 75,
+   "need_cap": 75,
+   "health": 6,
+   "ivs": [
+    3,
+    3
+   ],
+   "ha": 0.5,
+   "catch": 0.5,
+   "groups": {
+    "legendary": 60,
+    "restricted": 20,
+    "mythical": 20
+   },
+   "helper": {
+    "level": 72,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 490,
+    "bst_max": 540
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "l",
+      "xl"
+     ],
+     "count": [
+      10,
+      24
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      8
+     ]
+    },
+    "held": {
+     "chance": 1,
+     "kinds": 3,
+     "legendary": true
+    },
+    "tm": {
+     "chance": 1,
+     "kinds": 2
+    },
+    "tera": {
+     "chance": 0.5,
+     "count": [
+      5,
+      10
+     ]
+    },
+    "stone": {
+     "chance": 1
+    },
+    "silver": 0.3,
+    "gold": 0.15
+   }
+  },
+  "8": {
+   "level": 85,
+   "need_cap": 84,
+   "health": 6,
+   "ivs": [
+    4,
+    5
+   ],
+   "ha": 0.6,
+   "catch": 0.3,
+   "groups": {
+    "legendary": 40,
+    "restricted": 30,
+    "mythical": 30
+   },
+   "helper": {
+    "level": 82,
+    "count": 3,
+    "skill": 2,
+    "bst_min": 500,
+    "bst_max": 555
+   },
+   "rewards": {
+    "candy": {
+     "chance": 1,
+     "sizes": [
+      "xl"
+     ],
+     "count": [
+      12,
+      24
+     ]
+    },
+    "berry": {
+     "chance": 1,
+     "count": [
+      1,
+      8
+     ]
+    },
+    "held": {
+     "chance": 1,
+     "kinds": 5,
+     "legendary": true
+    },
+    "tm": {
+     "chance": 1,
+     "kinds": 3
+    },
+    "tera": {
+     "chance": 0.5,
+     "count": [
+      5,
+      10
+     ]
+    },
+    "stone": {
+     "chance": 1
+    },
+    "silver": 0.5,
+    "gold": 0.3
+   }
+  }
+ },
+ "exclude": {
+  "hanul": [
+   "hooh",
+   "lugia",
+   "terrakion",
+   "virizion",
+   "cobalion",
+   "keldeo",
+   "koraidon",
+   "miraidon",
+   "heatran"
+  ],
+  "aegea": [
+   "regirock",
+   "regice",
+   "registeel",
+   "regieleki",
+   "regidrago",
+   "regigigas",
+   "tapukoko",
+   "tapulele",
+   "tapubulu",
+   "tapufini"
+  ],
+  "unfinished": [
+   "cosmog",
+   "cosmoem"
+  ]
+ },
+ "candy_size_weights": {
+  "1": [
+   100
+  ],
+  "2": [
+   80,
+   20
+  ],
+  "3": [
+   70,
+   25,
+   5
+  ]
+ },
+ "candy_count_decay": 0.85,
+ "tm_tier_weights": [
+  60,
+  25,
+  12,
+  3
+ ],
+ "lists": {
+  "berries": [
+   "#cobblemon:berries"
+  ],
+  "held": [
+   "#cobblemon:held/is_held_item",
+   "mega_showdown:adrenaline_orb"
+  ],
+  "held_except": [
+   "minecraft:bone",
+   "minecraft:snowball"
+  ],
+  "held_legendary": [
+   "mega_showdown:red_orb",
+   "mega_showdown:blue_orb",
+   "mega_showdown:rusted_sword",
+   "mega_showdown:rusted_shield",
+   "mega_showdown:cornerstone_mask",
+   "mega_showdown:wellspring_mask",
+   "mega_showdown:hearthflame_mask",
+   "mega_showdown:adamant_orb",
+   "mega_showdown:adamant_crystal",
+   "mega_showdown:lustrous_orb",
+   "mega_showdown:lustrous_globe",
+   "mega_showdown:griseous_orb",
+   "mega_showdown:griseous_core",
+   "mega_showdown:soul_dew",
+   "mega_showdown:booster_energy",
+   "#mega_showdown:arceus_plate",
+   "#mega_showdown:silvally_memory",
+   "#mega_showdown:genesect_drive"
+  ],
+  "tera_shards": [
+   "#mega_showdown:tera_shard"
+  ],
+  "tera_shards_except": [
+   "mega_showdown:stellar_tera_shard"
+  ],
+  "stones": [
+   "#cobblemon:evolution_stones"
+  ]
+ },
+ "caps": {
+  "silver": {
+   "item": "minecraft:iron_nugget",
+   "components": {
+    "minecraft:custom_name": "{\"text\":\"은색병뚜껑\",\"color\":\"white\",\"italic\":false}",
+    "minecraft:lore": [
+     "{\"text\":\"병뚜껑 장인에게 가져가면 포켓몬 능력 하나의\",\"color\":\"gray\",\"italic\":false}",
+     "{\"text\":\"개체값을 최고(31)로 단련해 줘요.\",\"color\":\"gray\",\"italic\":false}"
+    ],
+    "minecraft:custom_data": {
+     "cbv_cap": "silver"
+    },
+    "minecraft:custom_model_data": 7701,
+    "minecraft:enchantment_glint_override": true,
+    "minecraft:rarity": "rare"
+   }
+  },
+  "gold": {
+   "item": "minecraft:gold_nugget",
+   "components": {
+    "minecraft:custom_name": "{\"text\":\"금색병뚜껑\",\"color\":\"gold\",\"italic\":false}",
+    "minecraft:lore": [
+     "{\"text\":\"병뚜껑 장인에게 가져가면 포켓몬 모든 능력의\",\"color\":\"gray\",\"italic\":false}",
+     "{\"text\":\"개체값을 최고(31)로 단련해 줘요.\",\"color\":\"gray\",\"italic\":false}"
+    ],
+    "minecraft:custom_data": {
+     "cbv_cap": "gold"
+    },
+    "minecraft:custom_model_data": 7702,
+    "minecraft:enchantment_glint_override": true,
+    "minecraft:rarity": "epic"
+   }
+  }
+ },
+ "ball_bonus": {
+  "_설명": "그 볼을 던질 때 포획 확률에 더하는 값 (0.05 = 5%). 자동으로 던질 때는 값이 작은 볼부터 써요.",
+  "default": 0.03,
+  "cobblemon:poke_ball": 0,
+  "cobblemon:premier_ball": 0,
+  "cobblemon:great_ball": 0.03,
+  "cobblemon:ultra_ball": 0.05,
+  "cobblemon:beast_ball": 0.05,
+  "cobblemon:master_ball": 1,
+  "cobblemon:ancient_poke_ball": 0,
+  "cobblemon:ancient_great_ball": 0.03,
+  "cobblemon:ancient_ultra_ball": 0.05,
+  "cobblemon:ancient_origin_ball": 1
+ },
+ "helper_names": [
+  "하늘",
+  "바람",
+  "마루",
+  "누리",
+  "새봄",
+  "가온",
+  "아라",
+  "별이"
+ ]
+}

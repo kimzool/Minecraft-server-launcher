@@ -1,0 +1,59 @@
+{
+ "_설명": "런처 pack/manifest.json 의 files 에 더할 세 모드. packVersion 도 올려요.",
+ "files_add": [
+  {
+   "path": "mods/asymmetricbattles-fabric-1.5.7+1.21.1.jar",
+   "size": 1416117,
+   "hashes": {
+    "sha1": "ccf0983267bc3231c7038d549a05e22397ee42ae",
+    "sha512": "ed9c83b58ed08b3c13f7023413d4063f8d7c490a4cdb130461dcce8b4f2616fe5e3dbd2a7f4ff49d9b98feb6b0f1d455aad7a404f93c2c51099f61bae1b0c328"
+   },
+   "type": "mod",
+   "required": true,
+   "source": {
+    "type": "modrinth",
+    "projectId": "sI88vVWl",
+    "versionId": "erGKd2oD"
+   },
+   "downloads": [
+    "https://cdn.modrinth.com/data/sI88vVWl/versions/erGKd2oD/asymmetricbattles-fabric-1.5.7%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/cobblemonraiddens-fabric-0.14.10+1.21.1.jar",
+   "size": 3135677,
+   "hashes": {
+    "sha1": "7898b3b2f401fa5b1440df1ef1013a7a8ab71b6a",
+    "sha512": "185c126583b08cfcb99545dcc561b75f93fb3402ca8c79feb33ab12320f708769041884c7ffca59a01a72454cac121e04090b1d44312d68a21d635b4716612d6"
+   },
+   "type": "mod",
+   "required": true,
+   "source": {
+    "type": "modrinth",
+    "projectId": "GebWh45l",
+    "versionId": "kuEb2i3g"
+   },
+   "downloads": [
+    "https://cdn.modrinth.com/data/GebWh45l/versions/kuEb2i3g/cobblemonraiddens-fabric-0.14.10%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+   "size": 669054,
+   "hashes": {
+    "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a",
+    "sha512": "5ae4a66aee1e1e1d9d1c03ffd6b5adc81f59c5b572a34c0c9e10ae91032afb0b2f01f8b2af5d45fc700c48c7a3752c06d0b7c7f2132703871fe14332816d91d9"
+   },
+   "type": "mod",
+   "required": true,
+   "source": {
+    "type": "modrinth",
+    "projectId": "8BmcQJ2H",
+    "versionId": "RqHzSFlo"
+   },
+   "downloads": [
+    "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
+   ]
+  }
+ ]
+}
