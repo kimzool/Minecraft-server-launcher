@@ -1,0 +1,142 @@
+{
+ "_설명": "journal.json 에 더할 P9 줄. places 에 7줄(장소 3 + 사진 명소 4), advancements 에 스탬프 1줄. 이미 넣은 알비아 줄과 한울 줄은 바꾸지 않고 추가만 해요.",
+ "places": [
+  {
+   "id": "albia_r7",
+   "region": "albia",
+   "name": "7번 도로 · 호숫가 협곡",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    505,
+    220,
+    812,
+    420
+   ],
+   "need_badges": 6,
+   "lines": [
+    "글렌하트를 떠나 호숫가 길을 따라 서쪽으로 걸었다.",
+    "바위 협곡을 지나 바다가 보이는 만에 닿았다."
+   ]
+  },
+  {
+   "id": "albia_ferry",
+   "region": "albia",
+   "name": "서해 연락선",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    290,
+    525,
+    340,
+    560
+   ],
+   "need_badges": 6,
+   "lines": [
+    "서해 연락선을 타고 카르웬 북쪽 해안에 내렸다.",
+    "파도를 가르는 연락선에서 내려 성벽 도시를 올려다보았다."
+   ]
+  },
+  {
+   "id": "carwen",
+   "region": "albia",
+   "name": "카르웬시티",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    262,
+    600,
+    470,
+    790
+   ],
+   "need_badges": 6,
+   "lines": [
+    "붉은 용 깃발이 펄럭이는 성벽 도시 카르웬에 도착했다.",
+    "슬레이트 지붕 아래 알록달록한 카르웬 거리를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "spot_r7_lake",
+   "region": "albia",
+   "name": "호숫가 쉼터 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    700,
+    231,
+    702,
+    233
+   ],
+   "need_badges": 6,
+   "lines": [
+    "잔잔한 호수 건너로 글렌하트 고성을 바라보았다.",
+    "호숫가 쉼터에 앉아 물에 비친 고원을 한참 보았다."
+   ]
+  },
+  {
+   "id": "spot_r7_bay",
+   "region": "albia",
+   "name": "협곡 끝 바다 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    509,
+    373,
+    511,
+    375
+   ],
+   "need_badges": 6,
+   "lines": [
+    "협곡을 빠져나오자 서쪽 바다가 한눈에 펼쳐졌다.",
+    "바닷바람을 맞으며 연락선이 기다리는 만을 내려다보았다."
+   ]
+  },
+  {
+   "id": "spot_cw_square",
+   "region": "albia",
+   "name": "붉은 용 광장",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    353,
+    713,
+    355,
+    715
+   ],
+   "need_badges": 6,
+   "lines": [
+    "붉은 용 기념비 아래에서 성벽 도시를 둘러보았다.",
+    "하프 소리가 울리는 카르웬 광장에 섰다."
+   ]
+  },
+  {
+   "id": "spot_cw_quarry",
+   "region": "albia",
+   "name": "슬레이트 채석장 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    341,
+    641,
+    343,
+    643
+   ],
+   "need_badges": 6,
+   "lines": [
+    "계단처럼 깎인 슬레이트 채석장을 내려다보았다.",
+    "회색 돌판이 층층이 쌓인 채석장 가장자리에 섰다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.carwen",
+   "type": "stamp",
+   "region": "albia",
+   "name": "카르웬 스탬프",
+   "lines": [
+    "카르웬 스탬프대에서 붉은 용 도장을 찍었다."
+   ]
+  }
+ ]
+}

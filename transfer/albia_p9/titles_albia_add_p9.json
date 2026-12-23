@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P9 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "albia_red_dragon",
+   "name": "🐉 붉은 용 깃발 아래",
+   "grade": "common",
+   "desc": "서해 연락선을 타고 성벽 도시 카르웬에 닿았다.",
+   "condition": {
+    "type": "key",
+    "key": "place:carwen"
+   }
+  },
+  {
+   "id": "albia_quarry_night",
+   "name": "⛏ 채석장의 밤",
+   "grade": "rare",
+   "desc": "밤에 카르웬 슬레이트 채석장 바닥에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:albia",
+    "box": [
+     302,
+     75,
+     646,
+     322,
+     77,
+     656
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 6
+   },
+   "hidden": true
+  }
+ ]
+}
