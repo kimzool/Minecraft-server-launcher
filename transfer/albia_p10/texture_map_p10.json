@@ -1,0 +1,15 @@
+{
+ "_설명": "P10 새 트레이너 그림 10개. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png 로 RCT 기본 그림을 복사. 2·3단계(_t2, _t3)도 같은 그림을 써요.",
+ "map": {
+  "a_g8_annabel": "lass_haley_007d",
+  "a_g8_humphrey": "gentleman_clifford_025d",
+  "a_g8_ottilie": "beauty_grace_029a",
+  "a_g8_primrose": "parasol_lady_sabrina_03e2",
+  "a_r8_oswald": "worker_brendon_0461",
+  "a_r8_henrietta": "picnicker_alicia_0281",
+  "a_r8_montague": "gentleman_jeremy_051b",
+  "a_r8_kathleen": "bird_keeper_autumn_0404",
+  "a_r8_cedric": "ace_trainer_alexa_0603",
+  "a_blackwood_c8": "gentleman_arthur_01a6"
+ }
+}

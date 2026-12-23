@@ -1,0 +1,27 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P10 칭호 2개 (숨은 칭호 1개). 두 번째는 점수 조건(cbv.abus 4 이상)이에요. 칭호 시스템에 score 조건이 없으면 이 줄은 빼고 넣어 주세요.",
+ "titles": [
+  {
+   "id": "albia_royal_capital",
+   "name": "👑 왕도의 손님",
+   "grade": "common",
+   "desc": "증기철도와 8번 도로를 지나 왕도 크라운헤이븐에 닿았다.",
+   "condition": {
+    "type": "key",
+    "key": "place:crownhaven"
+   }
+  },
+  {
+   "id": "albia_bus_loop",
+   "name": "🚌 이층 버스 한 바퀴",
+   "grade": "rare",
+   "desc": "크라운헤이븐의 이층 버스를 타고 네 정류장을 모두 돌았다.",
+   "condition": {
+    "type": "score",
+    "objective": "cbv.abus",
+    "min": 4
+   },
+   "hidden": true
+  }
+ ]
+}

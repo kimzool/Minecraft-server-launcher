@@ -1,0 +1,23 @@
+{
+ "_설명": "config/cbv/regions.json 의 albia centers 에 더할 크라운헤이븐 포켓몬센터 1곳",
+ "centers": [
+  {
+   "id": "crownhaven",
+   "name": "크라운헤이븐",
+   "box": [
+    1566,
+    73,
+    1133,
+    1582,
+    76,
+    1143
+   ],
+   "pos": [
+    1574,
+    73,
+    1142
+   ],
+   "yaw": 180
+  }
+ ]
+}

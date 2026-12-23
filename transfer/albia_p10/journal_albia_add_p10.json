@@ -1,0 +1,142 @@
+{
+ "_설명": "journal.json 에 더할 P10 줄. places 에 7줄(장소 3 + 사진 명소 4), advancements 에 스탬프 1줄. 추가만 해요.",
+ "places": [
+  {
+   "id": "albia_rail",
+   "region": "albia",
+   "name": "알비아 증기철도",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    1400,
+    1185,
+    1440,
+    1200
+   ],
+   "need_badges": 7,
+   "lines": [
+    "카르웬역에서 증기기관차를 타고 브룩필드 간이역에 내렸다.",
+    "칙칙폭폭 기차를 타고 동쪽 왕도 가까이 왔다."
+   ]
+  },
+  {
+   "id": "albia_r8",
+   "region": "albia",
+   "name": "8번 도로 · 철길 골짜기",
+   "kind": "route",
+   "dim": "cbv:albia",
+   "box": [
+    1395,
+    1100,
+    1535,
+    1215
+   ],
+   "need_badges": 7,
+   "lines": [
+    "철길을 따라 이어진 골짜기 길을 걸었다.",
+    "언덕 너머로 왕궁 지붕이 보이기 시작했다."
+   ]
+  },
+  {
+   "id": "crownhaven",
+   "region": "albia",
+   "name": "크라운헤이븐시티",
+   "kind": "city",
+   "dim": "cbv:albia",
+   "box": [
+    1536,
+    1044,
+    1786,
+    1300
+   ],
+   "need_badges": 7,
+   "lines": [
+    "알비아의 왕도 크라운헤이븐에 도착했다.",
+    "빨간 이층 버스가 지나가는 왕도의 거리를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "spot_r8_rail",
+   "region": "albia",
+   "name": "철길 골짜기 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1469,
+    1186,
+    1471,
+    1188
+   ],
+   "need_badges": 7,
+   "lines": [
+    "골짜기를 따라 놓인 철길을 내려다보았다.",
+    "기차 소리가 울리던 철길 옆 풀밭에 섰다."
+   ]
+  },
+  {
+   "id": "spot_cr_palace",
+   "region": "albia",
+   "name": "왕궁 앞마당",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1654,
+    1096,
+    1656,
+    1098
+   ],
+   "need_badges": 7,
+   "lines": [
+    "근위병이 지키는 알비아 왕궁을 올려다보았다.",
+    "붉은 궁전길 끝에서 왕궁 정면을 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_cr_bridge",
+   "region": "albia",
+   "name": "왕관 도개교",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1713,
+    1217,
+    1715,
+    1219
+   ],
+   "need_badges": 7,
+   "lines": [
+    "쌍둥이 탑이 선 왕관 도개교 앞에 섰다.",
+    "강 위로 솟은 도개교의 두 탑을 올려다보았다."
+   ]
+  },
+  {
+   "id": "spot_cr_garden",
+   "region": "albia",
+   "name": "왕실 정원 분수",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    1711,
+    1285,
+    1713,
+    1287
+   ],
+   "need_badges": 7,
+   "lines": [
+    "장미가 가득한 왕실 정원을 거닐었다.",
+    "유리 온실 뒤 분수 앞에서 잠시 쉬었다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.crownhaven",
+   "type": "stamp",
+   "region": "albia",
+   "name": "크라운헤이븐시티 스탬프",
+   "lines": [
+    "크라운헤이븐시티 스탬프대에서 왕관 도장을 찍었다."
+   ]
+  }
+ ]
+}
