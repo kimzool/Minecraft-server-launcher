@@ -1,0 +1,55 @@
+{
+ "_설명": "config/cbvcore/progress.json 의 regions 에 aegea 항목을 더해요. 레벨 상한은 알비아와 같은 표, 배지 점수판 cbv.ebadges. 체육관·유적 월드도 에게아로 쳐서 그 안 트레이너가 단계별 팀(_t2/_t3)으로 바뀌어요. startable 은 스타팅 이야기를 만들 때까지 false 로 둬요. 고친 뒤 /cbvcore reload.",
+ "aegea": {
+  "startable": false,
+  "dims": [
+   "cbv:aegea_gym",
+   "cbv:aegea_ruins"
+  ],
+  "complete_keys": [
+   "hof:aegea",
+   "ending:aegea"
+  ],
+  "start_desc": [
+   "하얀 집과 파란 바다, 유적의 지방",
+   "시작 마을: 올리바마을"
+  ],
+  "badge_objective": "cbv.ebadges",
+  "caps": {
+   "1": [
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    54
+   ],
+   "2": [
+    55,
+    58,
+    61,
+    64,
+    67,
+    70,
+    73,
+    75,
+    79
+   ],
+   "3": [
+    80,
+    82,
+    84,
+    86,
+    88,
+    90,
+    93,
+    95,
+    99
+   ]
+  },
+  "trainer_caps": {}
+ }
+}

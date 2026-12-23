@@ -1,0 +1,197 @@
+{
+ "title": "에게아지방 배지",
+ "advancements": [
+  "cbv_aegea:ebadges/badge1",
+  "cbv_aegea:ebadges/badge2",
+  "cbv_aegea:ebadges/badge3",
+  "cbv_aegea:ebadges/badge4",
+  "cbv_aegea:ebadges/badge5",
+  "cbv_aegea:ebadges/badge6",
+  "cbv_aegea:ebadges/badge7",
+  "cbv_aegea:ebadges/badge8"
+ ],
+ "slots": [
+  10,
+  12,
+  14,
+  16,
+  28,
+  30,
+  32,
+  34
+ ],
+ "got": [
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"월계관 배지\", \"color\": \"green\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"미르토스 체육관 · 풀 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 다프니에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7821
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"2번째 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7822
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"3번째 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7823
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"4번째 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7824
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"5번째 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7825
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"6번째 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7826
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"7번째 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7827
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"8번째 배지\", \"color\": \"gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7828
+   }
+  }
+ ],
+ "not": [
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"1번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"미르토스 체육관 · 풀 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 다프니 · 시든 화단 꽃피우기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.15 / 55 / 80 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7921
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"2번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.20 / 58 / 82 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7922
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"3번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.25 / 61 / 84 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7923
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"4번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.30 / 64 / 86 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7924
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"5번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.35 / 67 / 88 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7925
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"6번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.40 / 70 / 90 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7926
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"7번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.45 / 73 / 93 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7927
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"8번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아직 열리지 않은 체육관\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.50 / 75 / 95 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7928
+   }
+  }
+ ]
+}

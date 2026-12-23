@@ -1,0 +1,104 @@
+{
+ "e_g1_clio": {
+  "name": "향초 조향사 클리오",
+  "team": [
+   "fomantis 12",
+   "cottonee 13",
+   "deerling 13"
+  ]
+ },
+ "e_g1_clio_t2": {
+  "name": "향초 조향사 클리오",
+  "team": [
+   "lurantis 50",
+   "roserade 50",
+   "leavanny 51"
+  ]
+ },
+ "e_g1_clio_t3": {
+  "name": "향초 조향사 클리오",
+  "team": [
+   "lurantis 76",
+   "roserade 76",
+   "leavanny 76",
+   "venusaur 77"
+  ]
+ },
+ "e_g1_daphne": {
+  "name": "관장 다프니",
+  "team": [
+   "skiddo 13",
+   "petilil 14",
+   "dolliv 15 (cobblemon:sitrus_berry)"
+  ]
+ },
+ "e_g1_daphne_t2": {
+  "name": "관장 다프니",
+  "team": [
+   "gogoat 52",
+   "tsareena 52",
+   "lilligant 53",
+   "whimsicott 53",
+   "arboliva 55 (cobblemon:sitrus_berry)"
+  ]
+ },
+ "e_g1_daphne_t3": {
+  "name": "관장 다프니",
+  "team": [
+   "sawsbuck 77",
+   "gogoat 78",
+   "tsareena 78",
+   "lilligant 78",
+   "whimsicott 79",
+   "arboliva 80 (cobblemon:miracle_seed)"
+  ]
+ },
+ "e_g1_sophia": {
+  "name": "정원 견습생 소피아",
+  "team": [
+   "smoliv 10",
+   "petilil 11"
+  ]
+ },
+ "e_g1_sophia_t2": {
+  "name": "정원 견습생 소피아",
+  "team": [
+   "arboliva 47",
+   "lilligant 47",
+   "whimsicott 48"
+  ]
+ },
+ "e_g1_sophia_t3": {
+  "name": "정원 견습생 소피아",
+  "team": [
+   "arboliva 72",
+   "lilligant 72",
+   "whimsicott 73",
+   "meganium 73"
+  ]
+ },
+ "e_g1_yannis": {
+  "name": "포도밭 일꾼 야니스",
+  "team": [
+   "skiddo 12",
+   "bounsweet 12"
+  ]
+ },
+ "e_g1_yannis_t2": {
+  "name": "포도밭 일꾼 야니스",
+  "team": [
+   "gogoat 49",
+   "tsareena 48",
+   "sawsbuck 49"
+  ]
+ },
+ "e_g1_yannis_t3": {
+  "name": "포도밭 일꾼 야니스",
+  "team": [
+   "gogoat 74",
+   "tsareena 74",
+   "sawsbuck 74",
+   "torterra 75"
+  ]
+ }
+}

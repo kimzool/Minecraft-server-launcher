@@ -1,0 +1,71 @@
+{
+ "_설명": "config/cbv/regions.json 의 에게아 줄을 이것으로 바꿔요(앞서 넣은 줄 덮어쓰기). 바뀐 점: 미르토스 포켓몬센터 추가, gym_dims 추가, badges 파일 이름(badges_aegea.json 을 같은 폴더에). open 은 그대로 false.",
+ "region": {
+  "id": "aegea",
+  "code": 3,
+  "name": "에게아지방",
+  "color": "aqua",
+  "icon": "cobblemon:premier_ball",
+  "open": false,
+  "desc": [
+   "하얀 집과 파란 바다, 유적의 지방",
+   "시작 마을: 올리바마을",
+   "체육관 배지 8개에 도전해요"
+  ],
+  "arrive": {
+   "dim": "cbv:aegea",
+   "x": 300.5,
+   "y": 75,
+   "z": 1262.5,
+   "yaw": 0,
+   "place": "올리바마을"
+  },
+  "fallback": {
+   "x": 300.5,
+   "y": 75,
+   "z": 1258.5
+  },
+  "badges": "badges_aegea.json",
+  "centers": [
+   {
+    "id": "oliva",
+    "name": "올리바마을",
+    "box": [
+     292,
+     75,
+     1237,
+     308,
+     78,
+     1245
+    ],
+    "pos": [
+     300,
+     75,
+     1243
+    ],
+    "yaw": 180
+   },
+   {
+    "id": "myrtos",
+    "name": "미르토스시티",
+    "box": [
+     482,
+     78,
+     1094,
+     489,
+     81,
+     1106
+    ],
+    "pos": [
+     488,
+     78,
+     1100
+    ],
+    "yaw": -90
+   }
+  ],
+  "gym_dims": [
+   "cbv:aegea_gym"
+  ]
+ }
+}
