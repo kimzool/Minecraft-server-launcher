@@ -1,0 +1,345 @@
+{
+ "legends": [
+  {
+   "id": "rayquaza",
+   "name": "레쿠쟈",
+   "pokemon": "rayquaza level=65",
+   "dim": "cbv:albia",
+   "pos": [
+    320.5,
+    119,
+    280.5
+   ],
+   "yaw": 0,
+   "radius": 10,
+   "keep": 40,
+   "title": "lgd_rayquaza",
+   "region_name": "알비아지방",
+   "moves": [
+    "dragonascent",
+    "extremespeed",
+    "dragonpulse",
+    "airslash"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.alg.champ",
+     "cbv.q.sk_f5"
+    ],
+    "lead_type": "flying",
+    "party": [
+     "kyogre",
+     "groudon"
+    ]
+   },
+   "when": {
+    "weather": "any"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✦",
+    "subtitle": "구름이 갈라지고 푸른 용이 내려온다",
+    "sound": "minecraft:entity.ender_dragon.growl"
+   },
+   "refuse": "구름 너머에서 무언가 내려다볼 뿐이다. 비행 포켓몬을 앞세우고 바다와 땅의 두 친구를 모두 데리고 있어야 할 것 같다.",
+   "note": {
+    "title": "하늘의 중재자",
+    "need_tags": [
+     "cbv.alg.champ"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "그레이스 박사: 북서쪽 바다의 구름 탑에 비문이 있다. '둘을 데려온 자에게만 하늘이 내려온다.'",
+      "auto_tags": [
+       "cbv.q.sk_log"
+      ],
+      "auto_line": "그레이스 박사의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "f1",
+      "text": "구름 탑 1층: 첫째, 하늘은 듣는다.",
+      "auto_tags": [
+       "cbv.q.sk_f1"
+      ],
+      "auto_line": "1층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f2",
+      "text": "구름 탑 2층: 둘째, 하늘은 기다린다.",
+      "auto_tags": [
+       "cbv.q.sk_f2"
+      ],
+      "auto_line": "2층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f3",
+      "text": "구름 탑 3층: 셋째, 하늘은 가운데 선다.",
+      "auto_tags": [
+       "cbv.q.sk_f3"
+      ],
+      "auto_line": "3층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f4",
+      "text": "구름 탑 4층: 넷째, 하늘은 운다.",
+      "auto_tags": [
+       "cbv.q.sk_f4"
+      ],
+      "auto_line": "4층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f5",
+      "text": "구름 탑 5층: 다섯째, 하늘은 내려온다. 비행 포켓몬을 앞세우고 바다와 땅의 두 친구를 모두 데리고 옥상에 서자.",
+      "auto_tags": [
+       "cbv.q.sk_f5"
+      ],
+      "auto_line": "5층 수도승의 말이 전설 노트에 적혔다."
+     }
+    ]
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "구름 탑 꼭대기에서 바다와 땅과 하늘이 다시 만났다.",
+    "catch": "하늘의 중재자가 내 곁으로 내려왔다.",
+    "release": "그 포켓몬을 다시 구름 위로 돌려보냈다."
+   }
+  },
+  {
+   "id": "reshiram",
+   "name": "레시라무",
+   "pokemon": "reshiram level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    700.5,
+    89,
+    450.5
+   ],
+   "yaw": -90,
+   "radius": 10,
+   "keep": 40,
+   "title": "lgd_reshiram",
+   "region_name": "알비아지방",
+   "moves": [
+    "blueflare",
+    "fusionflare",
+    "dragonpulse",
+    "extrasensory"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.alg.champ",
+     "cbv.q.tw_ts"
+    ],
+    "lead_type": "fire"
+   },
+   "when": {
+    "time": [
+     4000,
+     8000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "☀",
+    "subtitle": "흰 깃털이 햇빛 속에서 천천히 펼쳐진다",
+    "sound": "minecraft:entity.blaze.ambient"
+   },
+   "refuse": "받침 위로 바람만 지나간다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "두 왕자 · 진실의 길",
+    "need_tags": [
+     "cbv.alg.champ"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "성당지기 셉티머스: 왕관 성당의 창 네 장에 쌍둥이 왕자의 이야기가 있다. 순서는 뒤섞여 있다.",
+      "auto_tags": [
+       "cbv.q.tw_log"
+      ],
+      "auto_line": "셉티머스의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "w4",
+      "text": "창 네 장: 회색 용 한 마리와 왕도를 세웠다. 진실과 이상으로 갈라서자 용도 희고 검게 나뉘었다. 이레를 싸운 두 용은 지쳐 돌이 되었다.",
+      "auto_tags": [
+       "cbv.q.tw_w4"
+      ],
+      "auto_line": "창 네 장의 이야기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "book",
+      "text": "왕국 연대기: 형의 이름은 에드릭, 동생의 이름은 테런스. 옛 성벽 서쪽 끝은 형을, 동쪽 끝은 동생을 기린다.",
+      "auto_tags": [
+       "cbv.q.tw_book"
+      ],
+      "auto_line": "왕국 연대기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "t",
+      "text": "성벽 연구가 에번: 서쪽 끝 받침에는 '본 대로 말하라'라고 새겨져 있다. 좌표로는 700, 450쯤이다.",
+      "auto_tags": [
+       "cbv.q.tw_t"
+      ],
+      "auto_line": "진실의 길이 전설 노트에 적혔다."
+     },
+     {
+      "id": "lead",
+      "text": "진실의 기사 로웨나: 있는 그대로를 비추는 한낮, 불과 친한 이를 맨 앞에 세우자.",
+      "auto_tags": [
+       "cbv.q.tw_ts"
+      ],
+      "auto_line": "로웨나의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「흰 돌」을 받았다. 맑은 한낮 돌을 지니고 옛 성벽 서쪽 끝 받침 앞에 서자."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:quartz",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"흰 돌\", \"color\": \"#F8FAFC\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"햇빛을 받으면 안쪽이 불씨처럼 밝아지는 돌\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "맑은 한낮 옛 성벽 서쪽 끝에서 진실을 비추는 흰 용과 마주 섰다.",
+    "catch": "에드릭 왕자가 탔던 흰 용이 내 곁에서 불꽃을 밝혔다.",
+    "release": "흰 용을 다시 성벽 서쪽 하늘로 돌려보냈다."
+   }
+  },
+  {
+   "id": "zekrom",
+   "name": "제크로무",
+   "pokemon": "zekrom level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    1300.5,
+    88,
+    450.5
+   ],
+   "yaw": 90,
+   "radius": 10,
+   "keep": 40,
+   "title": "lgd_zekrom",
+   "region_name": "알비아지방",
+   "moves": [
+    "boltstrike",
+    "fusionbolt",
+    "dragonclaw",
+    "crunch"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.alg.champ",
+     "cbv.q.tw_is"
+    ],
+    "lead_type": "electric"
+   },
+   "when": {
+    "weather": "thunder"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "⚡",
+    "subtitle": "먹구름 속에서 검은 날개가 번개를 두른다",
+    "sound": "minecraft:entity.lightning_bolt.thunder"
+   },
+   "refuse": "받침 위로 바람만 지나간다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "두 왕자 · 이상의 길",
+    "need_tags": [
+     "cbv.alg.champ"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "성당지기 셉티머스: 왕관 성당의 창 네 장에 쌍둥이 왕자의 이야기가 있다. 순서는 뒤섞여 있다.",
+      "auto_tags": [
+       "cbv.q.tw_log"
+      ],
+      "auto_line": "셉티머스의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "w4",
+      "text": "창 네 장: 회색 용 한 마리와 왕도를 세웠다. 진실과 이상으로 갈라서자 용도 희고 검게 나뉘었다. 이레를 싸운 두 용은 지쳐 돌이 되었다.",
+      "auto_tags": [
+       "cbv.q.tw_w4"
+      ],
+      "auto_line": "창 네 장의 이야기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "book",
+      "text": "왕국 연대기: 형의 이름은 에드릭, 동생의 이름은 테런스. 옛 성벽 서쪽 끝은 형을, 동쪽 끝은 동생을 기린다.",
+      "auto_tags": [
+       "cbv.q.tw_book"
+      ],
+      "auto_line": "왕국 연대기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "i",
+      "text": "성벽 연구가 에번: 동쪽 끝 받침에는 '바라는 대로 걸어라'라고 새겨져 있다. 좌표로는 1300, 450쯤이다.",
+      "auto_tags": [
+       "cbv.q.tw_i"
+      ],
+      "auto_line": "이상의 길이 전설 노트에 적혔다."
+     },
+     {
+      "id": "lead",
+      "text": "이상의 기사 가레스: 천둥 치는 날, 번개와 친한 이를 맨 앞에 세우자.",
+      "auto_tags": [
+       "cbv.q.tw_is"
+      ],
+      "auto_line": "가레스의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「검은 돌」을 받았다. 천둥 치는 날 돌을 지니고 옛 성벽 동쪽 끝 받침 앞에 서자."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:flint",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"검은 돌\", \"color\": \"#64748B\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"손끝에 작은 번개가 튀는 돌\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "천둥 치는 날 옛 성벽 동쪽 끝에서 이상을 좇는 검은 용과 마주 섰다.",
+    "catch": "테런스 왕자가 탔던 검은 용이 내 곁에서 번개를 둘렀다.",
+    "release": "검은 용을 다시 성벽 동쪽 하늘로 돌려보냈다."
+   }
+  }
+ ]
+}

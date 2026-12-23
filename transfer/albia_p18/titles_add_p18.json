@@ -1,0 +1,82 @@
+[
+ {
+  "id": "lgd_rayquaza",
+  "name": "✦ 하늘의 중재자를 부른 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "구름 탑 꼭대기에서 바다와 땅을 말린 하늘의 용을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#064E3B",
+   "#10B981",
+   "#FDE047"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "albia_three_witness",
+  "name": "❖ 하늘과 땅과 바다의 증인",
+  "grade": "legend",
+  "hidden": true,
+  "desc": "바다의 주인, 땅의 거인, 하늘의 중재자를 모두 만났다.",
+  "gradient": [
+   "#2563EB",
+   "#DC2626",
+   "#10B981"
+  ],
+  "condition": {
+   "type": "key",
+   "key": "key:albia:sky"
+  }
+ },
+ {
+  "id": "lgd_reshiram",
+  "name": "☀ 진실의 불꽃을 밝힌 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "옛 성벽 서쪽 끝에서 진실의 흰 용을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#F8FAFC",
+   "#FDBA74",
+   "#F97316"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_zekrom",
+  "name": "⚡ 이상의 번개를 부른 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "옛 성벽 동쪽 끝에서 이상의 검은 용을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#1E293B",
+   "#3B82F6",
+   "#67E8F9"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "albia_two_witness",
+  "name": "❖ 진실과 이상의 증인",
+  "grade": "legend",
+  "hidden": true,
+  "desc": "갈라선 두 왕자의 이야기를 끝맺고 다섯 번째 창이 채워지는 것을 보았다.",
+  "gradient": [
+   "#F8FAFC",
+   "#FACC15",
+   "#334155"
+  ],
+  "condition": {
+   "type": "key",
+   "key": "key:albia:two"
+  }
+ }
+]
