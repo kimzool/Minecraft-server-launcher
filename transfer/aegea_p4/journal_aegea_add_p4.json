@@ -1,0 +1,106 @@
+{
+ "_설명": "journal.json 에 더할 P4 줄. places 5줄(미르토스, 2번 도로, 사진 명소 3), advancements 스탬프 1줄. 이미 넣은 올리바 줄은 그대로 두고 추가만 해요. 2번 도로와 포도밭 언덕은 배지 1개가 있어야 들어가요(체육관 1을 열기 전에는 관리자만 통과).",
+ "places": [
+  {
+   "id": "myrtos",
+   "region": "aegea",
+   "name": "미르토스시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    435,
+    1025,
+    605,
+    1175
+   ],
+   "need_badges": 0,
+   "lines": [
+    "도금양 정원과 포도의 도시 미르토스에 도착했다.",
+    "초록 유리 돔이 빛나는 미르토스시티를 처음 걸었다."
+   ]
+  },
+  {
+   "id": "aegea_r2",
+   "region": "aegea",
+   "name": "2번 도로 · 포도밭 돌담길",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    606,
+    1110,
+    700,
+    1232
+   ],
+   "need_badges": 1,
+   "lines": [
+    "돌담 포도밭 사이로 난 오르막길을 걸었다.",
+    "사이프러스가 줄지은 포도밭 길을 따라 걸었다."
+   ]
+  },
+  {
+   "id": "spot_my_gym",
+   "region": "aegea",
+   "name": "초록 돔 체육관 앞",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    522,
+    1071,
+    524,
+    1073
+   ],
+   "need_badges": 0,
+   "lines": [
+    "햇빛 받은 초록 유리 돔과 하얀 기둥 앞에 섰다.",
+    "미르토스 체육관 열주 앞에서 온실 돔을 올려다보았다."
+   ]
+  },
+  {
+   "id": "spot_my_fountain",
+   "region": "aegea",
+   "name": "도금양 분수 정원",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    519,
+    1112,
+    521,
+    1114
+   ],
+   "need_badges": 0,
+   "lines": [
+    "도금양 울타리에 둘러싸인 분수 정원을 거닐었다.",
+    "분수에 떠 있는 꽃잎을 한참 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_r2_vine",
+   "region": "aegea",
+   "name": "포도밭 언덕",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    654,
+    1181,
+    656,
+    1183
+   ],
+   "need_badges": 1,
+   "lines": [
+    "돌담 포도밭 사이 언덕에서 미르토스를 돌아보았다.",
+    "사이프러스가 줄지은 포도밭 길을 걸었다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.myrtos",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "미르토스시티 스탬프",
+   "lines": [
+    "미르토스시티 스탬프대에서 도금양 꽃 도장을 찍었다."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P4 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "aegea_myrtle_garden",
+   "name": "✿ 도금양 정원의 손님",
+   "grade": "common",
+   "desc": "도금양 정원과 포도의 도시 미르토스에 들렀다.",
+   "condition": {
+    "type": "key",
+    "key": "place:myrtos"
+   }
+  },
+  {
+   "id": "aegea_vineyard_rain",
+   "name": "☂ 포도밭의 빗소리",
+   "grade": "rare",
+   "desc": "비 오는 날 2번 도로 포도밭 시렁 아래에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     650,
+     80,
+     1158,
+     676,
+     95,
+     1176
+    ],
+    "weather": "rain",
+    "time": "any",
+    "need_badges": 1
+   },
+   "hidden": true
+  }
+ ]
+}

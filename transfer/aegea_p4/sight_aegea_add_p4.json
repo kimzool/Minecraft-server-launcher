@@ -1,0 +1,69 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 4줄을 더해요 (올리바 3줄 포함 다른 줄은 그대로).",
+ "trainers": [
+  {
+   "id": "picnicker_alicia_0280",
+   "route": "aegea_r2",
+   "name": "피크닉 소녀 아이린",
+   "dim": "cbv:aegea",
+   "pos": [
+    614.5,
+    78,
+    1150.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "포도밭 소풍 왔어! 도시락 먹기 전에 한 판!",
+   "win": "졌다! 포도 한 송이 줄게.",
+   "lose": "이겼다! 이제 도시락 먹어야지."
+  },
+  {
+   "id": "worker_brendon_0461",
+   "route": "aegea_r2",
+   "name": "포도밭 일꾼 디오",
+   "dim": "cbv:aegea",
+   "pos": [
+    633.5,
+    80,
+    1166.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "포도 따다가 쉬는 참이야. 몸 좀 풀어 볼까!",
+   "win": "허리가 아파서 그래, 허리가...",
+   "lose": "수확철 일꾼의 힘이다!"
+  },
+  {
+   "id": "camper_chris_0094",
+   "route": "aegea_r2",
+   "name": "캠퍼 레온",
+   "dim": "cbv:aegea",
+   "pos": [
+    660.5,
+    88,
+    1189.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "사이프러스 아래에서 야영 중이야. 심심하던 참이었어!",
+   "win": "텐트로 돌아가서 다시 연습해야겠다.",
+   "lose": "캠프파이어처럼 뜨거운 승부였어!"
+  },
+  {
+   "id": "aroma_lady_angela_039e",
+   "route": "aegea_r2",
+   "name": "아로마 아가씨 미르토",
+   "dim": "cbv:aegea",
+   "pos": [
+    678.5,
+    91,
+    1201.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "페트라에 가는 길이야? 그 전에 꽃향기 승부!",
+   "win": "향기에 취한 건 나였네...",
+   "lose": "꽃향기에 정신을 잃었구나?"
+  }
+ ]
+}
