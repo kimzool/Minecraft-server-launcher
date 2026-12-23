@@ -1,0 +1,8 @@
+{
+ "_comment": "월드마다 따로 거는 경계. half 는 중심에서 끝까지의 블록 수(3000 이면 6000x6000). enabled 를 바꾸고 /cbvcore reload 하면 바로 적용돼요.",
+ "enabled": true,
+ "vanilla_villages": true,
+ "worlds": {
+  "minecraft:overworld": { "x": 0, "z": 0, "half": 3000 }
+ }
+}
