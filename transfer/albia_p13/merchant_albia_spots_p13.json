@@ -1,0 +1,22 @@
+{
+ "_설명": "merchant.albia.json 의 spots 에 더할 스켈레이섬 자리 1곳.",
+ "spots": [
+  {
+   "id": "albia_skelay",
+   "name": "우물가 노점",
+   "place": "스켈레이섬",
+   "dim": "cbv:albia",
+   "pos": [
+    83,
+    74,
+    1433
+   ],
+   "yaw": 90,
+   "need_badges": 1,
+   "greet": [
+    "이 섬까지 배를 타고 오느라 멀미가 다 났어.",
+    "섬사람들이 청어랑 바꾸자는데, 난 돈이 더 좋거든."
+   ]
+  }
+ ]
+}

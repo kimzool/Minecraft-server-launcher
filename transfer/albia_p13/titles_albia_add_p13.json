@@ -1,0 +1,15 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P13 칭호 1개 (key 조건).",
+ "titles": [
+  {
+   "id": "albia_herring",
+   "name": "🐟 청어 축제의 손님",
+   "grade": "common",
+   "desc": "스켈레이섬 청어 축제를 준비해 섬사람들과 한 상에 앉았다.",
+   "condition": {
+    "type": "key",
+    "key": "side:albia:herring"
+   }
+  }
+ ]
+}

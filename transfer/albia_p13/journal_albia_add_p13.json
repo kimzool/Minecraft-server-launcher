@@ -1,0 +1,52 @@
+{
+ "_설명": "journal.json 에 더할 P13 줄. places 에 2줄, advancements 에 스탬프 1줄. 추가만 해요.",
+ "places": [
+  {
+   "id": "albia_skelay",
+   "region": "albia",
+   "name": "스켈레이섬",
+   "kind": "town",
+   "dim": "cbv:albia",
+   "box": [
+    4,
+    1376,
+    124,
+    1485
+   ],
+   "need_badges": 1,
+   "lines": [
+    "나룻배를 타고 청어잡이 섬 스켈레이에 닿았다.",
+    "훈제 청어 냄새와 바닷바람이 먼저 반겨 주었다."
+   ]
+  },
+  {
+   "id": "spot_sk_hill",
+   "region": "albia",
+   "name": "바람 언덕 전망",
+   "kind": "spot",
+   "dim": "cbv:albia",
+   "box": [
+    41,
+    1455,
+    43,
+    1457
+   ],
+   "need_badges": 1,
+   "lines": [
+    "섬 언덕에 올라 끝없는 서쪽 바다를 바라보았다.",
+    "바람에 눕는 풀밭 너머로 지붕 여섯 개가 옹기종기 보였다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.albia.skelay",
+   "type": "stamp",
+   "region": "albia",
+   "name": "스켈레이섬 스탬프",
+   "lines": [
+    "스켈레이섬 스탬프대에서 청어 도장을 찍었다."
+   ]
+  }
+ ]
+}
