@@ -65,3 +65,5 @@
 - RCT 팀 JSON에 `"gimmicks": {"tera": "<타입>"}`를 넣었어요(한울 체육관과 같은 방식). 서버 Mega Showdown 설정에서 terastallization이 켜져 있어야 해요.
 - 플레이어 테라 오브(mega_showdown:tera_orb)는 김줄 님 결정대로 스토리 이벤트에서 줘요.
   - 줄 때 부를 함수 `cbv_aegea:ebadge/tera_orb`만 만들어 두었고, 지금은 아무 데서도 부르지 않아요.
+  - 오브는 액세서리 칸에 껴야 쓸 수 있어요. 함수의 안내 문구에 넣었어요.
+- 라이브 설정 확인: terastallization true.
