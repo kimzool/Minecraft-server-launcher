@@ -1,0 +1,1550 @@
+{
+ "_설명": "지방 이벤트. gap_hours 가운데 하나를 무작위로 골라 그 시간 뒤에 하나가 떠요. minutes 동안 열리고 warn_minutes 전에 알려요. quiet 시간에는 새로 띄우지 않아요. 접속자가 없으면 건너뛰어요. kinds: clown(피에로)·boss(필드 보스)·swarm(대량 발생)·lost(길 잃은 포켓몬), enabled 켜기·끄기, weight 나올 확률의 무게. {pokemon}{이/가} 처럼 쓰면 받침에 맞는 조사가 붙어요. boss: level_bonus 야생 최고 레벨에 더하는 값(갈 수 있는 접속자의 레벨 상한은 넘지 않아요), perfect_ivs 31인 개체값 수, hp_per_extra_player 갈 수 있는 접속자 한 명이 늘 때마다 늘어나는 보스 체력, min_share 보상을 받는 데 필요한 피해 비율. swarm: shiny_one_in 이로치 확률(보통은 8192분의 1). rewards: 묶음마다 chance 확률, rolls 개수, items 무게. shards 는 빛조각. regions.spots: 자리마다 필요한 배지, 레벨, 포켓몬, 가까운 포켓몬센터(home). not 은 그 자리에 띄우지 않을 종류. 아직 안 열린 지방은 저절로 빠져요. 관리자: /cbvevent status|start|stop|next|on|off|weight. 고친 뒤 /cbvcore reload.",
+ "enabled": true,
+ "timezone": "Asia/Seoul",
+ "gap_hours": [
+  2,
+  3
+ ],
+ "minutes": 30,
+ "warn_minutes": 5,
+ "quiet": {
+  "from": "20:00",
+  "to": "21:00"
+ },
+ "kinds": {
+  "clown": {
+   "enabled": true,
+   "weight": 25,
+   "hidden_chance": 0.1,
+   "announce": "{region}에 피에로가 출현했습니다!",
+   "warn": "{region}의 피에로가 {n}분 뒤에 떠납니다.",
+   "end": "{region}의 피에로가 떠났습니다.",
+   "journal": "{place}에서 피에로를 만나 신기한 마술을 보았다."
+  },
+  "boss": {
+   "enabled": true,
+   "weight": 25,
+   "level_bonus": 10,
+   "perfect_ivs": 4,
+   "hp_per_extra_player": 0.5,
+   "hp_max_scale": 3,
+   "min_share": 0.1,
+   "announce": "{region}에 필드 보스: {pokemon}{이/가} 출현했습니다!",
+   "warn": "{region}의 필드 보스 {pokemon}{이/가} {n}분 뒤에 사라집니다.",
+   "end": "{region}의 필드 보스 {pokemon}{이/가} 사라졌습니다.",
+   "win": "{region}의 필드 보스 {pokemon}{이/가} 쓰러졌습니다!",
+   "journal": "{place}에서 우두머리 {pokemon}{을/를} 쓰러뜨렸다.",
+   "rewards": [
+    {
+     "rolls": [
+      1,
+      2
+     ],
+     "items": [
+      {
+       "item": "cobblemon:exp_candy_m",
+       "count": [
+        2,
+        4
+       ],
+       "weight": 20
+      },
+      {
+       "item": "cobblemon:exp_candy_l",
+       "count": [
+        1,
+        2
+       ],
+       "weight": 14
+      },
+      {
+       "item": "cobblemon:exp_candy_xl",
+       "count": 1,
+       "weight": 5
+      },
+      {
+       "item": "cobblemon:rare_candy",
+       "count": 1,
+       "weight": 8
+      },
+      {
+       "item": "cobblemon:protector",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:metal_coat",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:dragon_scale",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:electirizer",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:magmarizer",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:upgrade",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:dubious_disc",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:reaper_cloth",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:razor_claw",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:razor_fang",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:sachet",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:whipped_dream",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:prism_scale",
+       "count": 1,
+       "weight": 3
+      },
+      {
+       "item": "cobblemon:leftovers",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:life_orb",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:kings_rock",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:focus_sash",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:assault_vest",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:rocky_helmet",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:expert_belt",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:eviolite",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:choice_band",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:choice_specs",
+       "count": 1,
+       "weight": 2
+      },
+      {
+       "item": "cobblemon:choice_scarf",
+       "count": 1,
+       "weight": 2
+      }
+     ]
+    },
+    {
+     "chance": 0.1,
+     "rolls": 1,
+     "items": [
+      {
+       "item": "minecraft:iron_nugget",
+       "components": {
+        "minecraft:custom_name": "{\"text\":\"은색병뚜껑\",\"color\":\"white\",\"italic\":false}",
+        "minecraft:lore": [
+         "{\"text\":\"병뚜껑 장인에게 가져가면 포켓몬 능력 하나의\",\"color\":\"gray\",\"italic\":false}",
+         "{\"text\":\"개체값을 최고(31)로 단련해 줘요.\",\"color\":\"gray\",\"italic\":false}"
+        ],
+        "minecraft:custom_data": {
+         "cbv_cap": "silver"
+        },
+        "minecraft:custom_model_data": 7701,
+        "minecraft:enchantment_glint_override": true,
+        "minecraft:rarity": "rare"
+       },
+       "count": 1,
+       "weight": 30
+      },
+      {
+       "item": "cobblemon:ability_capsule",
+       "count": 1,
+       "weight": 30
+      },
+      {
+       "shards": [
+        1,
+        2
+       ],
+       "weight": 40
+      }
+     ]
+    },
+    {
+     "chance": 0.01,
+     "rolls": 1,
+     "items": [
+      {
+       "item": "minecraft:gold_nugget",
+       "components": {
+        "minecraft:custom_name": "{\"text\":\"금색병뚜껑\",\"color\":\"gold\",\"italic\":false}",
+        "minecraft:lore": [
+         "{\"text\":\"병뚜껑 장인에게 가져가면 포켓몬 모든 능력의\",\"color\":\"gray\",\"italic\":false}",
+         "{\"text\":\"개체값을 최고(31)로 단련해 줘요.\",\"color\":\"gray\",\"italic\":false}"
+        ],
+        "minecraft:custom_data": {
+         "cbv_cap": "gold"
+        },
+        "minecraft:custom_model_data": 7702,
+        "minecraft:enchantment_glint_override": true,
+        "minecraft:rarity": "epic"
+       },
+       "count": 1,
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "swarm": {
+   "enabled": true,
+   "weight": 25,
+   "radius": 24,
+   "max_alive": 8,
+   "every_seconds": 6,
+   "shiny_one_in": 4096,
+   "announce": "{region}에 {pokemon}{이/가} 대량 발생했습니다!",
+   "warn": "{region}의 {pokemon} 대량 발생이 {n}분 뒤에 끝납니다.",
+   "end": "{region}의 {pokemon} 대량 발생이 끝났습니다."
+  },
+  "lost": {
+   "enabled": true,
+   "weight": 25,
+   "lose_distance": 40,
+   "announce": "{region}에서 길 잃은 {pokemon}{이/가} 울고 있습니다.",
+   "warn": "{region}의 길 잃은 {pokemon}{이/가} {n}분 뒤에 떠납니다.",
+   "end": "{region}의 {pokemon}{은/는} 무사히 집으로 돌아갔습니다.",
+   "accept": [
+    "다친 {pokemon}{이/가} 조심스럽게 따라나선다. {home}의 포켓몬센터까지 데려다주자. 순간이동을 하면 놓친다.",
+    "{pokemon}{이/가} 옷자락을 살짝 문다. 같이 가고 싶은 모양이다. {home}의 포켓몬센터로 가자. 순간이동을 하면 놓친다.",
+    "{pokemon}{은/는} 다리를 절고 있다. 천천히 {home}의 포켓몬센터까지 데려다주자. 순간이동을 하면 놓친다."
+   ],
+   "walking": [
+    "{pokemon}{이/가} 뒤를 졸졸 따라온다. {home}까지 얼마 남지 않았다.",
+    "{pokemon}{이/가} 작은 소리로 운다. {home}까지 데려다주자."
+   ],
+   "again": [
+    "이미 한 마리를 데려다줬다. 뿌듯하다."
+   ],
+   "lose": [
+    "{pokemon}{을/를} 놓쳤다. 처음 있던 곳으로 돌아간 것 같다."
+   ],
+   "arrive": [
+    "{home}에 도착했다. 간호순이 {pokemon}{을/를} 안아 들었다. \"데려와 줘서 고마워요. 금방 나을 거예요.\"",
+    "{pokemon}{이/가} 한 번 돌아보고 포켓몬센터로 들어갔다. {home}의 간호순이 작은 꾸러미를 건넸다."
+   ],
+   "journal": "길 잃은 {pokemon}{을/를} 마을까지 데려다주었다.",
+   "rewards": [
+    {
+     "rolls": [
+      1,
+      2
+     ],
+     "items": [
+      {
+       "item": "cobblemon:exp_candy_s",
+       "count": [
+        3,
+        6
+       ],
+       "weight": 30
+      },
+      {
+       "item": "cobblemon:exp_candy_m",
+       "count": [
+        1,
+        3
+       ],
+       "weight": 25
+      },
+      {
+       "item": "cobblemon:rare_candy",
+       "count": [
+        1,
+        2
+       ],
+       "weight": 20
+      },
+      {
+       "item": "cobblemon:sitrus_berry",
+       "count": [
+        2,
+        4
+       ],
+       "weight": 10
+      },
+      {
+       "item": "cobblemon:lum_berry",
+       "count": [
+        1,
+        2
+       ],
+       "weight": 10
+      }
+     ]
+    },
+    {
+     "chance": 0.25,
+     "rolls": 1,
+     "items": [
+      {
+       "shards": 1,
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "regions": [
+  {
+   "id": "hanul",
+   "dim": "cbv:hanul",
+   "clown": {
+    "name": "피에로 방실이",
+    "entity": "{id:\"cobblemon:npc\",NPCClass:\"cbvcore:clown\",AppliedAspects:[\"model-default\"],NPCPlayerTexture:{Model:\"DEFAULT\",Texture:[B;-119B,80B,78B,71B,13B,10B,26B,10B,0B,0B,0B,13B,73B,72B,68B,82B,0B,0B,0B,64B,0B,0B,0B,64B,8B,6B,0B,0B,0B,-86B,105B,113B,-34B,0B,0B,3B,-90B,73B,68B,65B,84B,120B,-100B,-19B,-102B,-51B,107B,19B,65B,24B,-58B,-97B,-44B,-92B,-60B,16B,-101B,84B,61B,121B,16B,-87B,5B,-87B,32B,5B,9B,-123B,66B,8B,65B,37B,72B,47B,74B,-68B,120B,-16B,32B,-30B,69B,-16B,-36B,-77B,7B,-67B,-44B,-85B,-118B,-24B,69B,-16B,82B,104B,41B,45B,22B,41B,-59B,67B,8B,-15B,96B,-111B,-94B,81B,-22B,-59B,-113B,127B,-96B,-62B,38B,-82B,105B,-52B,-90B,-84B,7B,77B,-70B,-39B,-18B,-50B,-69B,-101B,-103B,97B,-94B,-52B,15B,-62B,-18B,124B,-49B,51B,121B,-25B,-35B,-39B,-68B,-119B,-128B,-96B,-110B,-55B,-39B,-84B,-14B,-79B,-59B,-89B,-52B,-10B,-57B,78B,-100B,-118B,80B,99B,-80B,-40B,-54B,95B,-20B,-114B,127B,-4B,110B,-93B,-101B,63B,51B,127B,7B,0B,80B,126B,112B,-114B,-85B,-1B,33B,-98B,-58B,-1B,3B,122B,1B,84B,79B,64B,53B,122B,1B,84B,79B,64B,53B,122B,1B,84B,79B,64B,53B,-47B,-43B,-55B,105B,59B,29B,-117B,1B,0B,12B,-53B,-126B,-41B,61B,-117B,-51B,75B,-41B,61B,-37B,116B,-18B,-87B,-2B,15B,39B,19B,-35B,-66B,-68B,-98B,-13B,-8B,56B,-57B,28B,-97B,58B,39B,60B,118B,-76B,-9B,42B,-113B,6B,17B,63B,85B,90B,-14B,28B,124B,35B,95B,100B,-118B,7B,64B,-106B,-85B,38B,82B,-55B,-28B,108B,-65B,-55B,25B,-106B,-123B,-62B,-21B,23B,-52B,14B,54B,-14B,69B,95B,113B,-99B,123B,86B,121B,-2B,97B,12B,-55B,108B,57B,98B,86B,114B,-74B,-118B,43B,90B,-26B,-74B,-19B,-11B,89B,-99B,-100B,-74B,43B,-103B,-100B,-35B,50B,-73B,-19B,107B,-113B,-74B,-10B,-107B,119B,-14B,-100B,-11B,88B,-3B,84B,50B,57B,-49B,123B,96B,-17B,-72B,-19B,119B,-91B,-32B,105B,31B,-11B,43B,112B,-102B,-24B,-13B,91B,19B,-104B,56B,121B,6B,75B,35B,105B,0B,64B,-79B,110B,-32B,-45B,-105B,15B,-80B,126B,126B,39B,77B,-103B,-38B,2B,-107B,76B,-50B,-50B,-66B,45B,71B,-4B,-82B,-108B,0B,-34B,-10B,-52B,-89B,-128B,97B,89B,0B,-128B,-99B,-123B,21B,84B,-85B,-91B,110B,126B,-75B,90B,-62B,-50B,-62B,-54B,-66B,122B,-84B,126B,-4B,22B,-126B,53B,-7B,32B,-33B,32B,111B,-5B,72B,-53B,-36B,38B,43B,125B,-50B,94B,-58B,120B,101B,-103B,-52B,-21B,-121B,-31B,-28B,81B,-82B,-73B,57B,94B,2B,45B,0B,-16B,71B,-80B,19B,17B,-30B,-127B,1B,88B,0B,119B,70B,-77B,97B,48B,23B,36B,-98B,72B,51B,39B,60B,117B,99B,-39B,-114B,39B,70B,-10B,-27B,55B,27B,117B,-60B,19B,35B,-35B,-85B,95B,57B,-11B,126B,-1B,38B,123B,-34B,62B,20B,-35B,-13B,59B,-29B,107B,-117B,61B,-27B,-61B,-15B,100B,-88B,5B,21B,126B,18B,100B,-119B,11B,82B,78B,-31B,20B,47B,2B,-33B,-89B,-128B,40B,40B,113B,97B,-60B,3B,-67B,-89B,-71B,-102B,-39B,-26B,-102B,27B,32B,-7B,93B,64B,-76B,120B,39B,53B,-77B,-115B,84B,-110B,-1B,-5B,-117B,80B,123B,-98B,34B,119B,-69B,-44B,35B,-62B,41B,106B,125B,-18B,44B,0B,-96B,48B,-69B,-23B,-21B,3B,40B,-97B,112B,-1B,-35B,-67B,30B,-77B,-1B,-47B,-74B,66B,-91B,79B,-105B,-42B,-104B,62B,-127B,-37B,2B,-36B,-109B,15B,-21B,3B,-88B,-6B,-18B,61B,31B,54B,77B,33B,-35B,7B,-104B,117B,35B,-108B,-103B,-69B,45B,-62B,-67B,-25B,-99B,102B,31B,36B,-115B,18B,123B,60B,-95B,62B,-96B,-39B,-88B,-9B,-92B,-51B,-70B,-127B,-28B,-33B,-29B,115B,-112B,-6B,44B,-97B,-48B,-113B,-8B,32B,62B,66B,-104B,5B,120B,-19B,109B,74B,124B,16B,95B,80B,-84B,-114B,-63B,-38B,105B,33B,118B,112B,-72B,-101B,23B,46B,93B,102B,-50B,91B,-56B,2B,-8B,-119B,41B,-52B,110B,122B,-42B,11B,-29B,8B,15B,112B,-119B,-89B,-31B,94B,-128B,-80B,94B,61B,108B,-3B,-35B,111B,55B,-79B,-21B,42B,11B,-105B,126B,-58B,-100B,-1B,-64B,63B,5B,-100B,-76B,127B,-103B,92B,105B,47B,-72B,-49B,1B,95B,103B,-82B,50B,-53B,-115B,102B,19B,-23B,120B,60B,112B,127B,-18B,-6B,99B,47B,-25B,1B,0B,-75B,90B,13B,-87B,84B,-86B,-101B,31B,52B,77B,-67B,-69B,68B,47B,20B,-40B,2B,40B,-98B,56B,54B,-111B,123B,-14B,-108B,-8B,-96B,-11B,-5B,21B,31B,4B,97B,79B,1B,89B,-30B,-121B,-122B,-94B,24B,29B,61B,-46B,-109B,23B,54B,-51B,66B,-56B,57B,32B,-88B,24B,-93B,-39B,-20B,-85B,-66B,70B,-93B,-47B,-56B,-126B,-5B,7B,-55B,118B,-85B,-63B,117B,-114B,-96B,-120B,14B,39B,-108B,-2B,104B,74B,-46B,89B,0B,89B,87B,-115B,70B,-93B,-47B,104B,52B,26B,-115B,70B,14B,-62B,-49B,-39B,-68B,-1B,47B,16B,29B,-1B,-89B,24B,-72B,127B,-118B,-118B,-114B,-1B,83B,72B,-113B,13B,-122B,69B,116B,-4B,-97B,98B,-32B,44B,-96B,-125B,-88B,-8B,63B,5B,-9B,126B,-30B,-115B,43B,-68B,47B,92B,-111B,26B,-1B,-89B,80B,110B,1B,-78B,-29B,-1B,20B,-54B,125B,-128B,-20B,-8B,63B,-123B,114B,11B,-24B,32B,43B,-2B,79B,-95B,-36B,2B,100B,-57B,-1B,41B,-108B,91B,0B,-97B,120B,126B,-108B,91B,-128B,-20B,-8B,63B,-123B,114B,11B,112B,34B,35B,-2B,79B,-95B,-4B,28B,-48B,65B,86B,-4B,-97B,-126B,123B,11B,-16B,-2B,-65B,-32B,-43B,-6B,-68B,-44B,-8B,63B,-123B,114B,31B,32B,59B,-2B,79B,-114B,47B,-84B,-89B,127B,-108B,-33B,114B,70B,-119B,-119B,-13B,87B,-42B,-40B,0B,0B,0B,0B,73B,69B,78B,68B,-82B,66B,96B,-126B]},CustomName:'\"피에로 방실이\"',CustomNameVisible:1b}",
+    "greet": [
+     "얼씨구, 손님 오셨네! 신기한 마술 한번 보고 갈래?",
+     "어서 와! 이 방실이가 네 포켓몬을 깜짝 놀라게 해 줄게."
+    ],
+    "done": [
+     "짠! 어때, 마음에 들어?",
+     "얍! 뭐가 나와도 나는 책임 못 진다?"
+    ],
+    "again": [
+     "한 사람에 한 번뿐이야. 다음 장날에 또 보자!"
+    ]
+   },
+   "lost": [
+    "pichu",
+    "azurill",
+    "budew",
+    "riolu",
+    "mareep"
+   ],
+   "spots": [
+    {
+     "id": "h1",
+     "name": "1번 도로",
+     "x": 218,
+     "y": 71,
+     "z": 998,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "furret",
+      "noctowl",
+      "greedent"
+     ],
+     "swarm": [
+      "pidgey",
+      "sentret",
+      "lechonk",
+      "skwovet"
+     ],
+     "home": {
+      "name": "새벽마을",
+      "x": 213,
+      "y": 71,
+      "z": 1109,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h2",
+     "name": "1번 도로",
+     "x": 168,
+     "y": 71,
+     "z": 956,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "furret",
+      "noctowl",
+      "greedent"
+     ],
+     "swarm": [
+      "pidgey",
+      "sentret",
+      "lechonk",
+      "skwovet"
+     ],
+     "home": {
+      "name": "새벽마을",
+      "x": 213,
+      "y": 71,
+      "z": 1109,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h3",
+     "name": "2번 도로",
+     "x": 350,
+     "y": 75,
+     "z": 823,
+     "badges": 0,
+     "levels": [
+      6,
+      10
+     ],
+     "boss": [
+      "beedrill",
+      "butterfree",
+      "leavanny",
+      "victreebel"
+     ],
+     "swarm": [
+      "caterpie",
+      "weedle",
+      "sewaddle",
+      "bellsprout"
+     ],
+     "home": {
+      "name": "솔숲시티",
+      "x": 195,
+      "y": 71,
+      "z": 826,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h4",
+     "name": "3번 도로",
+     "x": 894,
+     "y": 71,
+     "z": 776,
+     "badges": 1,
+     "levels": [
+      10,
+      14
+     ],
+     "boss": [
+      "graveler",
+      "quagsire",
+      "pelipper",
+      "golduck"
+     ],
+     "swarm": [
+      "geodude",
+      "roggenrola",
+      "wooper",
+      "psyduck"
+     ],
+     "home": {
+      "name": "물보라시티",
+      "x": 940,
+      "y": 71,
+      "z": 812,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h5",
+     "name": "3번 도로",
+     "x": 893,
+     "y": 71,
+     "z": 873,
+     "badges": 1,
+     "levels": [
+      10,
+      14
+     ],
+     "boss": [
+      "graveler",
+      "quagsire",
+      "pelipper",
+      "golduck"
+     ],
+     "swarm": [
+      "geodude",
+      "roggenrola",
+      "wooper",
+      "psyduck"
+     ],
+     "home": {
+      "name": "물보라시티",
+      "x": 940,
+      "y": 71,
+      "z": 812,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h6",
+     "name": "4번 도로",
+     "x": 1396,
+     "y": 72,
+     "z": 762,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "manectric",
+      "staraptor",
+      "ampharos",
+      "luxray"
+     ],
+     "swarm": [
+      "shinx",
+      "electrike",
+      "starly",
+      "mareep"
+     ],
+     "home": {
+      "name": "뱃고동항",
+      "x": 1426,
+      "y": 71,
+      "z": 822,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h7",
+     "name": "4번 도로",
+     "x": 1242,
+     "y": 72,
+     "z": 846,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "manectric",
+      "staraptor",
+      "ampharos",
+      "luxray"
+     ],
+     "swarm": [
+      "shinx",
+      "electrike",
+      "starly",
+      "mareep"
+     ],
+     "home": {
+      "name": "뱃고동항",
+      "x": 1426,
+      "y": 71,
+      "z": 822,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h8",
+     "name": "4번 도로",
+     "x": 1386,
+     "y": 72,
+     "z": 848,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "manectric",
+      "staraptor",
+      "ampharos",
+      "luxray"
+     ],
+     "swarm": [
+      "shinx",
+      "electrike",
+      "starly",
+      "mareep"
+     ],
+     "home": {
+      "name": "뱃고동항",
+      "x": 1426,
+      "y": 71,
+      "z": 822,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h9",
+     "name": "5번 도로",
+     "x": 1542,
+     "y": 73,
+     "z": 609,
+     "badges": 3,
+     "levels": [
+      19,
+      24
+     ],
+     "boss": [
+      "golduck",
+      "azumarill",
+      "roserade",
+      "unfezant"
+     ],
+     "swarm": [
+      "marill",
+      "budew",
+      "pidove",
+      "psyduck"
+     ],
+     "home": {
+      "name": "네온시티",
+      "x": 1464,
+      "y": 72,
+      "z": 503,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h10",
+     "name": "5번 도로",
+     "x": 1444,
+     "y": 74,
+     "z": 559,
+     "badges": 3,
+     "levels": [
+      19,
+      24
+     ],
+     "boss": [
+      "golduck",
+      "azumarill",
+      "roserade",
+      "unfezant"
+     ],
+     "swarm": [
+      "marill",
+      "budew",
+      "pidove",
+      "psyduck"
+     ],
+     "home": {
+      "name": "네온시티",
+      "x": 1464,
+      "y": 72,
+      "z": 503,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h11",
+     "name": "6번 도로",
+     "x": 1182,
+     "y": 72,
+     "z": 402,
+     "badges": 4,
+     "levels": [
+      24,
+      29
+     ],
+     "boss": [
+      "quagsire",
+      "toxicroak",
+      "ludicolo",
+      "vileplume",
+      "arbok"
+     ],
+     "swarm": [
+      "croagunk",
+      "lombre",
+      "gloom",
+      "wooper"
+     ],
+     "home": {
+      "name": "들녘시티",
+      "x": 990,
+      "y": 72,
+      "z": 385,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h12",
+     "name": "6번 도로",
+     "x": 1322,
+     "y": 72,
+     "z": 398,
+     "badges": 4,
+     "levels": [
+      24,
+      29
+     ],
+     "boss": [
+      "quagsire",
+      "toxicroak",
+      "ludicolo",
+      "vileplume",
+      "arbok"
+     ],
+     "swarm": [
+      "croagunk",
+      "lombre",
+      "gloom",
+      "wooper"
+     ],
+     "home": {
+      "name": "들녘시티",
+      "x": 990,
+      "y": 72,
+      "z": 385,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h13",
+     "name": "7번 도로",
+     "x": 1029,
+     "y": 72,
+     "z": 90,
+     "badges": 5,
+     "levels": [
+      29,
+      34
+     ],
+     "boss": [
+      "altaria",
+      "jumpluff",
+      "noctowl",
+      "drifblim"
+     ],
+     "swarm": [
+      "swablu",
+      "skiploom",
+      "hoothoot",
+      "drifloon"
+     ],
+     "home": {
+      "name": "하늘타워시티",
+      "x": 1033,
+      "y": 72,
+      "z": 21,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h14",
+     "name": "7번 도로",
+     "x": 1055,
+     "y": 72,
+     "z": 153,
+     "badges": 5,
+     "levels": [
+      29,
+      34
+     ],
+     "boss": [
+      "altaria",
+      "jumpluff",
+      "noctowl",
+      "drifblim"
+     ],
+     "swarm": [
+      "swablu",
+      "skiploom",
+      "hoothoot",
+      "drifloon"
+     ],
+     "home": {
+      "name": "하늘타워시티",
+      "x": 1033,
+      "y": 72,
+      "z": 21,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h15",
+     "name": "불씨섬",
+     "x": 616,
+     "y": 72,
+     "z": 127,
+     "badges": 6,
+     "levels": [
+      34,
+      39
+     ],
+     "boss": [
+      "magcargo",
+      "camerupt",
+      "rapidash",
+      "houndoom",
+      "coalossal"
+     ],
+     "swarm": [
+      "slugma",
+      "numel",
+      "ponyta",
+      "houndour"
+     ],
+     "home": {
+      "name": "불씨섬",
+      "x": 607,
+      "y": 72,
+      "z": 96,
+      "radius": 10
+     },
+     "not": [
+      "lost"
+     ]
+    },
+    {
+     "id": "h16",
+     "name": "불씨섬",
+     "x": 430,
+     "y": 72,
+     "z": -53,
+     "badges": 6,
+     "levels": [
+      34,
+      39
+     ],
+     "boss": [
+      "magcargo",
+      "camerupt",
+      "rapidash",
+      "houndoom",
+      "coalossal"
+     ],
+     "swarm": [
+      "slugma",
+      "numel",
+      "ponyta",
+      "houndour"
+     ],
+     "home": {
+      "name": "불씨섬",
+      "x": 607,
+      "y": 72,
+      "z": 96,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h17",
+     "name": "네온시티",
+     "x": 1638,
+     "y": 73,
+     "z": 430,
+     "badges": 3,
+     "levels": [
+      19,
+      24
+     ],
+     "boss": [
+      "raticate",
+      "persian",
+      "azumarill"
+     ],
+     "swarm": [
+      "marill",
+      "budew",
+      "pidove"
+     ],
+     "home": {
+      "name": "네온시티",
+      "x": 1464,
+      "y": 72,
+      "z": 503,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h18",
+     "name": "네온시티",
+     "x": 1648,
+     "y": 73,
+     "z": 342,
+     "badges": 3,
+     "levels": [
+      19,
+      24
+     ],
+     "boss": [
+      "raticate",
+      "persian",
+      "azumarill"
+     ],
+     "swarm": [
+      "marill",
+      "budew",
+      "pidove"
+     ],
+     "home": {
+      "name": "네온시티",
+      "x": 1464,
+      "y": 72,
+      "z": 503,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h19",
+     "name": "솔숲시티",
+     "x": 124,
+     "y": 71,
+     "z": 900,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "noctowl",
+      "furret",
+      "leavanny"
+     ],
+     "swarm": [
+      "hoothoot",
+      "sentret",
+      "sewaddle"
+     ],
+     "home": {
+      "name": "솔숲시티",
+      "x": 195,
+      "y": 71,
+      "z": 826,
+      "radius": 10
+     }
+    },
+    {
+     "id": "h20",
+     "name": "솔숲시티",
+     "x": 218,
+     "y": 71,
+     "z": 910,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "noctowl",
+      "furret",
+      "leavanny"
+     ],
+     "swarm": [
+      "hoothoot",
+      "sentret",
+      "sewaddle"
+     ],
+     "home": {
+      "name": "솔숲시티",
+      "x": 195,
+      "y": 71,
+      "z": 826,
+      "radius": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "albia",
+   "dim": "cbv:albia",
+   "clown": {
+    "name": "피에로 할리",
+    "entity": "{id:\"cobblemon:npc\",NPCClass:\"cbvcore:clown\",AppliedAspects:[\"model-default\"],NPCPlayerTexture:{Model:\"DEFAULT\",Texture:[B;-119B,80B,78B,71B,13B,10B,26B,10B,0B,0B,0B,13B,73B,72B,68B,82B,0B,0B,0B,64B,0B,0B,0B,64B,8B,6B,0B,0B,0B,-86B,105B,113B,-34B,0B,0B,3B,-97B,73B,68B,65B,84B,120B,-100B,-19B,-102B,-49B,107B,19B,65B,20B,-57B,-65B,89B,-74B,105B,41B,-47B,22B,-108B,34B,82B,68B,80B,34B,-59B,31B,103B,9B,-95B,-121B,28B,-126B,94B,68B,-118B,-28B,-30B,69B,17B,15B,94B,68B,66B,-63B,-2B,7B,-34B,114B,-84B,7B,-1B,-125B,86B,74B,123B,-45B,8B,-75B,-108B,16B,10B,-11B,96B,-93B,-94B,4B,21B,-124B,28B,-92B,54B,-48B,-102B,104B,-37B,77B,-24B,122B,-80B,-69B,-35B,108B,118B,-25B,-19B,118B,102B,-77B,-37B,50B,31B,8B,51B,111B,-26B,-51B,-20B,-20B,-37B,121B,51B,-77B,-5B,18B,3B,65B,-83B,-104B,-47B,89B,-11B,74B,-14B,57B,-77B,-3B,-39B,-13B,-105B,98B,-44B,53B,88B,-92B,-82B,-35B,51B,-81B,-97B,-33B,-85B,-102B,-27B,-41B,11B,3B,0B,-128B,-47B,-20B,34B,87B,-1B,10B,79B,-29B,-29B,-128B,52B,64B,-40B,3B,8B,27B,105B,-128B,-80B,7B,16B,54B,-46B,0B,97B,15B,32B,108B,-44B,-75B,-39B,-76B,126B,106B,40B,14B,0B,-88B,111B,105B,112B,-54B,-77B,-8B,-75B,-6B,-64B,-79B,-115B,-111B,-89B,-6B,-49B,77B,-98B,51B,-5B,114B,-38B,-25B,115B,-109B,-20B,-21B,83B,-25B,4B,-86B,127B,-43B,-53B,-51B,-113B,-92B,102B,28B,47B,-66B,94B,-50B,49B,111B,30B,0B,89B,31B,54B,42B,-32B,62B,-72B,-6B,-106B,-122B,-79B,-101B,-13B,-82B,-115B,71B,82B,51B,88B,47B,-25B,-104B,-19B,79B,13B,-59B,-103B,-11B,-59B,-23B,-17B,72B,-92B,-105B,99B,-51B,-46B,-72B,-98B,72B,-105B,-9B,-45B,-27B,88B,115B,112B,63B,45B,89B,83B,-15B,-11B,-48B,-102B,27B,-70B,-45B,111B,109B,54B,-83B,-41B,-118B,25B,93B,107B,110B,-24B,83B,-39B,-23B,-82B,122B,-93B,-52B,-86B,-57B,-22B,-89B,86B,-52B,56B,-26B,-127B,-125B,-29B,-74B,91B,74B,-63B,-45B,94B,117B,-85B,-80B,78B,-47B,103B,-81B,31B,97B,-20B,-62B,85B,-52B,-99B,28B,6B,0B,76B,-4B,-34B,-60B,-25B,111B,31B,-48B,-6B,83B,39B,-89B,50B,-27B,2B,-75B,98B,70B,31B,-51B,46B,-58B,-36B,82B,-22B,6B,120B,-37B,51B,119B,-127B,-6B,-106B,6B,0B,-40B,-98B,93B,64B,-91B,-78B,100B,-106B,87B,42B,75B,-40B,-98B,93B,-24B,-46B,99B,-11B,-29B,102B,8B,-42B,-32B,-67B,60B,65B,-34B,-10B,49B,-83B,-71B,65B,42B,125B,77B,-33B,-58B,-59B,-46B,60B,89B,118B,24B,-30B,-119B,-45B,92B,111B,115B,-68B,120B,50B,0B,-16B,-1B,-122B,-83B,-120B,-72B,121B,32B,2B,6B,-80B,23B,-68B,-68B,-110B,98B,26B,-28B,-50B,-57B,50B,115B,-64B,-51B,-51B,-97B,-98B,12B,-22B,70B,98B,-8B,12B,-77B,127B,-5B,-8B,110B,-67B,43B,118B,-44B,-57B,7B,18B,-66B,12B,122B,-28B,78B,-126B,5B,37B,-119B,70B,-69B,-123B,-126B,-110B,68B,65B,73B,114B,-9B,-25B,-70B,11B,28B,-106B,-20B,-8B,20B,-14B,123B,85B,115B,112B,78B,121B,86B,-67B,23B,78B,-88B,125B,-62B,-58B,43B,-36B,5B,-84B,-19B,27B,-19B,86B,-57B,96B,-67B,-56B,-9B,-65B,-84B,-6B,-22B,-1B,-18B,-5B,-73B,29B,-11B,126B,93B,32B,102B,61B,75B,59B,65B,61B,-107B,27B,-91B,57B,63B,-41B,-13B,-51B,-85B,-12B,4B,87B,123B,-22B,-127B,9B,119B,1B,-47B,20B,-108B,36B,30B,106B,-97B,-16B,34B,126B,-39B,44B,-13B,39B,-105B,-103B,-3B,115B,27B,-64B,-18B,-13B,-128B,-77B,-33B,91B,-13B,126B,-12B,-95B,36B,-69B,124B,-34B,-81B,-52B,-126B,-37B,5B,-84B,-40B,125B,-38B,120B,-27B,92B,-55B,-17B,56B,-42B,-9B,66B,-90B,-42B,20B,-18B,25B,-48B,-15B,68B,-9B,95B,11B,76B,121B,-46B,-10B,68B,-43B,42B,91B,63B,-18B,95B,-97B,-106B,87B,-103B,-29B,23B,114B,14B,104B,-76B,91B,76B,-71B,-43B,-34B,13B,84B,-97B,-110B,89B,8B,117B,1B,59B,118B,23B,8B,-125B,-64B,119B,1B,-21B,20B,109B,-75B,119B,-47B,-89B,-10B,31B,-56B,79B,118B,-15B,84B,-7B,97B,78B,105B,99B,117B,118B,-43B,111B,-5B,-41B,-89B,100B,106B,23B,16B,122B,20B,-18B,83B,-5B,-103B,-78B,125B,117B,22B,-83B,79B,-55B,78B,120B,122B,103B,102B,-79B,-110B,-33B,113B,93B,-115B,13B,23B,120B,-13B,-72B,-47B,-13B,-43B,-33B,-112B,123B,-29B,2B,-86B,109B,95B,87B,59B,119B,1B,-29B,80B,98B,-98B,3B,-36B,-12B,-47B,-83B,111B,127B,-37B,-13B,-51B,64B,-126B,89B,45B,-44B,5B,-20B,-85B,55B,-75B,-102B,-5B,-43B,-105B,72B,36B,18B,-47B,112B,127B,-112B,108B,107B,127B,-71B,-74B,81B,10B,53B,62B,24B,-22B,71B,83B,18B,-61B,0B,65B,-91B,18B,-119B,68B,34B,-111B,72B,36B,18B,73B,48B,8B,63B,103B,-117B,12B,-82B,2B,-4B,-15B,127B,-118B,-56B,-3B,63B,64B,116B,-4B,-97B,34B,114B,6B,0B,-60B,-58B,-1B,41B,34B,23B,29B,54B,2B,49B,-7B,-67B,106B,79B,-66B,9B,114B,-5B,83B,-112B,-111B,37B,47B,80B,107B,10B,69B,-24B,51B,32B,-24B,-8B,63B,69B,36B,-42B,-128B,32B,-29B,-1B,20B,-111B,114B,-127B,32B,-30B,-1B,20B,-111B,112B,-127B,32B,-29B,-1B,20B,-111B,112B,-127B,32B,-29B,-1B,20B,-111B,114B,-127B,-61B,112B,44B,118B,-127B,32B,-29B,-1B,20B,-111B,112B,1B,-125B,32B,-30B,-1B,20B,-36B,46B,16B,-28B,-1B,11B,-68B,-56B,71B,-34B,5B,-126B,-114B,-1B,83B,68B,-54B,5B,-62B,-32B,31B,-53B,-51B,-65B,-126B,54B,-94B,-72B,31B,0B,0B,0B,0B,73B,69B,78B,68B,-82B,66B,96B,-126B]},CustomName:'\"피에로 할리\"',CustomNameVisible:1b}",
+    "greet": [
+     "신사 숙녀 여러분! 아, 한 분이시군요. 그래도 막은 올라야지요.",
+     "안개 속에서 용케 찾으셨군요. 제 마술을 보여 드리지요."
+    ],
+    "done": [
+     "자, 박수! 무엇이 나왔는지 직접 보시지요.",
+     "막이 내렸습니다. 마음에 드셨기를."
+    ],
+    "again": [
+     "공연은 한 분께 한 번뿐입니다. 다음 공연을 기다려 주시지요."
+    ]
+   },
+   "lost": [
+    "wooloo",
+    "yamper",
+    "togepi",
+    "toxel",
+    "milcery"
+   ],
+   "spots": [
+    {
+     "id": "a1",
+     "name": "1번 도로 · 양떼 언덕길",
+     "x": 846,
+     "y": 79,
+     "z": 1246,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "dubwool",
+      "thievul",
+      "greedent"
+     ],
+     "swarm": [
+      "wooloo",
+      "rookidee",
+      "nickit",
+      "skwovet"
+     ],
+     "home": {
+      "name": "헤더브룩마을",
+      "x": 993,
+      "y": 75,
+      "z": 1294,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a2",
+     "name": "1번 도로 · 양떼 언덕길",
+     "x": 840,
+     "y": 78,
+     "z": 1322,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "dubwool",
+      "thievul",
+      "greedent"
+     ],
+     "swarm": [
+      "wooloo",
+      "rookidee",
+      "nickit",
+      "skwovet"
+     ],
+     "home": {
+      "name": "헤더브룩마을",
+      "x": 993,
+      "y": 75,
+      "z": 1294,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a3",
+     "name": "2번 도로 · 바닷바람 둑길",
+     "x": 401,
+     "y": 77,
+     "z": 1316,
+     "badges": 1,
+     "levels": [
+      10,
+      14
+     ],
+     "boss": [
+      "drednaw",
+      "pelipper",
+      "kingler"
+     ],
+     "swarm": [
+      "chewtle",
+      "wingull",
+      "krabby"
+     ],
+     "home": {
+      "name": "솔트클리프",
+      "x": 270,
+      "y": 74,
+      "z": 1365,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a4",
+     "name": "2번 도로 · 바닷바람 둑길",
+     "x": 539,
+     "y": 76,
+     "z": 1304,
+     "badges": 1,
+     "levels": [
+      10,
+      14
+     ],
+     "boss": [
+      "drednaw",
+      "pelipper",
+      "kingler"
+     ],
+     "swarm": [
+      "chewtle",
+      "wingull",
+      "krabby"
+     ],
+     "home": {
+      "name": "솔트클리프",
+      "x": 270,
+      "y": 74,
+      "z": 1365,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a5",
+     "name": "3번 도로 · 철길 계곡",
+     "x": 353,
+     "y": 76,
+     "z": 1235,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "coalossal",
+      "copperajah",
+      "durant"
+     ],
+     "swarm": [
+      "rolycoly",
+      "cufant",
+      "durant"
+     ],
+     "home": {
+      "name": "코퍼게이트시티",
+      "x": 703,
+      "y": 74,
+      "z": 864,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a6",
+     "name": "3번 도로 · 철길 계곡",
+     "x": 451,
+     "y": 79,
+     "z": 1133,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "coalossal",
+      "copperajah",
+      "durant"
+     ],
+     "swarm": [
+      "rolycoly",
+      "cufant",
+      "durant"
+     ],
+     "home": {
+      "name": "코퍼게이트시티",
+      "x": 703,
+      "y": 74,
+      "z": 864,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a7",
+     "name": "대황야 그레이무어 남부",
+     "x": 912,
+     "y": 82,
+     "z": 910,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "mudsdale",
+      "thievul",
+      "boltund"
+     ],
+     "swarm": [
+      "mudbray",
+      "nickit",
+      "yamper"
+     ],
+     "home": {
+      "name": "코퍼게이트시티",
+      "x": 703,
+      "y": 74,
+      "z": 864,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a8",
+     "name": "대황야 그레이무어 남부",
+     "x": 1010,
+     "y": 90,
+     "z": 832,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "mudsdale",
+      "thievul",
+      "boltund"
+     ],
+     "swarm": [
+      "mudbray",
+      "nickit",
+      "yamper"
+     ],
+     "home": {
+      "name": "코퍼게이트시티",
+      "x": 703,
+      "y": 74,
+      "z": 864,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a9",
+     "name": "대황야 그레이무어 남부",
+     "x": 1132,
+     "y": 88,
+     "z": 810,
+     "badges": 2,
+     "levels": [
+      14,
+      19
+     ],
+     "boss": [
+      "mudsdale",
+      "thievul",
+      "boltund"
+     ],
+     "swarm": [
+      "mudbray",
+      "nickit",
+      "yamper"
+     ],
+     "home": {
+      "name": "코퍼게이트시티",
+      "x": 703,
+      "y": 74,
+      "z": 864,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a10",
+     "name": "4번 도로 · 운하 계단 수문",
+     "x": 863,
+     "y": 81,
+     "z": 1047,
+     "badges": 3,
+     "levels": [
+      19,
+      24
+     ],
+     "boss": [
+      "drednaw",
+      "swanna",
+      "gastrodon"
+     ],
+     "swarm": [
+      "chewtle",
+      "ducklett",
+      "shellos"
+     ],
+     "home": {
+      "name": "옥스웰시티",
+      "x": 1264,
+      "y": 73,
+      "z": 1088,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a11",
+     "name": "4번 도로 · 운하 계단 수문",
+     "x": 967,
+     "y": 81,
+     "z": 1083,
+     "badges": 3,
+     "levels": [
+      19,
+      24
+     ],
+     "boss": [
+      "drednaw",
+      "swanna",
+      "gastrodon"
+     ],
+     "swarm": [
+      "chewtle",
+      "ducklett",
+      "shellos"
+     ],
+     "home": {
+      "name": "옥스웰시티",
+      "x": 1264,
+      "y": 73,
+      "z": 1088,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a12",
+     "name": "5번 도로 · 안개 고갯길",
+     "x": 1261,
+     "y": 85,
+     "z": 850,
+     "badges": 4,
+     "levels": [
+      24,
+      29
+     ],
+     "boss": [
+      "weezing galarian",
+      "hatterene",
+      "corviknight"
+     ],
+     "swarm": [
+      "hatenna",
+      "impidimp",
+      "corvisquire"
+     ],
+     "home": {
+      "name": "옥스웰시티",
+      "x": 1264,
+      "y": 73,
+      "z": 1088,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a13",
+     "name": "5번 도로 · 안개 고갯길",
+     "x": 1265,
+     "y": 87,
+     "z": 782,
+     "badges": 4,
+     "levels": [
+      24,
+      29
+     ],
+     "boss": [
+      "weezing galarian",
+      "hatterene",
+      "corviknight"
+     ],
+     "swarm": [
+      "hatenna",
+      "impidimp",
+      "corvisquire"
+     ],
+     "home": {
+      "name": "옥스웰시티",
+      "x": 1264,
+      "y": 73,
+      "z": 1088,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a14",
+     "name": "대황야 그레이무어 북부",
+     "x": 940,
+     "y": 86,
+     "z": 769,
+     "badges": 4,
+     "levels": [
+      24,
+      29
+     ],
+     "boss": [
+      "trevenant",
+      "mudsdale",
+      "dusclops"
+     ],
+     "swarm": [
+      "phantump",
+      "mudbray",
+      "duskull"
+     ],
+     "home": {
+      "name": "블랙모어",
+      "x": 1096,
+      "y": 81,
+      "z": 557,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a15",
+     "name": "대황야 그레이무어 북부",
+     "x": 1214,
+     "y": 83,
+     "z": 661,
+     "badges": 4,
+     "levels": [
+      24,
+      29
+     ],
+     "boss": [
+      "trevenant",
+      "mudsdale",
+      "dusclops"
+     ],
+     "swarm": [
+      "phantump",
+      "mudbray",
+      "duskull"
+     ],
+     "home": {
+      "name": "블랙모어",
+      "x": 1096,
+      "y": 81,
+      "z": 557,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a16",
+     "name": "대황야 그레이무어 북부",
+     "x": 1018,
+     "y": 81,
+     "z": 649,
+     "badges": 4,
+     "levels": [
+      24,
+      29
+     ],
+     "boss": [
+      "trevenant",
+      "mudsdale",
+      "dusclops"
+     ],
+     "swarm": [
+      "phantump",
+      "mudbray",
+      "duskull"
+     ],
+     "home": {
+      "name": "블랙모어",
+      "x": 1096,
+      "y": 81,
+      "z": 557,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a17",
+     "name": "헤더브룩마을",
+     "x": 973,
+     "y": 76,
+     "z": 1413,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "dubwool",
+      "greedent"
+     ],
+     "swarm": [
+      "wooloo",
+      "skwovet"
+     ],
+     "home": {
+      "name": "헤더브룩마을",
+      "x": 993,
+      "y": 75,
+      "z": 1294,
+      "radius": 10
+     }
+    },
+    {
+     "id": "a18",
+     "name": "밀브리지시티",
+     "x": 766,
+     "y": 74,
+     "z": 1130,
+     "badges": 0,
+     "levels": [
+      2,
+      6
+     ],
+     "boss": [
+      "dubwool",
+      "swanna"
+     ],
+     "swarm": [
+      "wooloo",
+      "ducklett"
+     ],
+     "home": {
+      "name": "밀브리지시티",
+      "x": 728,
+      "y": 73,
+      "z": 1208,
+      "radius": 10
+     }
+    }
+   ]
+  }
+ ]
+}
