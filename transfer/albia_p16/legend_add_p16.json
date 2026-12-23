@@ -1,0 +1,236 @@
+{
+ "legends": [
+  {
+   "id": "kyogre",
+   "name": "가이오가",
+   "pokemon": "kyogre level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    1.5,
+    52.5,
+    1430.5
+   ],
+   "yaw": 90,
+   "radius": 16,
+   "keep": 48,
+   "title": "lgd_kyogre",
+   "region_name": "알비아지방",
+   "moves": [
+    "originpulse",
+    "icebeam",
+    "thunder",
+    "calmmind"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.alg.champ",
+     "cbv.q.ky_orb"
+    ],
+    "lead_type": "water"
+   },
+   "when": {
+    "weather": "rain"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "☔",
+    "subtitle": "깊은 물이 천천히 부풀어 오른다",
+    "sound": "minecraft:entity.elder_guardian.ambient"
+   },
+   "refuse": "물가는 잠잠하다. 물 밑의 그림자가 스쳐 갈 뿐이다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "마흔 날의 비",
+    "need_tags": [
+     "cbv.alg.champ"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "옛 등대지기 앨버트의 일지: 여드레째 비. 바다가 숨을 쉬는 것처럼 부풀었다 가라앉는다. 뒤의 석 장은 뜯겨 나갔다.",
+      "auto_tags": [
+       "cbv.q.ky_log"
+      ],
+      "auto_line": "등대 일지의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "p1",
+      "text": "첫 장: 비 열이틀째, 등대의 불이 저절로 꺼졌다. 물 밑에서 푸른 줄무늬가 빛났다.",
+      "auto_tags": [
+       "cbv.q.ky_p1"
+      ],
+      "auto_line": "일지의 첫 장을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p2",
+      "text": "둘째 장: 비 스무이레째, 물높이 열아홉 자. 강물이 산 쪽으로 거슬러 올랐다. 비로 바다를 넓힌 것이 깊은 물 밑에 잠들어 있다고 한다.",
+      "auto_tags": [
+       "cbv.q.ky_p2"
+      ],
+      "auto_line": "일지의 둘째 장을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p3",
+      "text": "마지막 장: 마흔째 밤, 종지기가 남빛 구슬을 들고 종을 세 번 치자 비가 그쳤다. 구슬을 훔친 밀수꾼은 열쇠를 쥐고 달아났다.",
+      "auto_tags": [
+       "cbv.q.ky_p3"
+      ],
+      "auto_line": "일지의 마지막 장을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "lead",
+      "text": "예배당지기 콜름: 바다의 것은 물과 친한 이를 먼저 알아본다. 물 포켓몬을 맨 앞에 세우자.",
+      "auto_tags": [
+       "cbv.q.ky_orb"
+      ],
+      "auto_line": "콜름의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「남빛 구슬」을 받았다. 비 오는 날 구슬을 지니고 예배당 바닥문 아래 바다 동굴의 물가에 서자."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:heart_of_the_sea",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"남빛 구슬\", \"color\": \"#3B82F6\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"마흔 날의 비를 그치게 한 깊은 바다 빛 구슬\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "비 오는 날 스켈레이섬 예배당 아래에서 바다를 넓힌 것과 마주 섰다.",
+    "catch": "마흔 날의 비를 부르던 바다의 주인이 내 곁에서 숨 쉬기 시작했다.",
+    "release": "그 포켓몬을 다시 깊은 바다로 돌려보냈다."
+   }
+  },
+  {
+   "id": "groudon",
+   "name": "그란돈",
+   "pokemon": "groudon level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    1702.5,
+    43,
+    1512.5
+   ],
+   "yaw": 90,
+   "radius": 14,
+   "keep": 48,
+   "title": "lgd_groudon",
+   "region_name": "알비아지방",
+   "moves": [
+    "precipiceblades",
+    "lavaplume",
+    "rockslide",
+    "bulkup"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.alg.champ",
+     "cbv.q.gd_open"
+    ],
+    "lead_type": "fire"
+   },
+   "when": {
+    "time": [
+     4000,
+     8000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "☀",
+    "subtitle": "바위인 줄 알았던 것이 천천히 눈을 뜬다",
+    "sound": "minecraft:entity.warden.heartbeat"
+   },
+   "refuse": "용암은 잔잔하다. 바위 밑에서 느린 숨소리만 들린다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "마른 해의 거인",
+    "need_tags": [
+     "cbv.alg.champ"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "산업 박물관의 붉은 돌판: 비 한 방울 없던 해, 땅이 일어나 바다를 밀어냈다. 아래쪽 세 조각은 흩어졌다.",
+      "auto_tags": [
+       "cbv.q.gd_log"
+      ],
+      "auto_line": "붉은 돌판의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "p1",
+      "text": "첫 조각: 첫째, 땅이 솟았다.",
+      "auto_tags": [
+       "cbv.q.gd_p1"
+      ],
+      "auto_line": "돌판의 첫 조각을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p2",
+      "text": "둘째 조각: 둘째, 불이 그 뒤를 따랐다. 땅을 넓힌 거인은 땅속 불 곁에 잠들었다고 한다.",
+      "auto_tags": [
+       "cbv.q.gd_p2"
+      ],
+      "auto_line": "돌판의 둘째 조각을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p3",
+      "text": "셋째 조각: 셋째, 바다가 마지막으로 물러났다. 세 조각을 맞추면 김이 나는 섬 모양이 된다.",
+      "auto_tags": [
+       "cbv.q.gd_p3"
+      ],
+      "auto_line": "돌판의 셋째 조각을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "lead",
+      "text": "온천 여관 주인 잉그리드: 불과 친한 아이를 앞세우자. 밸브는 돌판에 적힌 순서대로 돌린다.",
+      "auto_tags": [
+       "cbv.q.gd_orb"
+      ],
+      "auto_line": "잉그리드의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「붉은 구슬」을 받았다. 맑은 한낮 구슬을 지니고 보일러실 뒷문 아래 용암굴 가운데 바위에 서자."
+     }
+    ]
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:magma_cream",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"붉은 구슬\", \"color\": \"#EF4444\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"심장처럼 천천히 따뜻해졌다 식는 구슬\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "맑은 한낮 토르윅섬 밑 용암굴에서 땅을 넓힌 거인과 마주 섰다.",
+    "catch": "마른 해의 거인이 내 곁에서 느리게 숨 쉬기 시작했다.",
+    "release": "그 포켓몬을 다시 땅속 불 곁으로 돌려보냈다."
+   }
+  }
+ ]
+}

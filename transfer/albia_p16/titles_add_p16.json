@@ -1,0 +1,34 @@
+[
+ {
+  "id": "lgd_kyogre",
+  "name": "☔ 마흔 날의 비를 재운 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "스켈레이섬 아래 깊은 바다의 주인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#0B2A5B",
+   "#2563EB",
+   "#7DD3FC"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ },
+ {
+  "id": "lgd_groudon",
+  "name": "☀ 마른 해의 거인을 깨운 이",
+  "grade": "transcend",
+  "hidden": true,
+  "desc": "토르윅섬 밑 용암굴에 잠든 땅의 거인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+  "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+  "gradient": [
+   "#5B1A0B",
+   "#DC2626",
+   "#FBBF24"
+  ],
+  "condition": {
+   "type": "manual"
+  }
+ }
+]
