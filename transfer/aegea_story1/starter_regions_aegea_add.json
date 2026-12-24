@@ -1,0 +1,11 @@
+{
+ "_설명": "config/cbvcore/starter.json 의 regions 에 더할 에게아 한 줄",
+ "regions": {
+  "aegea": {
+   "journal": [
+    "올리바마을 연구소에서 크산테 박사님이 {pokemon}을(를) 소개해 주었다. 하얀 마을 너머로 바다가 반짝였다.",
+    "빈 두루마리와 함께 {pokemon}을(를) 만났다. 에게아에서의 첫 길동무다."
+   ]
+  }
+ }
+}
