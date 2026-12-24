@@ -1,0 +1,12 @@
+# 에게아 7번 도로 트레이너 2·3단계 팀 (종, 레벨, 기술)
+T={}
+T['e_r7_kallias']={2:[('claydol',70,['earthpower','psychic','rapidspin','stealthrock']),('golurk',70,['earthquake','shadowpunch','icepunch','rockslide']),('krookodile',71,['earthquake','crunch','stoneedge','bulkup'])],
+ 3:[('claydol',90,['earthpower','psychic','rapidspin','stealthrock']),('golurk',90,['earthquake','shadowpunch','icepunch','rockslide']),('krookodile',91,['earthquake','crunch','stoneedge','bulkup']),('runerigus',91,['earthquake','shadowclaw','willowisp','trickroom'])]}
+T['e_r7_chrysa']={2:[('meowstic',70,['psychic','shadowball','thunderwave','reflect']),('swoobat',70,['psychic','airslash','heatwave','calmmind']),('gothitelle',71,['psychic','shadowball','thunderbolt','calmmind'])],
+ 3:[('meowstic',90,['psychic','shadowball','thunderwave','reflect']),('swoobat',90,['psychic','airslash','heatwave','calmmind']),('gothitelle',91,['psychic','shadowball','thunderbolt','calmmind']),('espeon',91,['psychic','dazzlinggleam','shadowball','calmmind'])]}
+T['e_r7_nereus']={2:[('dragonair',70,['dragonpulse','aquatail','thunderwave','dragondance']),('seaking',70,['waterfall','megahorn','drillrun','knockoff']),('quagsire',71,['earthquake','waterfall','recover','toxic'])],
+ 3:[('dragonair',90,['dragonpulse','aquatail','thunderwave','dragondance']),('seaking',90,['waterfall','megahorn','drillrun','knockoff']),('quagsire',91,['earthquake','waterfall','recover','toxic']),('kingdra',91,['dragonpulse','surf','icebeam','raindance'])]}
+T['e_r7_drakon']={2:[('gabite',71,['dragonclaw','earthquake','crunch','swordsdance']),('fraxure',71,['dragonclaw','xscissor','swordsdance','poisonjab']),('shelgon',72,['dragonclaw','zenheadbutt','protect','irondefense'])],
+ 3:[('garchomp',91,['dragonclaw','earthquake','crunch','swordsdance']),('haxorus',91,['dragonclaw','earthquake','swordsdance','poisonjab']),('salamence',92,['dragonclaw','flamethrower','earthquake','dragondance']),('noivern',92,['dragonpulse','hurricane','flamethrower','boomburst'])]}
+T['e_r7_pelops']={2:[('gigalith',71,['stoneedge','earthquake','heavyslam','stealthrock']),('conkeldurr',71,['hammerarm','machpunch','stoneedge','bulkup']),('golem',72,['earthquake','stoneedge','explosion','stealthrock'])],
+ 3:[('gigalith',91,['stoneedge','earthquake','heavyslam','stealthrock']),('conkeldurr',91,['hammerarm','machpunch','stoneedge','bulkup']),('golem',92,['earthquake','stoneedge','explosion','stealthrock']),('flygon',92,['earthquake','dragonclaw','uturn','stoneedge'])]}

@@ -1,0 +1,20 @@
+{
+ "_설명": "에게아 7번 도로 트레이너 ID(1·2·3단계) -> 그림을 빌려 온 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png",
+ "map": {
+  "e_r7_chrysa": "psychic_kendra_0418",
+  "e_r7_chrysa_t2": "psychic_kendra_0418",
+  "e_r7_chrysa_t3": "psychic_kendra_0418",
+  "e_r7_kallias": "ruin_maniac_calvin_03cb",
+  "e_r7_kallias_t2": "ruin_maniac_calvin_03cb",
+  "e_r7_kallias_t3": "ruin_maniac_calvin_03cb",
+  "e_r7_nereus": "fisherman_andrew_00e9",
+  "e_r7_nereus_t2": "fisherman_andrew_00e9",
+  "e_r7_nereus_t3": "fisherman_andrew_00e9",
+  "e_r7_drakon": "dragon_tamer_darien_0497",
+  "e_r7_drakon_t2": "dragon_tamer_darien_0497",
+  "e_r7_drakon_t3": "dragon_tamer_darien_0497",
+  "e_r7_pelops": "hiker_alan_00b9",
+  "e_r7_pelops_t2": "hiker_alan_00b9",
+  "e_r7_pelops_t3": "hiker_alan_00b9"
+ }
+}

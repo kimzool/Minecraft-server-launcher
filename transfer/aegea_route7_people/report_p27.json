@@ -1,0 +1,311 @@
+{
+ "npc": [
+  [
+   "r7_herder",
+   "염소치기 다몬",
+   440,
+   110,
+   584,
+   0
+  ],
+  [
+   "r7_seer",
+   "바위지기 노파 피티스",
+   463,
+   96,
+   517,
+   0
+  ],
+  [
+   "r7_digger",
+   "화석 학자 아낙시메네스",
+   604,
+   94,
+   480,
+   180
+  ],
+  [
+   "r7_watcher",
+   "고원 파수꾼 테론",
+   672,
+   116,
+   446,
+   -90
+  ]
+ ],
+ "spots": [
+  [
+   "무너진 신탁소",
+   "7번 도로",
+   493,
+   91,
+   496,
+   "grass_block[snowy=false]",
+   [
+    "air",
+    "air",
+    "air",
+    "air",
+    "air"
+   ]
+  ],
+  [
+   "용의 화석",
+   "7번 도로",
+   601,
+   94,
+   481,
+   "grass_block[snowy=false]",
+   [
+    "air",
+    "air",
+    "air",
+    "air",
+    "air"
+   ]
+  ]
+ ],
+ "hidden": [
+  [
+   "h37",
+   "용의 화석 머리 앞",
+   612,
+   94,
+   473,
+   "cobblemon:dragon_fang",
+   1
+  ],
+  [
+   "h38",
+   "고요한 못 동쪽 물가",
+   552,
+   92,
+   521,
+   "cobblemon:mystic_water",
+   1
+  ],
+  [
+   "h39",
+   "무너진 신탁소 뒤",
+   486,
+   91,
+   482,
+   "cobblemon:wise_glasses",
+   1
+  ]
+ ],
+ "biome_cells": [
+  [
+   504,
+   556,
+   "land"
+  ],
+  [
+   504,
+   560,
+   "land"
+  ],
+  [
+   508,
+   552,
+   "land"
+  ],
+  [
+   508,
+   556,
+   "land"
+  ],
+  [
+   508,
+   560,
+   "land"
+  ],
+  [
+   508,
+   564,
+   "land"
+  ],
+  [
+   512,
+   552,
+   "land"
+  ],
+  [
+   512,
+   556,
+   "land"
+  ],
+  [
+   512,
+   560,
+   "land"
+  ],
+  [
+   512,
+   564,
+   "land"
+  ],
+  [
+   516,
+   556,
+   "land"
+  ],
+  [
+   516,
+   560,
+   "land"
+  ],
+  [
+   568,
+   440,
+   "land"
+  ],
+  [
+   568,
+   444,
+   "land"
+  ],
+  [
+   572,
+   440,
+   "land"
+  ],
+  [
+   576,
+   440,
+   "land"
+  ]
+ ],
+ "spawn": [
+  [
+   "swablu",
+   "common",
+   "44-47",
+   "day"
+  ],
+  [
+   "noibat",
+   "common",
+   "44-47",
+   "night"
+  ],
+  [
+   "drilbur",
+   "common",
+   "44-47",
+   "항상"
+  ],
+  [
+   "trapinch",
+   "uncommon",
+   "45-47",
+   "day"
+  ],
+  [
+   "axew",
+   "uncommon",
+   "45-47",
+   "항상"
+  ],
+  [
+   "bagon",
+   "uncommon",
+   "45-47",
+   "항상"
+  ],
+  [
+   "sandile",
+   "uncommon",
+   "45-47",
+   "day"
+  ],
+  [
+   "golett",
+   "uncommon",
+   "45-47",
+   "night"
+  ],
+  [
+   "gible",
+   "rare",
+   "46-48",
+   "항상"
+  ],
+  [
+   "deino",
+   "rare",
+   "46-48",
+   "night"
+  ],
+  [
+   "jangmoo",
+   "rare",
+   "46-48",
+   "day"
+  ]
+ ],
+ "trainers": [
+  [
+   "점술가 크리사",
+   "e_r7_chrysa",
+   478,
+   94,
+   522,
+   "east",
+   "meowstic Lv.44, swoobat Lv.44, gothorita Lv.45"
+  ],
+  [
+   "유적 마니아 칼리아스",
+   "e_r7_kallias",
+   507,
+   91,
+   496,
+   "east",
+   "claydol Lv.44, golett Lv.45, krokorok Lv.45"
+  ],
+  [
+   "낚시꾼 네레우스",
+   "e_r7_nereus",
+   537,
+   92,
+   511,
+   "west",
+   "dratini Lv.45, seaking Lv.45, quagsire Lv.46"
+  ],
+  [
+   "드래곤 조련사 드라콘",
+   "e_r7_drakon",
+   590,
+   96,
+   462,
+   "north",
+   "gabite Lv.46, fraxure Lv.46, shelgon Lv.47"
+  ],
+  [
+   "등산가 펠롭스",
+   "e_r7_pelops",
+   646,
+   103,
+   454,
+   "north",
+   "boldore Lv.46, gurdurr Lv.46, graveler Lv.47"
+  ]
+ ],
+ "tp": {
+  "tp": [
+   424,
+   109,
+   592
+  ],
+  "tp_tholos": [
+   498,
+   91,
+   496
+  ],
+  "tp_fossil": [
+   598,
+   95,
+   482
+  ]
+ }
+}

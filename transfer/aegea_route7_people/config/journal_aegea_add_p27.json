@@ -1,0 +1,60 @@
+{
+ "_설명": "journal.json 에 더할 P27 줄. places 3줄(7번 도로, 사진 명소 2). 배지 7개 기준(델포스 체육관 다음). id 에 aegea 를 넣었어요.",
+ "places": [
+  {
+   "id": "aegea_r7",
+   "region": "aegea",
+   "name": "7번 도로 · 신탁의 계곡",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    405,
+    417,
+    706,
+    610
+   ],
+   "need_badges": 7,
+   "lines": [
+    "델포스 북동문을 나와 신탁의 계곡으로 내려갔다.",
+    "무너진 신탁소와 용의 화석을 지나 동쪽 고원으로 올라갔다."
+   ]
+  },
+  {
+   "id": "spot_aegea_r7_tholos",
+   "region": "aegea",
+   "name": "무너진 신탁소",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    492,
+    495,
+    494,
+    497
+   ],
+   "need_badges": 7,
+   "lines": [
+    "부러진 흰 기둥들이 둥글게 선 옛 신탁소 앞에 섰다.",
+    "빈 세발솥 위로 계곡 바람이 지나갔다."
+   ]
+  },
+  {
+   "id": "spot_aegea_r7_fossil",
+   "region": "aegea",
+   "name": "용의 화석",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    600,
+    480,
+    602,
+    482
+   ],
+   "need_badges": 7,
+   "lines": [
+    "땅에 반쯤 묻힌 거대한 뼈 곁에 섰다.",
+    "뼈의 머리는 동쪽 고원을 바라보고 있었다."
+   ]
+  }
+ ],
+ "advancements": []
+}

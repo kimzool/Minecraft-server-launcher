@@ -1,0 +1,10 @@
+[e_r7_chrysa_t2] 점술가 크리사: meowstic 70, swoobat 70, gothitelle 71
+[e_r7_chrysa_t3] 점술가 크리사: meowstic 90, swoobat 90, gothitelle 91, espeon 91
+[e_r7_kallias_t2] 유적 마니아 칼리아스: claydol 70, golurk 70, krookodile 71
+[e_r7_kallias_t3] 유적 마니아 칼리아스: claydol 90, golurk 90, krookodile 91, runerigus 91
+[e_r7_nereus_t2] 낚시꾼 네레우스: dragonair 70, seaking 70, quagsire 71
+[e_r7_nereus_t3] 낚시꾼 네레우스: dragonair 90, seaking 90, quagsire 91, kingdra 91
+[e_r7_drakon_t2] 드래곤 조련사 드라콘: gabite 71, fraxure 71, shelgon 72
+[e_r7_drakon_t3] 드래곤 조련사 드라콘: garchomp 91, haxorus 91, salamence 92, noivern 92
+[e_r7_pelops_t2] 등산가 펠롭스: gigalith 71, conkeldurr 71, golem 72
+[e_r7_pelops_t3] 등산가 펠롭스: gigalith 91, conkeldurr 91, golem 92, flygon 92

@@ -1,0 +1,85 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 5줄을 더해요 (다른 줄은 그대로).",
+ "trainers": [
+  {
+   "id": "e_r7_chrysa",
+   "route": "aegea_r7",
+   "name": "점술가 크리사",
+   "dim": "cbv:aegea",
+   "pos": [
+    478.5,
+    94,
+    522.5
+   ],
+   "facing": "east",
+   "range": 6,
+   "intro": "시빌의 바위 아래에선 점괘가 잘 맞아. 네 승부도 점쳐 볼까?",
+   "win": "점괘가 빗나갔네... 바위가 심술을 부렸나 봐.",
+   "lose": "내 점괘는 틀리지 않아!"
+  },
+  {
+   "id": "e_r7_kallias",
+   "route": "aegea_r7",
+   "name": "유적 마니아 칼리아스",
+   "dim": "cbv:aegea",
+   "pos": [
+    507.5,
+    91,
+    496.5
+   ],
+   "facing": "east",
+   "range": 6,
+   "intro": "신탁소 기둥이 몇 개 서 있는지 세고 있었어! 방해하면 배틀이야!",
+   "win": "세던 숫자를 잊어버렸잖아...",
+   "lose": "돌기둥처럼 버텨 냈지!"
+  },
+  {
+   "id": "e_r7_nereus",
+   "route": "aegea_r7",
+   "name": "낚시꾼 네레우스",
+   "dim": "cbv:aegea",
+   "pos": [
+    537.5,
+    92,
+    511.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "쉿! 이 못에 용이 산다는 소문이 있어. 대신 너랑 한 판 낚아 보자!",
+   "win": "오늘은 허탕이네...",
+   "lose": "대어를 낚았다!"
+  },
+  {
+   "id": "e_r7_drakon",
+   "route": "aegea_r7",
+   "name": "드래곤 조련사 드라콘",
+   "dim": "cbv:aegea",
+   "pos": [
+    590.5,
+    96,
+    462.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "저 화석을 보러 왔어? 고원 위 용들의 조상일지도 몰라. 내 용들이 먼저 인사할게!",
+   "win": "너희, 꽤 하는구나. 고원에서 다시 보자.",
+   "lose": "용의 힘을 봤지?"
+  },
+  {
+   "id": "e_r7_pelops",
+   "route": "aegea_r7",
+   "name": "등산가 펠롭스",
+   "dim": "cbv:aegea",
+   "pos": [
+    646.5,
+    103,
+    454.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "이 오르막 끝이 아스트라 고원이야. 다리 힘은 남았어? 확인해 보자!",
+   "win": "다리가 풀렸어... 너 대단하다.",
+   "lose": "오르막에선 내가 한 수 위지!"
+  }
+ ]
+}

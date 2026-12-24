@@ -1,0 +1,27 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P27 칭호 1개 (숨은 칭호).",
+ "titles": [
+  {
+   "id": "aegea_starlit_pond",
+   "name": "✧ 별을 비춘 못",
+   "grade": "rare",
+   "desc": "한밤중 고요한 못가에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     539,
+     90,
+     515,
+     551,
+     95,
+     525
+    ],
+    "weather": "clear",
+    "time": "midnight",
+    "need_badges": 7
+   },
+   "hidden": true
+  }
+ ]
+}
