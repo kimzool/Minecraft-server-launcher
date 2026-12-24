@@ -1,0 +1,88 @@
+{
+ "_설명": "journal.json 에 더할 P15 줄. places 4줄(아레나, 사진 명소 3), advancements 스탬프 1줄. 앞서 넣은 줄은 그대로 두고 추가만 해요. 배지 4개 기준.",
+ "places": [
+  {
+   "id": "arena",
+   "region": "aegea",
+   "name": "아레나시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    785,
+    535,
+    975,
+    705
+   ],
+   "need_badges": 4,
+   "lines": [
+    "원형 경기장의 투사 도시, 아레나에 도착했다.",
+    "아치 세 층 경기장을 처음 올려다보았다."
+   ]
+  },
+  {
+   "id": "spot_ar_colosseum",
+   "region": "aegea",
+   "name": "원형 경기장 정문",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    882,
+    608,
+    884,
+    610
+   ],
+   "need_badges": 4,
+   "lines": [
+    "원형 경기장 정문 성화대 앞에 섰다.",
+    "세 층으로 쌓인 아치를 올려다보았다."
+   ]
+  },
+  {
+   "id": "spot_ar_stadion",
+   "region": "aegea",
+   "name": "스타디온 결승선",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    970,
+    647,
+    972,
+    649
+   ],
+   "need_badges": 4,
+   "lines": [
+    "스타디온 결승선 기둥 곁에 섰다.",
+    "긴 흙 트랙 끝에서 출발선을 돌아보았다."
+   ]
+  },
+  {
+   "id": "spot_ar_palaestra",
+   "region": "aegea",
+   "name": "팔라이스트라",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    828,
+    597,
+    830,
+    599
+   ],
+   "need_badges": 4,
+   "lines": [
+    "기둥 둘린 수련장 앞에 섰다.",
+    "모래 마당에서 들려오는 기합 소리를 들었다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.arena",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "아레나시티 스탬프",
+   "lines": [
+    "아레나시티 스탬프대에서 원반 투사 도장을 찍었다."
+   ]
+  }
+ ]
+}

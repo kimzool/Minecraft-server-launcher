@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P15 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "aegea_arena_guest",
+   "name": "🏛 경기장의 손님",
+   "grade": "common",
+   "desc": "원형 경기장의 투사 도시 아레나에 들렀다.",
+   "condition": {
+    "type": "key",
+    "key": "place:arena"
+   }
+  },
+  {
+   "id": "aegea_stadion_dawn",
+   "name": "✦ 새벽의 출발선",
+   "grade": "rare",
+   "desc": "동틀 녘 아레나 스타디온 출발선에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     906,
+     80,
+     656,
+     910,
+     90,
+     666
+    ],
+    "weather": "any",
+    "time": "dawn",
+    "need_badges": 4
+   },
+   "hidden": true
+  }
+ ]
+}
