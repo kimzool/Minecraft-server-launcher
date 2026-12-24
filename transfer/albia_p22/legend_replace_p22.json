@@ -1,0 +1,670 @@
+{
+ "legends": [
+  {
+   "id": "kyogre",
+   "name": "가이오가",
+   "pokemon": "kyogre level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    1.5,
+    52.5,
+    1430.5
+   ],
+   "yaw": 90,
+   "radius": 16,
+   "keep": 48,
+   "title": "lgd_kyogre",
+   "region_name": "알비아지방",
+   "moves": [
+    "originpulse",
+    "icebeam",
+    "thunder",
+    "calmmind"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.q.ky_orb"
+    ],
+    "lead_type": "water"
+   },
+   "when": {
+    "weather": "rain"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "☔",
+    "subtitle": "깊은 물이 천천히 부풀어 오른다",
+    "sound": "minecraft:entity.elder_guardian.ambient"
+   },
+   "refuse": "물가는 잠잠하다. 물 밑의 그림자가 스쳐 갈 뿐이다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "마흔 날의 비",
+    "need_tags": [
+     "cbv.q.ky_log"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "옛 등대지기 앨버트의 일지: 여드레째 비. 바다가 숨을 쉬는 것처럼 부풀었다 가라앉는다. 뒤의 석 장은 뜯겨 나갔다.",
+      "auto_tags": [
+       "cbv.q.ky_log"
+      ],
+      "auto_line": "등대 일지의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "p1",
+      "text": "첫 장: 비 열이틀째, 등대의 불이 저절로 꺼졌다. 물 밑에서 푸른 줄무늬가 빛났다.",
+      "auto_tags": [
+       "cbv.q.ky_p1"
+      ],
+      "auto_line": "일지의 첫 장을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p2",
+      "text": "둘째 장: 비 스무이레째, 물높이 열아홉 자. 강물이 산 쪽으로 거슬러 올랐다. 비로 바다를 넓힌 것이 깊은 물 밑에 잠들어 있다고 한다.",
+      "auto_tags": [
+       "cbv.q.ky_p2"
+      ],
+      "auto_line": "일지의 둘째 장을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p3",
+      "text": "마지막 장: 마흔째 밤, 종지기가 남빛 구슬을 들고 종을 세 번 치자 비가 그쳤다. 구슬을 훔친 밀수꾼은 열쇠를 쥐고 달아났다. 스켈레이섬은 솔트클리프 항구에서 배로 간다.",
+      "auto_tags": [
+       "cbv.q.ky_p3"
+      ],
+      "auto_line": "일지의 마지막 장을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "lead",
+      "text": "예배당지기 콜름: 바다의 것은 물과 친한 이를 먼저 알아본다. 물 포켓몬을 맨 앞에 세우자.",
+      "auto_tags": [
+       "cbv.q.ky_orb"
+      ],
+      "auto_line": "콜름의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「남빛 구슬」을 받았다. 비 오는 날 구슬을 지니고 예배당 바닥문 아래 바다 동굴의 물가에 서자."
+     }
+    ],
+    "hide_locked": true
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:heart_of_the_sea",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"남빛 구슬\", \"color\": \"#3B82F6\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"마흔 날의 비를 그치게 한 깊은 바다 빛 구슬\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "비 오는 날 스켈레이섬 예배당 아래에서 바다를 넓힌 것과 마주 섰다.",
+    "catch": "마흔 날의 비를 부르던 바다의 주인이 내 곁에서 숨 쉬기 시작했다.",
+    "release": "그 포켓몬을 다시 깊은 바다로 돌려보냈다."
+   }
+  },
+  {
+   "id": "groudon",
+   "name": "그란돈",
+   "pokemon": "groudon level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    1702.5,
+    43,
+    1512.5
+   ],
+   "yaw": 90,
+   "radius": 14,
+   "keep": 48,
+   "title": "lgd_groudon",
+   "region_name": "알비아지방",
+   "moves": [
+    "precipiceblades",
+    "lavaplume",
+    "rockslide",
+    "bulkup"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.q.gd_open"
+    ],
+    "lead_type": "fire"
+   },
+   "when": {
+    "time": [
+     4000,
+     8000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "☀",
+    "subtitle": "바위인 줄 알았던 것이 천천히 눈을 뜬다",
+    "sound": "minecraft:entity.warden.heartbeat"
+   },
+   "refuse": "용암은 잔잔하다. 바위 밑에서 느린 숨소리만 들린다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "마른 해의 거인",
+    "need_tags": [
+     "cbv.q.gd_log"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "산업 박물관의 붉은 돌판: 비 한 방울 없던 해, 땅이 일어나 바다를 밀어냈다. 아래쪽 세 조각은 흩어졌다.",
+      "auto_tags": [
+       "cbv.q.gd_log"
+      ],
+      "auto_line": "붉은 돌판의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "p1",
+      "text": "첫 조각: 첫째, 땅이 솟았다.",
+      "auto_tags": [
+       "cbv.q.gd_p1"
+      ],
+      "auto_line": "돌판의 첫 조각을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p2",
+      "text": "둘째 조각: 둘째, 불이 그 뒤를 따랐다. 땅을 넓힌 거인은 땅속 불 곁에 잠들었다고 한다.",
+      "auto_tags": [
+       "cbv.q.gd_p2"
+      ],
+      "auto_line": "돌판의 둘째 조각을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "p3",
+      "text": "셋째 조각: 셋째, 바다가 마지막으로 물러났다. 세 조각을 맞추면 김이 나는 섬 모양이 된다. 토르윅섬은 왕도 남쪽 선착장에서 배로 간다.",
+      "auto_tags": [
+       "cbv.q.gd_p3"
+      ],
+      "auto_line": "돌판의 셋째 조각을 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "lead",
+      "text": "온천 여관 주인 잉그리드: 불과 친한 아이를 앞세우자. 밸브는 돌판에 적힌 순서대로 돌린다.",
+      "auto_tags": [
+       "cbv.q.gd_orb"
+      ],
+      "auto_line": "잉그리드의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「붉은 구슬」을 받았다. 맑은 한낮 구슬을 지니고 보일러실 뒷문 아래 용암굴 가운데 바위에 서자."
+     }
+    ],
+    "hide_locked": true
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:magma_cream",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"붉은 구슬\", \"color\": \"#EF4444\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"심장처럼 천천히 따뜻해졌다 식는 구슬\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "맑은 한낮 토르윅섬 밑 용암굴에서 땅을 넓힌 거인과 마주 섰다.",
+    "catch": "마른 해의 거인이 내 곁에서 느리게 숨 쉬기 시작했다.",
+    "release": "그 포켓몬을 다시 땅속 불 곁으로 돌려보냈다."
+   }
+  },
+  {
+   "id": "rayquaza",
+   "name": "레쿠쟈",
+   "pokemon": "rayquaza level=65",
+   "dim": "cbv:albia",
+   "pos": [
+    320.5,
+    119,
+    280.5
+   ],
+   "yaw": 0,
+   "radius": 10,
+   "keep": 40,
+   "title": "lgd_rayquaza",
+   "region_name": "알비아지방",
+   "moves": [
+    "dragonascent",
+    "extremespeed",
+    "dragonpulse",
+    "airslash"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.q.sk_f5"
+    ],
+    "lead_type": "flying",
+    "party": [
+     "kyogre",
+     "groudon"
+    ]
+   },
+   "when": {
+    "weather": "any"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✦",
+    "subtitle": "구름이 갈라지고 푸른 용이 내려온다",
+    "sound": "minecraft:entity.ender_dragon.growl"
+   },
+   "refuse": "구름 너머에서 무언가 내려다볼 뿐이다. 비행 포켓몬을 앞세우고 바다와 땅의 두 친구를 모두 데리고 있어야 할 것 같다.",
+   "note": {
+    "title": "하늘의 중재자",
+    "need_tags": [
+     "cbv.q.sk_log"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "그레이스 박사: 북서쪽 바다의 구름 탑에 비문이 있다. '둘을 데려온 자에게만 하늘이 내려온다.' 배는 카르웬 북쪽 선착장의 뱃사공 그리프가 몬다.",
+      "auto_tags": [
+       "cbv.q.sk_log"
+      ],
+      "auto_line": "그레이스 박사의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "f1",
+      "text": "구름 탑 1층: 첫째, 하늘은 듣는다.",
+      "auto_tags": [
+       "cbv.q.sk_f1"
+      ],
+      "auto_line": "1층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f2",
+      "text": "구름 탑 2층: 둘째, 하늘은 기다린다.",
+      "auto_tags": [
+       "cbv.q.sk_f2"
+      ],
+      "auto_line": "2층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f3",
+      "text": "구름 탑 3층: 셋째, 하늘은 가운데 선다.",
+      "auto_tags": [
+       "cbv.q.sk_f3"
+      ],
+      "auto_line": "3층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f4",
+      "text": "구름 탑 4층: 넷째, 하늘은 운다.",
+      "auto_tags": [
+       "cbv.q.sk_f4"
+      ],
+      "auto_line": "4층 수도승의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "f5",
+      "text": "구름 탑 5층: 다섯째, 하늘은 내려온다. 비행 포켓몬을 앞세우고 바다와 땅의 두 친구를 모두 데리고 옥상에 서자.",
+      "auto_tags": [
+       "cbv.q.sk_f5"
+      ],
+      "auto_line": "5층 수도승의 말이 전설 노트에 적혔다."
+     }
+    ],
+    "hide_locked": true
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "구름 탑 꼭대기에서 바다와 땅과 하늘이 다시 만났다.",
+    "catch": "하늘의 중재자가 내 곁으로 내려왔다.",
+    "release": "그 포켓몬을 다시 구름 위로 돌려보냈다."
+   }
+  },
+  {
+   "id": "reshiram",
+   "name": "레시라무",
+   "pokemon": "reshiram level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    700.5,
+    89,
+    450.5
+   ],
+   "yaw": -90,
+   "radius": 10,
+   "keep": 40,
+   "title": "lgd_reshiram",
+   "region_name": "알비아지방",
+   "moves": [
+    "blueflare",
+    "fusionflare",
+    "dragonpulse",
+    "extrasensory"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.q.tw_ts"
+    ],
+    "lead_type": "fire"
+   },
+   "when": {
+    "time": [
+     4000,
+     8000
+    ],
+    "weather": "clear"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "☀",
+    "subtitle": "흰 깃털이 햇빛 속에서 천천히 펼쳐진다",
+    "sound": "minecraft:entity.blaze.ambient"
+   },
+   "refuse": "받침 위로 바람만 지나간다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "두 왕자 · 진실의 길",
+    "need_tags": [
+     "cbv.q.tw_log"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "성당지기 셉티머스: 왕관 성당의 창 네 장에 쌍둥이 왕자의 이야기가 있다. 순서는 뒤섞여 있다.",
+      "auto_tags": [
+       "cbv.q.tw_log"
+      ],
+      "auto_line": "셉티머스의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "w4",
+      "text": "창 네 장: 회색 용 한 마리와 왕도를 세웠다. 진실과 이상으로 갈라서자 용도 희고 검게 나뉘었다. 이레를 싸운 두 용은 지쳐 돌이 되었다.",
+      "auto_tags": [
+       "cbv.q.tw_w4"
+      ],
+      "auto_line": "창 네 장의 이야기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "book",
+      "text": "왕국 연대기: 형의 이름은 에드릭, 동생의 이름은 테런스. 옛 성벽 서쪽 끝은 형을, 동쪽 끝은 동생을 기린다.",
+      "auto_tags": [
+       "cbv.q.tw_book"
+      ],
+      "auto_line": "왕국 연대기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "t",
+      "text": "성벽 연구가 에번: 서쪽 끝 받침에는 '본 대로 말하라'라고 새겨져 있다. 좌표로는 700, 450쯤이다.",
+      "auto_tags": [
+       "cbv.q.tw_t"
+      ],
+      "auto_line": "진실의 길이 전설 노트에 적혔다."
+     },
+     {
+      "id": "lead",
+      "text": "진실의 기사 로웨나: 있는 그대로를 비추는 한낮, 불과 친한 이를 맨 앞에 세우자.",
+      "auto_tags": [
+       "cbv.q.tw_ts"
+      ],
+      "auto_line": "로웨나의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「흰 돌」을 받았다. 맑은 한낮 돌을 지니고 옛 성벽 서쪽 끝 받침 앞에 서자."
+     }
+    ],
+    "hide_locked": true
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:quartz",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"흰 돌\", \"color\": \"#F8FAFC\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"햇빛을 받으면 안쪽이 불씨처럼 밝아지는 돌\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "맑은 한낮 옛 성벽 서쪽 끝에서 진실을 비추는 흰 용과 마주 섰다.",
+    "catch": "에드릭 왕자가 탔던 흰 용이 내 곁에서 불꽃을 밝혔다.",
+    "release": "흰 용을 다시 성벽 서쪽 하늘로 돌려보냈다."
+   }
+  },
+  {
+   "id": "zekrom",
+   "name": "제크로무",
+   "pokemon": "zekrom level=60",
+   "dim": "cbv:albia",
+   "pos": [
+    1300.5,
+    88,
+    450.5
+   ],
+   "yaw": 90,
+   "radius": 10,
+   "keep": 40,
+   "title": "lgd_zekrom",
+   "region_name": "알비아지방",
+   "moves": [
+    "boltstrike",
+    "fusionbolt",
+    "dragonclaw",
+    "crunch"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.q.tw_is"
+    ],
+    "lead_type": "electric"
+   },
+   "when": {
+    "weather": "thunder"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "⚡",
+    "subtitle": "먹구름 속에서 검은 날개가 번개를 두른다",
+    "sound": "minecraft:entity.lightning_bolt.thunder"
+   },
+   "refuse": "받침 위로 바람만 지나간다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "두 왕자 · 이상의 길",
+    "need_tags": [
+     "cbv.q.tw_log"
+    ],
+    "clues": [
+     {
+      "id": "log",
+      "text": "성당지기 셉티머스: 왕관 성당의 창 네 장에 쌍둥이 왕자의 이야기가 있다. 순서는 뒤섞여 있다.",
+      "auto_tags": [
+       "cbv.q.tw_log"
+      ],
+      "auto_line": "셉티머스의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "w4",
+      "text": "창 네 장: 회색 용 한 마리와 왕도를 세웠다. 진실과 이상으로 갈라서자 용도 희고 검게 나뉘었다. 이레를 싸운 두 용은 지쳐 돌이 되었다.",
+      "auto_tags": [
+       "cbv.q.tw_w4"
+      ],
+      "auto_line": "창 네 장의 이야기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "book",
+      "text": "왕국 연대기: 형의 이름은 에드릭, 동생의 이름은 테런스. 옛 성벽 서쪽 끝은 형을, 동쪽 끝은 동생을 기린다.",
+      "auto_tags": [
+       "cbv.q.tw_book"
+      ],
+      "auto_line": "왕국 연대기를 전설 노트에 옮겨 적었다."
+     },
+     {
+      "id": "i",
+      "text": "성벽 연구가 에번: 동쪽 끝 받침에는 '바라는 대로 걸어라'라고 새겨져 있다. 좌표로는 1300, 450쯤이다.",
+      "auto_tags": [
+       "cbv.q.tw_i"
+      ],
+      "auto_line": "이상의 길이 전설 노트에 적혔다."
+     },
+     {
+      "id": "lead",
+      "text": "이상의 기사 가레스: 천둥 치는 날, 번개와 친한 이를 맨 앞에 세우자.",
+      "auto_tags": [
+       "cbv.q.tw_is"
+      ],
+      "auto_line": "가레스의 말이 전설 노트에 적혔다."
+     },
+     {
+      "id": "key",
+      "text": "「검은 돌」을 받았다. 천둥 치는 날 돌을 지니고 옛 성벽 동쪽 끝 받침 앞에 서자."
+     }
+    ],
+    "hide_locked": true
+   },
+   "key": {
+    "clue": "key",
+    "item": "minecraft:flint",
+    "components": {
+     "minecraft:custom_name": "{\"text\": \"검은 돌\", \"color\": \"#64748B\", \"italic\": false, \"bold\": true}",
+     "minecraft:lore": [
+      "{\"text\": \"손끝에 작은 번개가 튀는 돌\", \"color\": \"gray\", \"italic\": false}",
+      "{\"text\": \"받은 사람만 쓸 수 있어요\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:enchantment_glint_override": true,
+     "minecraft:max_stack_size": 1
+    }
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "천둥 치는 날 옛 성벽 동쪽 끝에서 이상을 좇는 검은 용과 마주 섰다.",
+    "catch": "테런스 왕자가 탔던 검은 용이 내 곁에서 번개를 둘렀다.",
+    "release": "검은 용을 다시 성벽 동쪽 하늘로 돌려보냈다."
+   }
+  },
+  {
+   "id": "eternatus",
+   "name": "무한다이노",
+   "pokemon": "eternatus level=55",
+   "dim": "cbv:albia",
+   "pos": [
+    256.5,
+    47,
+    651.5
+   ],
+   "yaw": -90,
+   "radius": 12,
+   "keep": 40,
+   "title": "lgd_eternatus",
+   "region_name": "알비아지방",
+   "moves": [
+    "dynamaxcannon",
+    "sludgebomb",
+    "flamethrower",
+    "recover"
+   ],
+   "need": {
+    "badges": 0,
+    "tags": [
+     "cbv.q.et_all",
+     "cbv.q.et_3"
+    ],
+    "lead_type": "dragon",
+    "journal": [
+     "key:albia:dynamax"
+    ]
+   },
+   "when": {
+    "weather": "any"
+   },
+   "once": true,
+   "retry_minutes": 30,
+   "return_minutes": 60,
+   "linger_seconds": 60,
+   "appear": {
+    "title": "✹",
+    "subtitle": "붉은 뼈대가 땅속에서 천천히 몸을 일으킨다",
+    "sound": "minecraft:entity.warden.emerge"
+   },
+   "refuse": "박동이 멀어진다. 아직 갖추지 못한 것이 있는 것 같다.",
+   "note": {
+    "title": "땅속의 붉은 박동",
+    "need_tags": [
+     "cbv.q.et_c"
+    ],
+    "clues": [
+     {
+      "id": "shards",
+      "text": "바다와 호수와 우물과 동굴 바닥에서 붉게 뛰는 조각 다섯 개를 찾았다. 박동은 모두 서쪽 광산 도시 땅속으로 흘러갔다.",
+      "auto_tags": [
+       "cbv.q.et_all"
+      ],
+      "auto_line": "붉은 조각의 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "mine",
+      "text": "채석장 반장 오웨인: 옛 갱도를 막은 건 무너져서가 아니라 바닥이 붉게 빛나서였다.",
+      "auto_tags": [
+       "cbv.q.et_1"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "song",
+      "text": "하프 연주자 앙하라드: 붉은 용은 용이 아니라 별에서 떨어져 땅속에 묻힌 것이었다.",
+      "auto_tags": [
+       "cbv.q.et_2"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     },
+     {
+      "id": "root",
+      "text": "그레이스 박사: 파워스팟의 힘은 모두 카르웬 채석장 밑으로 이어진다. 다이맥스 밴드를 지니고 용의 힘을 아는 포켓몬을 앞세우자.",
+      "auto_tags": [
+       "cbv.q.et_3"
+      ],
+      "auto_line": "들은 이야기가 전설 노트에 적혔다."
+     }
+    ],
+    "hide_locked": true
+   },
+   "journal": {
+    "region": "albia",
+    "meet": "카르웬 옛 갱도 너머에서 다이맥스 힘의 뿌리와 마주 섰다.",
+    "catch": "땅속에서 붉게 숨 쉬던 것이 내 곁에서 잠잠해졌다.",
+    "release": "그 포켓몬을 다시 깊은 땅속으로 돌려보냈다."
+   }
+  }
+ ]
+}
