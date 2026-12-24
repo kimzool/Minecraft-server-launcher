@@ -1,0 +1,32 @@
+{
+ "oliva": {
+  "blocks": 1762,
+  "cmds": 1771,
+  "chunks": 56,
+  "forceload": "execute in cbv:aegea run forceload add 240 1216 367 1327"
+ },
+ "myrtos": {
+  "blocks": 3347,
+  "cmds": 3368,
+  "chunks": 99,
+  "forceload": "execute in cbv:aegea run forceload add 432 1024 607 1167"
+ },
+ "petra": {
+  "blocks": 4683,
+  "cmds": 4702,
+  "chunks": 100,
+  "forceload": "execute in cbv:aegea run forceload add 688 1168 847 1327"
+ },
+ "kaliporto": {
+  "blocks": 3310,
+  "cmds": 3320,
+  "chunks": 88,
+  "forceload": "execute in cbv:aegea run forceload add 992 992 1167 1119"
+ },
+ "thera": {
+  "blocks": 920,
+  "cmds": 920,
+  "chunks": 10,
+  "forceload": "execute in cbv:aegea run forceload add 1392 1088 1471 1119"
+ }
+}
