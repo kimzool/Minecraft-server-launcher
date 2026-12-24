@@ -1,0 +1,12 @@
+{
+ "signs": 1,
+ "changed": 16268,
+ "cmds": 16942,
+ "parts": 4,
+ "forceload": [
+  "execute in cbv:aegea run forceload add 400 592 655 719",
+  "execute in cbv:aegea run forceload add 656 592 799 719",
+  "execute in cbv:aegea run forceload add 784 622"
+ ],
+ "check_parts": 5
+}
