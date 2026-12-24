@@ -1,0 +1,88 @@
+{
+ "_설명": "journal.json 에 더할 P24 줄. places 4줄(델포스, 사진 명소 3), advancements 스탬프 1줄. 앞서 넣은 줄은 그대로 두고 추가만 해요. 배지 6개 기준. id 에 aegea 를 넣었어요.",
+ "places": [
+  {
+   "id": "aegea_delfos",
+   "region": "aegea",
+   "name": "델포스시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    250,
+    578,
+    416,
+    724
+   ],
+   "need_badges": 6,
+   "lines": [
+    "성스러운 길 끝 고원, 신탁의 마을 델포스에 도착했다.",
+    "보랏빛 지붕들 사이로 별의 관측탑 돔이 솟아 있었다."
+   ]
+  },
+  {
+   "id": "spot_aegea_dl_observatory",
+   "region": "aegea",
+   "name": "별의 관측탑 앞",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    335,
+    632,
+    337,
+    634
+   ],
+   "need_badges": 6,
+   "lines": [
+    "별의 관측탑 보라 돔 아래에 섰다.",
+    "돔 꼭대기 끝에서 희미한 빛이 하늘을 가리켰다."
+   ]
+  },
+  {
+   "id": "spot_aegea_dl_omphalos",
+   "region": "aegea",
+   "name": "배꼽돌 광장",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    337,
+    673,
+    339,
+    675
+   ],
+   "need_badges": 6,
+   "lines": [
+    "세상의 한가운데라는 배꼽돌 곁에 섰다.",
+    "보라 별빛 무늬가 발밑에서 사방으로 퍼져 나갔다."
+   ]
+  },
+  {
+   "id": "spot_aegea_dl_theater",
+   "region": "aegea",
+   "name": "원형 극장 무대",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    285,
+    657,
+    287,
+    659
+   ],
+   "need_badges": 6,
+   "lines": [
+    "원형 극장 무대 옆에 섰다.",
+    "텅 빈 객석에서 옛 노래의 메아리가 들리는 것 같았다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.delfos",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "델포스시티 스탬프",
+   "lines": [
+    "델포스시티 스탬프대에서 배꼽돌 도장을 찍었다."
+   ]
+  }
+ ]
+}

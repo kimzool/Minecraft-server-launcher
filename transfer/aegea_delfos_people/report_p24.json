@@ -1,0 +1,331 @@
+{
+ "npc": [
+  [
+   "dl_nurse",
+   "간호사 엘피스",
+   355,
+   109,
+   642,
+   90
+  ],
+  [
+   "dl_clerk",
+   "프렌들리숍 점원 니코스",
+   313,
+   109,
+   681,
+   180
+  ],
+  [
+   "dl_guide",
+   "체육관 안내원 셀레네",
+   326,
+   109,
+   631,
+   0
+  ],
+  [
+   "dl_inn",
+   "월계수 여관 주인 다프네",
+   342,
+   109,
+   684,
+   180
+  ],
+  [
+   "dl_archivist",
+   "문서관지기 헤로도로스",
+   360,
+   109,
+   682,
+   180
+  ],
+  [
+   "dl_priestess",
+   "신전 무녀 테미스토",
+   292,
+   109,
+   634,
+   180
+  ],
+  [
+   "dl_actor",
+   "극장 배우 아리온",
+   279,
+   109,
+   670,
+   -90
+  ],
+  [
+   "dl_seer",
+   "점술가 시빌라",
+   256,
+   109,
+   585,
+   0
+  ],
+  [
+   "dl_weaver",
+   "보라 천 짜는 사람 필로멜라",
+   277,
+   109,
+   585,
+   0
+  ],
+  [
+   "dl_baker",
+   "빵 굽는 사람 키릴로스",
+   367,
+   109,
+   585,
+   0
+  ],
+  [
+   "dl_kid",
+   "광장 아이 이오",
+   334,
+   109,
+   673,
+   180
+  ],
+  [
+   "dl_elder",
+   "배꼽돌 할아버지 피토클레스",
+   326,
+   109,
+   651,
+   0
+  ],
+  [
+   "dl_eguard",
+   "동문 경비 파우사니아스",
+   407,
+   109,
+   661,
+   90
+  ],
+  [
+   "dl_nguard",
+   "북동문 경비 아낙시만드로스",
+   407,
+   109,
+   601,
+   90
+  ],
+  [
+   "dl_pilgrim",
+   "순례자 크산티페",
+   343,
+   109,
+   679,
+   180
+  ]
+ ],
+ "heal": [
+  356,
+  109,
+  643
+ ],
+ "pc": [
+  357,
+  109,
+  648
+ ],
+ "shops": [
+  [
+   "델포스 프렌들리숍",
+   "cobblemon:twisted_spoon",
+   "cobblemon:twisted_spoon",
+   "20000"
+  ],
+  [
+   "델포스 프렌들리숍",
+   "cobblemon:light_clay",
+   "cobblemon:light_clay",
+   "10000"
+  ],
+  [
+   "델포스 프렌들리숍",
+   "cobblemon:psychic_seed",
+   "cobblemon:psychic_seed",
+   "8000"
+  ],
+  [
+   "델포스 프렌들리숍",
+   "cobblemon:mental_herb",
+   "cobblemon:mental_herb",
+   "6000"
+  ],
+  [
+   "델포스 프렌들리숍",
+   "배꼽돌 광장 엽서",
+   "minecraft:paper",
+   "500"
+  ],
+  [
+   "보라 천 공방",
+   "신전 휘장 깃발",
+   "minecraft:purple_banner",
+   "900"
+  ],
+  [
+   "보라 천 공방",
+   "조개 보라 천",
+   "minecraft:purple_wool",
+   "300"
+  ],
+  [
+   "보라 천 공방",
+   "순례자 깔개",
+   "minecraft:magenta_carpet",
+   "250"
+  ],
+  [
+   "보라 천 공방",
+   "cobblemon:resist_feather",
+   "cobblemon:resist_feather",
+   "300"
+  ],
+  [
+   "보라 천 공방",
+   "cobblemon:genius_feather",
+   "cobblemon:genius_feather",
+   "300"
+  ],
+  [
+   "새벽 화덕 빵집",
+   "월계수 잎 빵",
+   "minecraft:bread",
+   "200"
+  ],
+  [
+   "새벽 화덕 빵집",
+   "신전 꿀",
+   "minecraft:honey_bottle",
+   "250"
+  ],
+  [
+   "새벽 화덕 빵집",
+   "무화과 파이",
+   "minecraft:pumpkin_pie",
+   "350"
+  ]
+ ],
+ "spots": [
+  [
+   "별의 관측탑 앞",
+   "델포스시티",
+   336,
+   109,
+   633,
+   "grass_block[snowy=false]"
+  ],
+  [
+   "배꼽돌 광장",
+   "델포스시티",
+   338,
+   109,
+   674,
+   "grass_block[snowy=false]"
+  ],
+  [
+   "원형 극장 무대",
+   "델포스시티",
+   286,
+   109,
+   658,
+   "grass_block[snowy=false]"
+  ]
+ ],
+ "hidden": [
+  [
+   "h34",
+   "관측탑 북쪽 기단 뒤",
+   330,
+   109,
+   602,
+   "cobblemon:light_clay",
+   1
+  ],
+  [
+   "h35",
+   "원형 극장 뒤",
+   257,
+   109,
+   668,
+   "cobblemon:metronome",
+   1
+  ],
+  [
+   "h36",
+   "신탁 신전 뒤",
+   292,
+   109,
+   606,
+   "cobblemon:psychic_seed",
+   1
+  ]
+ ],
+ "spawn": [
+  [
+   "cbv:aegea_town(흰 돌바닥 근처)",
+   "espurr",
+   "common",
+   "39-42"
+  ],
+  [
+   "cbv:aegea_town(흰 돌바닥 근처)",
+   "natu",
+   "uncommon",
+   "39-42"
+  ],
+  [
+   "cbv:aegea_town(흰 돌바닥 근처)",
+   "solosis",
+   "rare",
+   "40-43"
+  ]
+ ],
+ "tp": {
+  "tp": [
+   330,
+   109,
+   680
+  ],
+  "tp_center": [
+   344,
+   109,
+   647
+  ],
+  "tp_gym": [
+   330,
+   109,
+   631
+  ],
+  "tp_temple": [
+   292,
+   109,
+   636
+  ],
+  "tp_theater": [
+   286,
+   109,
+   668
+  ]
+ },
+ "stamp": [
+  324,
+  109,
+  668
+ ],
+ "merchant": [
+  337,
+  109,
+  668
+ ],
+ "tutor": [
+  391,
+  109,
+  674
+ ]
+}

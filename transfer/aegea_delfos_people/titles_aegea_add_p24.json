@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P24 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "aegea_delfos_guest",
+   "name": "☽ 신탁의 손님",
+   "grade": "common",
+   "desc": "신탁의 마을 델포스에 들렀다.",
+   "condition": {
+    "type": "key",
+    "key": "place:aegea_delfos"
+   }
+  },
+  {
+   "id": "aegea_omphalos_night",
+   "name": "✦ 한가운데의 밤",
+   "grade": "rare",
+   "desc": "한밤중 델포스 배꼽돌 곁에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     327,
+     108,
+     659,
+     333,
+     113,
+     665
+    ],
+    "weather": "any",
+    "time": "midnight",
+    "need_badges": 6
+   },
+   "hidden": true
+  }
+ ]
+}
