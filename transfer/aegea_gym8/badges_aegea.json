@@ -1,0 +1,211 @@
+{
+ "title": "에게아지방 배지",
+ "advancements": [
+  "cbv_aegea:ebadges/badge1",
+  "cbv_aegea:ebadges/badge2",
+  "cbv_aegea:ebadges/badge3",
+  "cbv_aegea:ebadges/badge4",
+  "cbv_aegea:ebadges/badge5",
+  "cbv_aegea:ebadges/badge6",
+  "cbv_aegea:ebadges/badge7",
+  "cbv_aegea:ebadges/badge8"
+ ],
+ "slots": [
+  10,
+  12,
+  14,
+  16,
+  28,
+  30,
+  32,
+  34
+ ],
+ "got": [
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"월계관 배지\", \"color\": \"green\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"미르토스 체육관 · 풀 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 다프니에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7821
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"기둥 배지\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"페트라 체육관 · 바위 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 페트로스에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7822
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"파도 배지\", \"color\": \"aqua\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"칼리포르토 체육관 · 물 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 테티스에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7823
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"화로 배지\", \"color\": \"red\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"테라 체육관 · 불꽃 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 헤스티아에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7824
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"투사 배지\", \"color\": \"dark_red\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아레나시티 체육관 · 격투 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 레오니다스에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7825
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"돌풍 배지\", \"color\": \"aqua\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아이올로스시티 체육관 · 비행 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 제피로스에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7826
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"신탁 배지\", \"color\": \"light_purple\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"델포스시티 체육관 · 에스퍼 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 카산드라에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7827
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"용비늘 배지\", \"color\": \"dark_red\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아스트라시티 체육관 · 드래곤 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 카드모스에게 이겨서 받은 배지\", \"color\": \"gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7828
+   }
+  }
+ ],
+ "not": [
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"1번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"미르토스 체육관 · 풀 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 다프니 · 시든 화단 꽃피우기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.15 / 55 / 80 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7921
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"2번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"페트라 체육관 · 바위 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 페트로스 · 무너진 신전 기둥 밀기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.20 / 58 / 82 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7922
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"3번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"칼리포르토 체육관 · 물 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 테티스 · 수문 밸브 다리\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.25 / 61 / 84 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7923
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"4번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"테라 체육관 · 불꽃 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 헤스티아 · 대장간 화로 불씨 잇기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.30 / 66 / 88 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7924
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"5번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아레나시티 체육관 · 격투 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 레오니다스 · 사범 따라 하기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.36 / 71 / 91 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7925
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"6번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아이올로스시티 체육관 · 비행 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 제피로스 · 바람길 건너기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.41 / 74 / 93 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7926
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"7번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"델포스시티 체육관 · 에스퍼 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 카산드라 · 별자리 순간이동\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.45 / 78 / 97 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7927
+   }
+  },
+  {
+   "item": "minecraft:popped_chorus_fruit",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"8번째 배지 · 미획득\", \"color\": \"dark_gray\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"아스트라시티 체육관 · 드래곤 타입\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 카드모스 · 용의 눈 피하기\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"관장 에이스 Lv.50 / 80 / 99 (여행 단계별)\", \"color\": \"dark_gray\", \"bold\": false, \"italic\": false}"
+    ],
+    "minecraft:custom_model_data": 7928
+   }
+  }
+ ]
+}

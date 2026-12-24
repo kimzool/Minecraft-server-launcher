@@ -1,0 +1,592 @@
+{
+ "e_g8_echion": {
+  "_t1": [
+   {
+    "species": "dragonair",
+    "level": 44,
+    "moveset": [
+     "dragonrush",
+     "aquatail",
+     "thunderwave",
+     "slam"
+    ],
+    "ability": "shedskin",
+    "nature": "adamant"
+   },
+   {
+    "species": "druddigon",
+    "level": 44,
+    "moveset": [
+     "dragonclaw",
+     "nightslash",
+     "metalclaw",
+     "scaryface"
+    ],
+    "ability": "roughskin",
+    "nature": "adamant"
+   }
+  ],
+  "_t2": [
+   {
+    "species": "dragonite",
+    "level": 76,
+    "moveset": [
+     "outrage",
+     "extremespeed",
+     "dragondance",
+     "aquatail"
+    ],
+    "ability": "innerfocus",
+    "nature": "adamant"
+   },
+   {
+    "species": "druddigon",
+    "level": 76,
+    "moveset": [
+     "outrage",
+     "ironhead",
+     "superpower",
+     "nightslash"
+    ],
+    "ability": "roughskin",
+    "nature": "adamant"
+   },
+   {
+    "species": "altaria",
+    "level": 76,
+    "moveset": [
+     "dragonpulse",
+     "moonblast",
+     "cottonguard",
+     "perishsong"
+    ],
+    "ability": "naturalcure",
+    "nature": "calm"
+   }
+  ],
+  "_t3": [
+   {
+    "species": "dragonite",
+    "level": 95,
+    "moveset": [
+     "outrage",
+     "extremespeed",
+     "dragondance",
+     "aquatail"
+    ],
+    "ability": "innerfocus",
+    "nature": "adamant"
+   },
+   {
+    "species": "druddigon",
+    "level": 95,
+    "moveset": [
+     "outrage",
+     "ironhead",
+     "superpower",
+     "nightslash"
+    ],
+    "ability": "roughskin",
+    "nature": "adamant"
+   },
+   {
+    "species": "altaria",
+    "level": 95,
+    "moveset": [
+     "dragonpulse",
+     "moonblast",
+     "cottonguard",
+     "perishsong"
+    ],
+    "ability": "naturalcure",
+    "nature": "calm"
+   },
+   {
+    "species": "kingdra",
+    "level": 95,
+    "moveset": [
+     "hydropump",
+     "dragonpulse",
+     "agility",
+     "icebeam"
+    ],
+    "ability": "sniper",
+    "nature": "modest"
+   }
+  ]
+ },
+ "e_g8_oudaios": {
+  "_t1": [
+   {
+    "species": "shelgon",
+    "level": 45,
+    "moveset": [
+     "dragonclaw",
+     "zenheadbutt",
+     "crunch",
+     "scaryface"
+    ],
+    "ability": "rockhead",
+    "nature": "adamant"
+   },
+   {
+    "species": "noivern",
+    "level": 45,
+    "moveset": [
+     "airslash",
+     "superfang",
+     "roost",
+     "screech"
+    ],
+    "ability": "infiltrator",
+    "nature": "timid"
+   },
+   {
+    "species": "cyclizar",
+    "level": 45,
+    "moveset": [
+     "dragonclaw",
+     "uturn",
+     "shiftgear",
+     "bite"
+    ],
+    "ability": "shedskin",
+    "nature": "jolly"
+   }
+  ],
+  "_t2": [
+   {
+    "species": "salamence",
+    "level": 77,
+    "moveset": [
+     "dragonclaw",
+     "zenheadbutt",
+     "crunch",
+     "flamethrower"
+    ],
+    "ability": "intimidate",
+    "nature": "naive"
+   },
+   {
+    "species": "noivern",
+    "level": 76,
+    "moveset": [
+     "airslash",
+     "dragonpulse",
+     "roost",
+     "tailwind"
+    ],
+    "ability": "infiltrator",
+    "nature": "timid"
+   },
+   {
+    "species": "cyclizar",
+    "level": 76,
+    "moveset": [
+     "dragonclaw",
+     "uturn",
+     "shiftgear",
+     "doubleedge"
+    ],
+    "ability": "regenerator",
+    "nature": "jolly"
+   }
+  ],
+  "_t3": [
+   {
+    "species": "salamence",
+    "level": 95,
+    "moveset": [
+     "dragonclaw",
+     "zenheadbutt",
+     "crunch",
+     "flamethrower"
+    ],
+    "ability": "intimidate",
+    "nature": "naive"
+   },
+   {
+    "species": "noivern",
+    "level": 95,
+    "moveset": [
+     "airslash",
+     "dragonpulse",
+     "roost",
+     "tailwind"
+    ],
+    "ability": "infiltrator",
+    "nature": "timid"
+   },
+   {
+    "species": "cyclizar",
+    "level": 95,
+    "moveset": [
+     "dragonclaw",
+     "uturn",
+     "shiftgear",
+     "doubleedge"
+    ],
+    "ability": "regenerator",
+    "nature": "jolly"
+   },
+   {
+    "species": "flygon",
+    "level": 96,
+    "moveset": [
+     "earthquake",
+     "dragonclaw",
+     "uturn",
+     "bugbuzz"
+    ],
+    "ability": "levitate",
+    "nature": "jolly"
+   }
+  ]
+ },
+ "e_g8_chthonia": {
+  "_t1": [
+   {
+    "species": "sliggoo",
+    "level": 46,
+    "moveset": [
+     "dragonpulse",
+     "waterpulse",
+     "curse",
+     "protect"
+    ],
+    "ability": "sapsipper",
+    "nature": "modest"
+   },
+   {
+    "species": "turtonator",
+    "level": 46,
+    "moveset": [
+     "flamethrower",
+     "dragonpulse",
+     "irondefense",
+     "bodyslam"
+    ],
+    "ability": "shellarmor",
+    "nature": "modest"
+   },
+   {
+    "species": "hakamoo",
+    "level": 46,
+    "moveset": [
+     "dragonclaw",
+     "dragondance",
+     "headbutt",
+     "screech"
+    ],
+    "ability": "bulletproof",
+    "nature": "adamant"
+   }
+  ],
+  "_t2": [
+   {
+    "species": "goodra",
+    "level": 77,
+    "moveset": [
+     "dragonpulse",
+     "bodyslam",
+     "muddywater",
+     "curse"
+    ],
+    "ability": "sapsipper",
+    "nature": "modest"
+   },
+   {
+    "species": "turtonator",
+    "level": 77,
+    "moveset": [
+     "overheat",
+     "dragonpulse",
+     "shellsmash",
+     "bodyslam"
+    ],
+    "ability": "shellarmor",
+    "nature": "modest"
+   },
+   {
+    "species": "dragalge",
+    "level": 77,
+    "moveset": [
+     "sludgebomb",
+     "dragonpulse",
+     "toxic",
+     "protect"
+    ],
+    "ability": "adaptability",
+    "nature": "modest"
+   }
+  ],
+  "_t3": [
+   {
+    "species": "goodra",
+    "level": 96,
+    "moveset": [
+     "dragonpulse",
+     "bodyslam",
+     "muddywater",
+     "curse"
+    ],
+    "ability": "sapsipper",
+    "nature": "modest"
+   },
+   {
+    "species": "turtonator",
+    "level": 96,
+    "moveset": [
+     "overheat",
+     "dragonpulse",
+     "shellsmash",
+     "bodyslam"
+    ],
+    "ability": "shellarmor",
+    "nature": "modest"
+   },
+   {
+    "species": "dragalge",
+    "level": 96,
+    "moveset": [
+     "sludgebomb",
+     "dragonpulse",
+     "toxic",
+     "protect"
+    ],
+    "ability": "adaptability",
+    "nature": "modest"
+   },
+   {
+    "species": "hydreigon",
+    "level": 96,
+    "moveset": [
+     "darkpulse",
+     "dragonpulse",
+     "flamethrower",
+     "hypervoice"
+    ],
+    "ability": "levitate",
+    "nature": "modest"
+   }
+  ]
+ },
+ "e_g8_cadmus": {
+  "_t1": [
+   {
+    "species": "drampa",
+    "level": 47,
+    "moveset": [
+     "dragonpulse",
+     "extrasensory",
+     "lightscreen",
+     "fly"
+    ],
+    "ability": "berserk",
+    "nature": "modest"
+   },
+   {
+    "species": "flygon",
+    "level": 47,
+    "moveset": [
+     "earthquake",
+     "dragontail",
+     "bugbuzz",
+     "screech"
+    ],
+    "ability": "levitate",
+    "nature": "jolly"
+   },
+   {
+    "species": "kommoo",
+    "level": 48,
+    "moveset": [
+     "dragonclaw",
+     "dragondance",
+     "headbutt",
+     "irondefense"
+    ],
+    "ability": "bulletproof",
+    "nature": "adamant"
+   },
+   {
+    "species": "garchomp",
+    "level": 49,
+    "moveset": [
+     "dragonclaw",
+     "bulldoze",
+     "slash",
+     "crunch"
+    ],
+    "ability": "roughskin",
+    "nature": "jolly"
+   },
+   {
+    "species": "haxorus",
+    "level": 50,
+    "moveset": [
+     "outrage",
+     "dragondance",
+     "crunch",
+     "breakingswipe"
+    ],
+    "ability": "moldbreaker",
+    "nature": "adamant",
+    "heldItem": [
+     "cobblemon:sitrus_berry"
+    ],
+    "gimmicks": {
+     "tera": "dragon"
+    }
+   }
+  ],
+  "_t2": [
+   {
+    "species": "drampa",
+    "level": 78,
+    "moveset": [
+     "dragonpulse",
+     "hypervoice",
+     "flamethrower",
+     "extrasensory"
+    ],
+    "ability": "berserk",
+    "nature": "modest"
+   },
+   {
+    "species": "hydreigon",
+    "level": 78,
+    "moveset": [
+     "darkpulse",
+     "dragonpulse",
+     "flamethrower",
+     "hypervoice"
+    ],
+    "ability": "levitate",
+    "nature": "modest"
+   },
+   {
+    "species": "kommoo",
+    "level": 79,
+    "moveset": [
+     "closecombat",
+     "dragonclaw",
+     "dragondance",
+     "irondefense"
+    ],
+    "ability": "bulletproof",
+    "nature": "adamant"
+   },
+   {
+    "species": "garchomp",
+    "level": 79,
+    "moveset": [
+     "dragonclaw",
+     "earthquake",
+     "swordsdance",
+     "crunch"
+    ],
+    "ability": "roughskin",
+    "nature": "jolly"
+   },
+   {
+    "species": "haxorus",
+    "level": 80,
+    "moveset": [
+     "outrage",
+     "dragondance",
+     "earthquake",
+     "crunch"
+    ],
+    "ability": "moldbreaker",
+    "nature": "adamant",
+    "heldItem": [
+     "cobblemon:sitrus_berry"
+    ],
+    "gimmicks": {
+     "tera": "dragon"
+    }
+   }
+  ],
+  "_t3": [
+   {
+    "species": "drampa",
+    "level": 97,
+    "moveset": [
+     "dragonpulse",
+     "hypervoice",
+     "flamethrower",
+     "extrasensory"
+    ],
+    "ability": "berserk",
+    "nature": "modest"
+   },
+   {
+    "species": "hydreigon",
+    "level": 97,
+    "moveset": [
+     "darkpulse",
+     "dragonpulse",
+     "flamethrower",
+     "hypervoice"
+    ],
+    "ability": "levitate",
+    "nature": "modest"
+   },
+   {
+    "species": "dragapult",
+    "level": 97,
+    "moveset": [
+     "phantomforce",
+     "dragondance",
+     "uturn",
+     "dragondarts"
+    ],
+    "ability": "clearbody",
+    "nature": "jolly"
+   },
+   {
+    "species": "kommoo",
+    "level": 98,
+    "moveset": [
+     "closecombat",
+     "dragonclaw",
+     "dragondance",
+     "irondefense"
+    ],
+    "ability": "bulletproof",
+    "nature": "adamant"
+   },
+   {
+    "species": "garchomp",
+    "level": 98,
+    "moveset": [
+     "dragonclaw",
+     "earthquake",
+     "swordsdance",
+     "crunch"
+    ],
+    "ability": "roughskin",
+    "nature": "jolly"
+   },
+   {
+    "species": "haxorus",
+    "level": 99,
+    "moveset": [
+     "outrage",
+     "dragondance",
+     "earthquake",
+     "crunch"
+    ],
+    "ability": "moldbreaker",
+    "nature": "adamant",
+    "heldItem": [
+     "cobblemon:dragon_fang"
+    ],
+    "gimmicks": {
+     "tera": "dragon"
+    }
+   }
+  ]
+ }
+}
