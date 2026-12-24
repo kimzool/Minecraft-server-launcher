@@ -1,0 +1,78 @@
+{
+ "e_g6_ikaros": {
+  "1": [
+   "pidgeotto 35 (twister,quickattack,featherdance,agility)",
+   "staravia 36 (wingattack,aerialace,quickattack,doubleteam)"
+  ],
+  "2": [
+   "pidgeot 70 (hurricane,heatwave,uturn,roost)",
+   "staraptor 70 (bravebird,closecombat,uturn,quickattack)",
+   "noctowl 71 (hurricane,psychic,airslash,roost)"
+  ],
+  "3": [
+   "pidgeot 89 (hurricane,heatwave,uturn,roost)",
+   "staraptor 89 (bravebird,closecombat,uturn,quickattack)",
+   "noctowl 89 (hurricane,psychic,airslash,roost)",
+   "toucannon 90 (beakblast,bulletseed,rockblast,knockoff)"
+  ]
+ },
+ "e_g6_aura": {
+  "1": [
+   "swablu 36 (dragonbreath,disarmingvoice,cottonguard,round)",
+   "tranquill 36 (aircutter,quickattack,detect,featherdance)",
+   "chatot 36 (chatter,hypervoice,roost,featherdance)"
+  ],
+  "2": [
+   "altaria 71 (dragonpulse,moonblast,roost,cottonguard)",
+   "unfezant 71 (airslash,uturn,roost,detect)",
+   "swanna 72 (hurricane,scald,icebeam,roost)"
+  ],
+  "3": [
+   "altaria 90 (dragonpulse,moonblast,roost,cottonguard)",
+   "unfezant 90 (airslash,uturn,roost,detect)",
+   "swanna 90 (hurricane,scald,icebeam,roost)",
+   "togekiss 91 (airslash,dazzlinggleam,aurasphere,roost)"
+  ]
+ },
+ "e_g6_boreas": {
+  "1": [
+   "skarmory 37 (steelwing,slash,payback,agility)",
+   "noctowl 37 (airslash,extrasensory,reflect,confusion)",
+   "farfetchd 37 (aircutter,knockoff,furycutter,aerialace)"
+  ],
+  "2": [
+   "skarmory 72 (bravebird,ironhead,spikes,roost)",
+   "honchkrow 72 (bravebird,suckerpunch,heatwave,roost)",
+   "sirfetchd 72 (closecombat,bravebird,leafblade,knockoff)"
+  ],
+  "3": [
+   "skarmory 91 (bravebird,ironhead,spikes,roost)",
+   "honchkrow 91 (bravebird,suckerpunch,heatwave,roost)",
+   "sirfetchd 91 (closecombat,bravebird,leafblade,knockoff)",
+   "braviary 92 (bravebird,closecombat,crushclaw,bulkup)"
+  ]
+ },
+ "e_g6_zephyros": {
+  "1": [
+   "corvisquire 38 (pluck,scaryface,furyattack,taunt)",
+   "swellow 38 (aerialace,quickattack,doubleteam,endeavor)",
+   "skiploom 39 (acrobatics,leechseed,bulletseed,uturn)",
+   "altaria 41 (dragonbreath,aerialace,cottonguard,round) @cobblemon:sitrus_berry"
+  ],
+  "2": [
+   "corviknight 72 (bravebird,bodypress,bulkup,roost)",
+   "swellow 72 (bravebird,facade,uturn,quickattack) @cobblemon:flame_orb",
+   "jumpluff 72 (acrobatics,leechseed,sleeppowder,uturn)",
+   "kilowattrel 73 (thunderbolt,hurricane,voltswitch,roost)",
+   "altaria 74 (hurricane,dragonpulse,moonblast,roost) @cobblemon:sitrus_berry"
+  ],
+  "3": [
+   "corviknight 91 (bravebird,bodypress,bulkup,roost)",
+   "swellow 91 (bravebird,facade,uturn,quickattack) @cobblemon:flame_orb",
+   "jumpluff 91 (acrobatics,leechseed,sleeppowder,uturn)",
+   "kilowattrel 92 (thunderbolt,hurricane,voltswitch,roost)",
+   "dragonite 92 (extremespeed,dragondance,earthquake,firepunch)",
+   "altaria 93 (hurricane,dragonpulse,moonblast,roost) @cobblemon:sharp_beak"
+  ]
+ }
+}
