@@ -1,0 +1,88 @@
+{
+ "_설명": "journal.json 에 더할 P29 줄. places 4줄(아스트라, 사진 명소 3), advancements 스탬프 1줄. 앞서 넣은 줄은 그대로 두고 추가만 해요. 배지 7개 기준. id 에 aegea 를 넣었어요.",
+ "places": [
+  {
+   "id": "aegea_astra",
+   "region": "aegea",
+   "name": "아스트라시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    688,
+    312,
+    852,
+    454
+   ],
+   "need_badges": 7,
+   "lines": [
+    "신탁의 계곡 끝 고원, 용의 요새 아스트라시티에 도착했다.",
+    "짙은 성벽 안쪽으로 검붉은 지붕들이 용 비늘처럼 이어져 있었다."
+   ]
+  },
+  {
+   "id": "spot_aegea_as_statue",
+   "region": "aegea",
+   "name": "용의 석상",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    771,
+    405,
+    773,
+    407
+   ],
+   "need_badges": 7,
+   "lines": [
+    "날개를 편 용의 석상 아래에 섰다.",
+    "붉은 눈이 고원 너머를 지켜보고 있었다."
+   ]
+  },
+  {
+   "id": "spot_aegea_as_tower",
+   "region": "aegea",
+   "name": "용 둥지 탑 앞",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    775,
+    362,
+    777,
+    364
+   ],
+   "need_badges": 7,
+   "lines": [
+    "흑암으로 쌓은 용 둥지 탑을 올려다보았다.",
+    "검붉은 지붕 끝에서 바람이 낮게 울었다."
+   ]
+  },
+  {
+   "id": "spot_aegea_as_gate",
+   "region": "aegea",
+   "name": "서문 성벽 아래",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    696,
+    428,
+    698,
+    430
+   ],
+   "need_badges": 7,
+   "lines": [
+    "요새의 높은 성벽 아래에 섰다.",
+    "흉벽 사이로 지나온 계곡이 내려다보이는 것 같았다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.astra",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "아스트라시티 스탬프",
+   "lines": [
+    "아스트라시티 스탬프대에서 용 석상 도장을 찍었다."
+   ]
+  }
+ ]
+}
