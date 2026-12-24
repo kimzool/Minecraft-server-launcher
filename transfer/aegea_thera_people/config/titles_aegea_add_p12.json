@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P12 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "aegea_volcano_guest",
+   "name": "🌋 화산섬의 손님",
+   "grade": "common",
+   "desc": "절벽 위 화산섬 마을 테라에 들렀다.",
+   "condition": {
+    "type": "key",
+    "key": "place:thera"
+   }
+  },
+  {
+   "id": "aegea_blue_dome_night",
+   "name": "✦ 파란 돔 곁의 밤",
+   "grade": "rare",
+   "desc": "밤에 테라 절벽 마을 파란 돔 옆 지붕 마당에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     1313,
+     81,
+     1163,
+     1319,
+     84,
+     1171
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 3
+   },
+   "hidden": true
+  }
+ ]
+}

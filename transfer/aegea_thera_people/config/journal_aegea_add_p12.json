@@ -1,0 +1,88 @@
+{
+ "_설명": "journal.json 에 더할 P12 줄. places 4줄(테라, 사진 명소 3), advancements 스탬프 1줄. 앞서 넣은 줄은 그대로 두고 추가만 해요. 테라는 연락선(배지 3개)으로 가는 섬이라 배지 3개 기준.",
+ "places": [
+  {
+   "id": "thera",
+   "region": "aegea",
+   "name": "테라시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    1283,
+    1052,
+    1531,
+    1215
+   ],
+   "need_badges": 3,
+   "lines": [
+    "화산섬 절벽에 매달린 마을, 테라에 도착했다.",
+    "층층이 쌓인 동굴집 사이 계단을 처음 올랐다."
+   ]
+  },
+  {
+   "id": "spot_te_brazier",
+   "region": "aegea",
+   "name": "꺼지지 않는 화로 광장",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1438,
+    1120,
+    1440,
+    1122
+   ],
+   "need_badges": 3,
+   "lines": [
+    "화로 광장의 불씨 앞에 섰다.",
+    "꺼지지 않는다는 화로 불을 한참 바라보았다."
+   ]
+  },
+  {
+   "id": "spot_te_cliff",
+   "region": "aegea",
+   "name": "절벽 계단 꼭대기",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1351,
+    1107,
+    1353,
+    1109
+   ],
+   "need_badges": 3,
+   "lines": [
+    "절벽 계단 꼭대기에서 바다를 내려다보았다.",
+    "층층이 쌓인 하얀 동굴집 지붕을 내려다보았다."
+   ]
+  },
+  {
+   "id": "spot_te_mill",
+   "region": "aegea",
+   "name": "풍차 언덕",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1371,
+    1071,
+    1373,
+    1073
+   ],
+   "need_badges": 3,
+   "lines": [
+    "풍차 언덕에서 바닷바람을 맞았다.",
+    "풍차 날개 그림자가 발밑을 지나갔다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.thera",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "테라시티 스탬프",
+   "lines": [
+    "테라시티 스탬프대에서 화산 화로 도장을 찍었다."
+   ]
+  }
+ ]
+}
