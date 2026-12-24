@@ -1,0 +1,88 @@
+{
+ "_설명": "journal.json 에 더할 P20 줄. places 4줄(아이올로스, 사진 명소 3), advancements 스탬프 1줄. 앞서 넣은 줄은 그대로 두고 추가만 해요. 배지 5개 기준.",
+ "places": [
+  {
+   "id": "aiolos",
+   "region": "aegea",
+   "name": "아이올로스시티",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    1385,
+    360,
+    1545,
+    502
+   ],
+   "need_badges": 5,
+   "lines": [
+    "바람의 섬, 돌탑 마을 아이올로스에 도착했다.",
+    "지붕마다 꽂힌 깃발이 한쪽으로 나부꼈다."
+   ]
+  },
+  {
+   "id": "spot_ai_temple",
+   "region": "aegea",
+   "name": "바람 신전 앞",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1464,
+    404,
+    1466,
+    406
+   ],
+   "need_badges": 5,
+   "lines": [
+    "바람 신전 둥근 탑 앞에 섰다.",
+    "흰 기둥 사이로 바람이 휘파람처럼 지나갔다."
+   ]
+  },
+  {
+   "id": "spot_ai_windrose",
+   "region": "aegea",
+   "name": "바람꽃 광장",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1467,
+    445,
+    1469,
+    447
+   ],
+   "need_badges": 5,
+   "lines": [
+    "바람꽃 광장 여덟 빛살 위에 섰다.",
+    "바람개비 기둥이 북쪽을 가리키며 멈췄다."
+   ]
+  },
+  {
+   "id": "spot_ai_kitehill",
+   "region": "aegea",
+   "name": "연 언덕",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1578,
+    425,
+    1580,
+    427
+   ],
+   "need_badges": 5,
+   "lines": [
+    "연 언덕 꼭대기에 섰다.",
+    "색색의 연 깃발이 한꺼번에 동쪽으로 휘날렸다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.aiolos",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "아이올로스시티 스탬프",
+   "lines": [
+    "아이올로스시티 스탬프대에서 바람개비 도장을 찍었다."
+   ]
+  }
+ ]
+}

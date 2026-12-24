@@ -1,0 +1,37 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P20 칭호 2개 (숨은 칭호 1개).",
+ "titles": [
+  {
+   "id": "aegea_aiolos_guest",
+   "name": "⚑ 바람의 섬 손님",
+   "grade": "common",
+   "desc": "바람의 섬 돌탑 마을 아이올로스에 들렀다.",
+   "condition": {
+    "type": "key",
+    "key": "place:aiolos"
+   }
+  },
+  {
+   "id": "aegea_kite_dawn",
+   "name": "✧ 새벽 연줄",
+   "grade": "rare",
+   "desc": "동틀 녘 아이올로스 연 언덕에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     1565,
+     78,
+     395,
+     1605,
+     92,
+     445
+    ],
+    "weather": "any",
+    "time": "dawn",
+    "need_badges": 5
+   },
+   "hidden": true
+  }
+ ]
+}
