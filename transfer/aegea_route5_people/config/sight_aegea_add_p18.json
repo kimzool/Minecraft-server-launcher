@@ -1,0 +1,85 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 5줄을 더해요 (다른 줄은 그대로).",
+ "trainers": [
+  {
+   "id": "e_r5_theron",
+   "route": "aegea_r5",
+   "name": "검은띠 테론",
+   "dim": "cbv:aegea",
+   "pos": [
+    996.5,
+    82,
+    606.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "아레나 체육관 문을 나서면 바로 붙는 게 우리 도장 규칙이야!",
+   "win": "레오니다스 사범님께 혼나겠는걸...",
+   "lose": "아레나 정신은 물러서지 않는 거다!"
+  },
+  {
+   "id": "e_r5_nefeli",
+   "route": "aegea_r5",
+   "name": "새조련사 네펠레",
+   "dim": "cbv:aegea",
+   "pos": [
+    1082.5,
+    77,
+    601.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "바람의 탑 위로 새들이 맴도는 걸 보러 왔어. 바람을 탄 날개를 보여 줄게!",
+   "win": "바람이 내 편이 아니었네...",
+   "lose": "바람을 읽는 쪽이 이기는 거야!"
+  },
+  {
+   "id": "e_r5_lysandros",
+   "route": "aegea_r5",
+   "name": "등산가 리산드로스",
+   "dim": "cbv:aegea",
+   "pos": [
+    1150.5,
+    78,
+    598.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "소금밭 옆 돌을 살펴보던 참이야. 바위처럼 단단하게 버텨 볼까!",
+   "win": "소금에 절인 것처럼 힘이 빠졌어...",
+   "lose": "바위는 쉽게 안 부서져!"
+  },
+  {
+   "id": "e_r5_melina",
+   "route": "aegea_r5",
+   "name": "아로마 아가씨 멜리나",
+   "dim": "cbv:aegea",
+   "pos": [
+    1171.5,
+    78,
+    616.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "바닷바람에 솜털 씨앗을 날려 보내는 중이에요. 같이 날아 볼래요?",
+   "win": "솜털이 다 흩어졌네요...",
+   "lose": "바람 따라 가볍게!"
+  },
+  {
+   "id": "e_r5_kosmas",
+   "route": "aegea_r5",
+   "name": "낚시꾼 코스마스",
+   "dim": "cbv:aegea",
+   "pos": [
+    1222.5,
+    73,
+    616.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "연락선 기다리면서 낚싯대 드리운 지 세 시간째야. 심심했는데 잘 왔어!",
+   "win": "오늘은 물고기도 너도 안 낚이네...",
+   "lose": "월척이다!"
+  }
+ ]
+}

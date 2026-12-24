@@ -1,0 +1,60 @@
+{
+ "_설명": "journal.json 에 더할 P18 줄. places 3줄(5번 도로, 사진 명소 2). 배지 5개 기준(아레나 체육관 다음).",
+ "places": [
+  {
+   "id": "aegea_r5",
+   "region": "aegea",
+   "name": "5번 도로 · 바닷바람 부두길",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    976,
+    555,
+    1262,
+    670
+   ],
+   "need_badges": 5,
+   "lines": [
+    "아레나시티 동문을 나와 바닷바람 부는 들판 길을 걸었다.",
+    "바람의 탑과 소금밭을 지나 언덕 위 부두에 닿았다."
+   ]
+  },
+  {
+   "id": "spot_r5_tower",
+   "region": "aegea",
+   "name": "바람의 탑",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1085,
+    591,
+    1087,
+    593
+   ],
+   "need_badges": 5,
+   "lines": [
+    "바닷바람이 부는 들판 한가운데 바람의 탑 앞에 섰다.",
+    "팔각 대리석 탑 꼭대기에서 바람개비가 삐걱거렸다."
+   ]
+  },
+  {
+   "id": "spot_r5_pier",
+   "region": "aegea",
+   "name": "아레나 부두",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    1201,
+    618,
+    1203,
+    620
+   ],
+   "need_badges": 5,
+   "lines": [
+    "언덕 위 부두 광장에서 바람의 섬 쪽 바다를 내려다보았다.",
+    "잔교 끝 등불 너머로 하얀 돛이 흔들렸다."
+   ]
+  }
+ ],
+ "advancements": []
+}

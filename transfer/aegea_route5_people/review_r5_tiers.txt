@@ -1,0 +1,10 @@
+[e_r5_theron_t2] 검은띠 테론: mienshao 65, machamp 66, pangoro 66
+[e_r5_theron_t3] 검은띠 테론: mienshao 86, machamp 87, pangoro 87, hawlucha 86
+[e_r5_nefeli_t2] 새조련사 네펠레: unfezant 65, altaria 65, corviknight 66
+[e_r5_nefeli_t3] 새조련사 네펠레: unfezant 86, altaria 86, corviknight 87, noivern 87
+[e_r5_lysandros_t2] 등산가 리산드로스: gigalith 65, golem 65, garganacl 66
+[e_r5_lysandros_t3] 등산가 리산드로스: gigalith 86, golem 86, garganacl 87, gastrodon 86
+[e_r5_melina_t2] 아로마 아가씨 멜리나: jumpluff 65, whimsicott 65, eldegoss 66
+[e_r5_melina_t3] 아로마 아가씨 멜리나: jumpluff 86, whimsicott 86, eldegoss 87, kilowattrel 87
+[e_r5_kosmas_t2] 낚시꾼 코스마스: wailord 65, palafin 65, clawitzer 66
+[e_r5_kosmas_t3] 낚시꾼 코스마스: wailord 86, palafin 87, clawitzer 86, pelipper 86, dondozo 87

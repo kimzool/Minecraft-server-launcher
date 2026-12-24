@@ -1,0 +1,27 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P18 칭호 1개 (숨은 칭호).",
+ "titles": [
+  {
+   "id": "aegea_sea_breeze",
+   "name": "≋ 바닷바람의 길손",
+   "grade": "rare",
+   "desc": "해 질 녘 아레나 부두 잔교 끝에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     1246,
+     70,
+     607,
+     1256,
+     76,
+     615
+    ],
+    "weather": "any",
+    "time": "dusk",
+    "need_badges": 5
+   },
+   "hidden": true
+  }
+ ]
+}

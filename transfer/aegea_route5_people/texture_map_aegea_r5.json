@@ -1,0 +1,20 @@
+{
+ "_설명": "에게아 5번 도로 트레이너 ID(1·2·3단계) -> 그림을 빌려 온 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png",
+ "map": {
+  "e_r5_theron": "black_belt_kiyo_0143",
+  "e_r5_theron_t2": "black_belt_kiyo_0143",
+  "e_r5_theron_t3": "black_belt_kiyo_0143",
+  "e_r5_nefeli": "bird_keeper_audrey_0493",
+  "e_r5_nefeli_t2": "bird_keeper_audrey_0493",
+  "e_r5_nefeli_t3": "bird_keeper_audrey_0493",
+  "e_r5_lysandros": "hiker_alan_00b9",
+  "e_r5_lysandros_t2": "hiker_alan_00b9",
+  "e_r5_lysandros_t3": "hiker_alan_00b9",
+  "e_r5_melina": "aroma_lady_angela_039e",
+  "e_r5_melina_t2": "aroma_lady_angela_039e",
+  "e_r5_melina_t3": "aroma_lady_angela_039e",
+  "e_r5_kosmas": "fisherman_andrew_00e9",
+  "e_r5_kosmas_t2": "fisherman_andrew_00e9",
+  "e_r5_kosmas_t3": "fisherman_andrew_00e9"
+ }
+}
