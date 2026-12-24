@@ -1,0 +1,10 @@
+[e_r6_ione_t2] 초능력자 이오네: xatu 66, gardevoir 66, medicham 67
+[e_r6_ione_t3] 초능력자 이오네: xatu 87, gardevoir 87, medicham 88, espathra 88
+[e_r6_pheidias_t2] 신사 페이디아스: grumpig 66, wyrdeer 67, farigiraf 67
+[e_r6_pheidias_t3] 신사 페이디아스: grumpig 87, wyrdeer 88, farigiraf 88, slowking 88
+[e_r6_thalia_t2] 미녀 탈리아: aromatisse 66, slurpuff 66, togekiss 67
+[e_r6_thalia_t3] 미녀 탈리아: aromatisse 87, slurpuff 87, togekiss 88, hatterene 88
+[e_r6_kimon_t2] 유적 마니아 키몬: claydol 66, bronzong 66, sigilyph 67
+[e_r6_kimon_t3] 유적 마니아 키몬: claydol 87, bronzong 87, sigilyph 88, runerigus 88
+[e_r6_lykon_t2] 초능력자 리콘: beheeyem 67, reuniclus 67, alakazam 68
+[e_r6_lykon_t3] 초능력자 리콘: beheeyem 88, reuniclus 88, alakazam 89, gallade 89, bronzong 88

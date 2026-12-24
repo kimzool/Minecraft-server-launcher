@@ -1,0 +1,27 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P22 칭호 1개 (숨은 칭호).",
+ "titles": [
+  {
+   "id": "aegea_pilgrim_dawn",
+   "name": "☼ 새벽 순례자",
+   "grade": "rare",
+   "desc": "동틀 녘 성역 문 아래에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     583,
+     88,
+     665,
+     587,
+     92,
+     671
+    ],
+    "weather": "any",
+    "time": "dawn",
+    "need_badges": 6
+   },
+   "hidden": true
+  }
+ ]
+}

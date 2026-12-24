@@ -1,0 +1,20 @@
+{
+ "_설명": "에게아 6번 도로 트레이너 ID(1·2·3단계) -> 그림을 빌려 온 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png",
+ "map": {
+  "e_r6_ione": "psychic_daisy_04b2",
+  "e_r6_ione_t2": "psychic_daisy_04b2",
+  "e_r6_ione_t3": "psychic_daisy_04b2",
+  "e_r6_pheidias": "gentleman_leonardo_0487",
+  "e_r6_pheidias_t2": "gentleman_leonardo_0487",
+  "e_r6_pheidias_t3": "gentleman_leonardo_0487",
+  "e_r6_thalia": "beauty_lola_010c",
+  "e_r6_thalia_t2": "beauty_lola_010c",
+  "e_r6_thalia_t3": "beauty_lola_010c",
+  "e_r6_kimon": "ruin_maniac_harry_0433",
+  "e_r6_kimon_t2": "ruin_maniac_harry_0433",
+  "e_r6_kimon_t3": "ruin_maniac_harry_0433",
+  "e_r6_lykon": "psychic_johan_0118",
+  "e_r6_lykon_t2": "psychic_johan_0118",
+  "e_r6_lykon_t3": "psychic_johan_0118"
+ }
+}

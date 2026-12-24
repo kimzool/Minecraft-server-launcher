@@ -1,0 +1,60 @@
+{
+ "_설명": "journal.json 에 더할 P22 줄. places 3줄(6번 도로, 사진 명소 2). 배지 6개 기준(아이올로스 체육관 다음).",
+ "places": [
+  {
+   "id": "aegea_r6",
+   "region": "aegea",
+   "name": "6번 도로 · 성스러운 길",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    405,
+    595,
+    789,
+    715
+   ],
+   "need_badges": 6,
+   "lines": [
+    "아레나시티 서문을 나와 흰 돌판 순례길을 따라 올라갔다.",
+    "성역 문과 세 마을의 보물창고를 지나 정화의 샘에 닿았다."
+   ]
+  },
+  {
+   "id": "spot_r6_gate",
+   "region": "aegea",
+   "name": "성역 문",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    579,
+    674,
+    581,
+    676
+   ],
+   "need_badges": 6,
+   "lines": [
+    "두 흰 기둥 사이로 오르막 돌길이 이어졌다.",
+    "들보 너머로 델포스의 고원이 보였다."
+   ]
+  },
+  {
+   "id": "spot_r6_spring",
+   "region": "aegea",
+   "name": "정화의 샘",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    432,
+    644,
+    434,
+    646
+   ],
+   "need_badges": 6,
+   "lines": [
+    "순례자들이 손을 씻던 정화의 샘가에 섰다.",
+    "고인 물에 하늘과 사이프러스가 비쳤다."
+   ]
+  }
+ ],
+ "advancements": []
+}

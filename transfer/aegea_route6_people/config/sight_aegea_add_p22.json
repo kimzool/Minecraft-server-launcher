@@ -1,0 +1,85 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 5줄을 더해요 (다른 줄은 그대로).",
+ "trainers": [
+  {
+   "id": "e_r6_ione",
+   "route": "aegea_r6",
+   "name": "초능력자 이오네",
+   "dim": "cbv:aegea",
+   "pos": [
+    748.5,
+    82,
+    642.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "신탁의 길을 걷는 사람은 마음의 소리를 들어야 해. 내 포켓몬들이 네 생각을 읽어 볼게!",
+   "win": "생각을 읽어도 막을 수가 없었어...",
+   "lose": "네 다음 수는 이미 보였어!"
+  },
+  {
+   "id": "e_r6_pheidias",
+   "route": "aegea_r6",
+   "name": "신사 페이디아스",
+   "dim": "cbv:aegea",
+   "pos": [
+    667.5,
+    82,
+    671.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "순례길에선 예의가 먼저지. 정중하게 한 판 부탁하네.",
+   "win": "훌륭한 솜씨였네. 신탁도 자네 편일세.",
+   "lose": "예의 바른 쪽이 이기는 법이지."
+  },
+  {
+   "id": "e_r6_thalia",
+   "route": "aegea_r6",
+   "name": "미녀 탈리아",
+   "dim": "cbv:aegea",
+   "pos": [
+    612.5,
+    86,
+    662.5
+   ],
+   "facing": "south",
+   "range": 6,
+   "intro": "월계수 그늘은 언제 와도 향기로워요. 제 포켓몬들 향기에 취해 보실래요?",
+   "win": "향기가 다 날아갔네요...",
+   "lose": "향기만큼 강하답니다!"
+  },
+  {
+   "id": "e_r6_kimon",
+   "route": "aegea_r6",
+   "name": "유적 마니아 키몬",
+   "dim": "cbv:aegea",
+   "pos": [
+    532.5,
+    95,
+    672.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "보물창고 돌 하나하나에 옛 글자가 남아 있어! 방해하면 배틀이야!",
+   "win": "돌 글자를 읽느라 집중을 못 했어...",
+   "lose": "옛 돌처럼 단단하지!"
+  },
+  {
+   "id": "e_r6_lykon",
+   "route": "aegea_r6",
+   "name": "초능력자 리콘",
+   "dim": "cbv:aegea",
+   "pos": [
+    461.5,
+    109,
+    663.5
+   ],
+   "facing": "north",
+   "range": 6,
+   "intro": "샘물에 비친 네 얼굴, 꽤 단단해 보이는데? 델포스에 가기 전에 시험해 주지.",
+   "win": "물에 비친 미래는 틀릴 때도 있군...",
+   "lose": "예언대로야!"
+  }
+ ]
+}
