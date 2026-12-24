@@ -1,0 +1,10 @@
+[e_r4_milon_t2] 검은띠 밀론: conkeldurr 65, mienshao 65, hitmontop 64
+[e_r4_milon_t3] 검은띠 밀론: conkeldurr 86, mienshao 86, hitmontop 85, sawk 85, lucario 87
+[e_r4_zoe_t2] 피크닉 소녀 조이: greedent 64, cinccino 65, mudsdale 65
+[e_r4_zoe_t3] 피크닉 소녀 조이: greedent 85, cinccino 86, mudsdale 86, farigiraf 86
+[e_r4_apelles_t2] 화가 아펠레스: smeargle 64, polteageist 65, hatterene 65
+[e_r4_apelles_t3] 화가 아펠레스: smeargle 85, polteageist 86, hatterene 86, espathra 86
+[e_r4_thalia_t2] 격투소녀 탈리아: medicham 65, lucario 65, hawlucha 64
+[e_r4_thalia_t3] 격투소녀 탈리아: medicham 86, lucario 86, hawlucha 85, gallade 86, falinks 85
+[e_r4_mentor_t2] 신사 멘토르: bronzong 65, mudsdale 65, honchkrow 66
+[e_r4_mentor_t3] 신사 멘토르: bronzong 86, mudsdale 86, honchkrow 87, golurk 86, farigiraf 85

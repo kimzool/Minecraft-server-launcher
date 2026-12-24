@@ -1,0 +1,27 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P14 칭호 1개 (숨은 칭호).",
+ "titles": [
+  {
+   "id": "aegea_aqueduct_moon",
+   "name": "☾ 수로의 달빛",
+   "grade": "rare",
+   "desc": "밤에 4번 도로 샘물 신전 앞에 섰다.",
+   "condition": {
+    "type": "at",
+    "dim": "cbv:aegea",
+    "box": [
+     957,
+     70,
+     741,
+     963,
+     95,
+     749
+    ],
+    "weather": "any",
+    "time": "night",
+    "need_badges": 4
+   },
+   "hidden": true
+  }
+ ]
+}

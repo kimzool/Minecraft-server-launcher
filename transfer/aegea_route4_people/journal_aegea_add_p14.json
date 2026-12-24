@@ -1,0 +1,42 @@
+{
+ "_설명": "journal.json 에 더할 P14 줄. places 2줄(4번 도로, 사진 명소 1). 배지 4개 기준(테라 체육관 다음).",
+ "places": [
+  {
+   "id": "aegea_r4",
+   "region": "aegea",
+   "name": "4번 도로 · 옛 수로길",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    900,
+    700,
+    1075,
+    975
+   ],
+   "need_badges": 4,
+   "lines": [
+    "무너진 수도교를 따라 아레나시티로 오르는 길을 걸었다.",
+    "옛 수로 아치 그늘 아래 올리브 길을 지났다."
+   ]
+  },
+  {
+   "id": "spot_r4_spring",
+   "region": "aegea",
+   "name": "샘물 신전",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    958,
+    744,
+    960,
+    746
+   ],
+   "need_badges": 4,
+   "lines": [
+    "옛 수로길 끝 샘물 신전 앞에 섰다.",
+    "차가운 샘물 소리를 들으며 수도교를 올려다보았다."
+   ]
+  }
+ ],
+ "advancements": []
+}

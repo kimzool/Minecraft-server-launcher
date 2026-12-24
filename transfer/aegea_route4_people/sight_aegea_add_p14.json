@@ -1,0 +1,85 @@
+{
+ "_설명": "config/cbv/sight.json 의 trainers 배열 끝에 이 5줄을 더해요 (다른 줄은 그대로).",
+ "trainers": [
+  {
+   "id": "e_r4_milon",
+   "route": "aegea_r4",
+   "name": "검은띠 밀론",
+   "dim": "cbv:aegea",
+   "pos": [
+    1046.5,
+    76,
+    930.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "아레나 도장 입문 시험이 이 오르막 왕복 백 번이야! 쉬는 김에 한 판!",
+   "win": "다리가 풀려 버렸어...",
+   "lose": "이게 오르막 훈련의 힘이다!"
+  },
+  {
+   "id": "e_r4_zoe",
+   "route": "aegea_r4",
+   "name": "피크닉 소녀 조이",
+   "dim": "cbv:aegea",
+   "pos": [
+    1016.5,
+    80,
+    826.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "올리브 나무 그늘에서 도시락 먹는 중이었어. 배부르니 힘이 넘쳐!",
+   "win": "도시락 한 입 줄게, 잘했어!",
+   "lose": "배부른 쪽이 이기는 법이지!"
+  },
+  {
+   "id": "e_r4_apelles",
+   "route": "aegea_r4",
+   "name": "화가 아펠레스",
+   "dim": "cbv:aegea",
+   "pos": [
+    984.5,
+    81,
+    850.5
+   ],
+   "facing": "east",
+   "range": 6,
+   "intro": "무너진 아치를 그리는 중이야. 그림 속 포켓몬도 싸울 줄 안다고!",
+   "win": "붓이 부러졌네...",
+   "lose": "걸작 완성!"
+  },
+  {
+   "id": "e_r4_thalia",
+   "route": "aegea_r4",
+   "name": "격투소녀 탈리아",
+   "dim": "cbv:aegea",
+   "pos": [
+    964.5,
+    77,
+    782.5
+   ],
+   "facing": "east",
+   "range": 6,
+   "intro": "수도교 기둥을 상대로 주먹을 단련했어. 이번엔 네 차례야!",
+   "win": "기둥보다 단단하네...",
+   "lose": "한 방이면 충분해!"
+  },
+  {
+   "id": "e_r4_mentor",
+   "route": "aegea_r4",
+   "name": "신사 멘토르",
+   "dim": "cbv:aegea",
+   "pos": [
+    936.5,
+    81,
+    731.5
+   ],
+   "facing": "west",
+   "range": 6,
+   "intro": "아레나시티에 들어가기 전, 마지막 문지기라고 생각하게.",
+   "win": "훌륭하군. 아레나에서도 그렇게 싸우게.",
+   "lose": "아직 아레나는 이르다네."
+  }
+ ]
+}

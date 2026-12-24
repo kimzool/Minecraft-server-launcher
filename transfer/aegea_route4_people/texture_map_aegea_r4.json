@@ -1,0 +1,20 @@
+{
+ "_설명": "에게아 4번 도로 트레이너 ID(1·2·3단계) -> 그림을 빌려 온 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png",
+ "map": {
+  "e_r4_milon": "black_belt_hugh_022a",
+  "e_r4_milon_t2": "black_belt_hugh_022a",
+  "e_r4_milon_t3": "black_belt_hugh_022a",
+  "e_r4_zoe": "picnicker_becky_01e0",
+  "e_r4_zoe_t2": "picnicker_becky_01e0",
+  "e_r4_zoe_t3": "picnicker_becky_01e0",
+  "e_r4_apelles": "artist_william_030f",
+  "e_r4_apelles_t2": "artist_william_030f",
+  "e_r4_apelles_t3": "artist_william_030f",
+  "e_r4_thalia": "battle_girl_helen_0308",
+  "e_r4_thalia_t2": "battle_girl_helen_0308",
+  "e_r4_thalia_t3": "battle_girl_helen_0308",
+  "e_r4_mentor": "gentleman_arthur_01a6",
+  "e_r4_mentor_t2": "gentleman_arthur_01a6",
+  "e_r4_mentor_t3": "gentleman_arthur_01a6"
+ }
+}
