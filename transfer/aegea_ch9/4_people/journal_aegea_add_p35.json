@@ -1,0 +1,106 @@
+{
+ "_설명": "journal.json 에 더할 P35 줄. places 5줄(8번 도로, 천공의 전당, 사진 명소 3), advancements 스탬프 1줄. 배지 8개 기준(아스트라 체육관 다음). id 에 aegea 를 넣었어요.",
+ "places": [
+  {
+   "id": "aegea_r8",
+   "region": "aegea",
+   "name": "8번 도로 · 천공의 계단",
+   "kind": "route",
+   "dim": "cbv:aegea",
+   "box": [
+    545,
+    262,
+    752,
+    346
+   ],
+   "need_badges": 8,
+   "lines": [
+    "아스트라 북문을 나와 여덟 신탁의 돌기둥을 따라 산을 올랐다.",
+    "별 관측단과 산비탈 쉼터를 지나 별의 문에 닿았다."
+   ]
+  },
+  {
+   "id": "aegea_sky",
+   "region": "aegea",
+   "name": "천공의 전당",
+   "kind": "town",
+   "dim": "cbv:aegea",
+   "box": [
+    425,
+    150,
+    544,
+    281
+   ],
+   "need_badges": 8,
+   "lines": [
+    "천공산 고원, 별을 보는 둥근 전당에 도착했다.",
+    "남색 돔 위로 금빛 별자리 여덟이 이어져 있었다."
+   ]
+  },
+  {
+   "id": "spot_aegea_r8_obs",
+   "region": "aegea",
+   "name": "별 관측단",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    716,
+    292,
+    718,
+    294
+   ],
+   "need_badges": 8,
+   "lines": [
+    "구름보다 높은 별 관측단에 섰다.",
+    "밤이 오면 별이 손에 닿을 것 같았다."
+   ]
+  },
+  {
+   "id": "spot_aegea_r8_gate",
+   "region": "aegea",
+   "name": "별의 문",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    551,
+    282,
+    553,
+    284
+   ],
+   "need_badges": 8,
+   "lines": [
+    "여덟 도시를 걸어온 끝에 별의 문 앞에 섰다.",
+    "문 너머로 남색 돔이 보였다."
+   ]
+  },
+  {
+   "id": "spot_aegea_sky_pool",
+   "region": "aegea",
+   "name": "별을 비추는 못",
+   "kind": "spot",
+   "dim": "cbv:aegea",
+   "box": [
+    507,
+    271,
+    509,
+    273
+   ],
+   "need_badges": 8,
+   "lines": [
+    "전당 앞 고요한 못가에 섰다.",
+    "물속 별자리와 하늘의 별자리가 마주 보고 있었다."
+   ]
+  }
+ ],
+ "advancements": [
+  {
+   "tag": "cbv.stamp.aegea.sky",
+   "type": "stamp",
+   "region": "aegea",
+   "name": "천공의 전당 스탬프",
+   "lines": [
+    "천공의 전당 스탬프대에서 별자리 도장을 찍었다."
+   ]
+  }
+ ]
+}

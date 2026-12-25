@@ -1,0 +1,26 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 P36 칭호 2개 (리그 우승, 결말).",
+ "titles": [
+  {
+   "id": "aegea_champion",
+   "name": "★ 에게아 리그 챔피언",
+   "grade": "rare",
+   "desc": "천공의 전당에서 사천왕과 챔피언 아스테리아를 이겼다.",
+   "condition": {
+    "type": "key",
+    "key": "hof:aegea"
+   }
+  },
+  {
+   "id": "aegea_homelight",
+   "name": "✧ 그 빛을 따라",
+   "grade": "rare",
+   "desc": "올리바 서쪽 바닷가에서 이름을 적은 등불을 띄웠다.",
+   "condition": {
+    "type": "key",
+    "key": "ending:aegea"
+   },
+   "hidden": true
+  }
+ ]
+}

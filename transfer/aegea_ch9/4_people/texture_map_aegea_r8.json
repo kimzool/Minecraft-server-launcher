@@ -1,0 +1,20 @@
+{
+ "_설명": "에게아 8번 도로 트레이너 ID(1·2·3단계) -> 그림을 빌려 온 RCT 기본 ID. 리소스팩 assets/rctmod/textures/trainers/single/<새 ID>.png",
+ "map": {
+  "e_r8_orion": "scientist_rodney_0153",
+  "e_r8_orion_t2": "scientist_rodney_0153",
+  "e_r8_orion_t3": "scientist_rodney_0153",
+  "e_r8_atalante": "pokemon_ranger_krista_04bd",
+  "e_r8_atalante_t2": "pokemon_ranger_krista_04bd",
+  "e_r8_atalante_t3": "pokemon_ranger_krista_04bd",
+  "e_r8_damon": "ace_trainer_dalton_0353",
+  "e_r8_damon_t2": "ace_trainer_dalton_0353",
+  "e_r8_damon_t3": "ace_trainer_dalton_0353",
+  "e_r8_iris": "ace_trainer_clarice_0412",
+  "e_r8_iris_t2": "ace_trainer_clarice_0412",
+  "e_r8_iris_t3": "ace_trainer_clarice_0412",
+  "e_r8_proteus": "ace_trainer_cesar_03b1",
+  "e_r8_proteus_t2": "ace_trainer_cesar_03b1",
+  "e_r8_proteus_t3": "ace_trainer_cesar_03b1"
+ }
+}
