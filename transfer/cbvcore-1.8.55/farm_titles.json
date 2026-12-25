@@ -1,0 +1,32 @@
+[
+ {
+  "id": "farm_begin",
+  "name": "새내기 농부",
+  "grade": "common",
+  "desc": "농사 레벨 3이 됐다.",
+  "condition": {
+   "type": "key",
+   "key": "farm:3"
+  }
+ },
+ {
+  "id": "farm_busy",
+  "name": "부지런한 농부",
+  "grade": "rare",
+  "desc": "농사 레벨 10이 됐다.",
+  "condition": {
+   "type": "key",
+   "key": "farm:10"
+  }
+ },
+ {
+  "id": "farm_master",
+  "name": "황금 들판의 주인",
+  "grade": "legend",
+  "desc": "농사 레벨 20이 됐다.",
+  "condition": {
+   "type": "key",
+   "key": "farm:20"
+  }
+ }
+]
