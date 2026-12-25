@@ -179,8 +179,20 @@ YYYYYYWYYYYYYY
 ..YYYYyyYYYy..
 ..YYyy..yyYy..
 ..yy......yy..''')
-def f(R,P,L,E,im): ball(im,8,8,7,H('#E5383B'))
-IC['pokemon']=ic(f)
+a('pokemon','''
+....RRRR....
+..RRRRRRRR..
+.RRppRRRRRR.
+.RppRRRRRRr.
+RRpRRRRRRRRr
+RRRRKKKKRRRr
+KKKKKWWKKKKK
+WWWWKKKKWWWw
+WWWWWWWWWWWw
+.WWWWWWWWWw.
+.WWWWWWWWww.
+..wWWWWwww..
+....wwww....''')
 a('life','''
 ...NNNNNN...
 ..NN....NN..
@@ -349,9 +361,8 @@ BB.ccccccccc...
 B...cccccc.....
 ......bb.......''')
 a('cook','''
-....W...W...
-...W...W....
-....W...W...
+...W....W...
+...W....W...
 ............
 .kkkkkkkkkk.
 SSSSSSSSSSSS
@@ -552,6 +563,9 @@ YYYYYYYYYYYy
 .YYYYYYYYyy.
 ..YYYYYYyy..
 ...yyyyyy...''')
+def center(im):
+    x0,y0,x1,y1=im.getbbox();o=new(16,16);o.alpha_composite(im.crop((x0,y0,x1,y1)),((16-x1+x0)//2,(16-y1+y0)//2));return o
+IC={n:center(i) for n,i in IC.items()}
 NAMES={'lock':['#lock'],'coin':['#coin'],'back':['뒤로','돌아가기'],'close':['닫기','취소','아니요'],'ok':['확인','네'],'prev':['이전 쪽','이전'],'next':['다음 쪽','다음'],'spawn':['스폰'],'wild':['야생'],'region':['여행할 지방'],'island':['내 섬'],'quest':['퀘스트'],'today':['매일 할 일'],'attend':['출석'],'event':['포켓몬 이벤트'],'pokemon':['포켓몬'],'life':['생활'],'record':['내 기록'],'guild':['길드'],'cmd':['명령어 모음'],'help':['도움말'],'daily':['오늘의 모험'],'orders':['오늘의 납품 의뢰'],'goal':['이번 주 서버 목표'],'trophy':['주간 순위 상'],'dex':['지방 도감'],'combo':['연속 포획'],'swap':['랜덤 교환'],'shop':['시장'],'auction':['경매장'],'vault':['창고'],'fish':['낚시'],'cook':['요리'],'treasure':['보물 지도'],'badge':['배지 케이스'],'journal':['여행 수첩'],'feats':['업적'],'title':['칭호 도감'],'rank':['순위표'],'raid':['레이드 스폿'],'train':['노력치 마을'],'trek':['포켓몬 탐험대'],'contest':['포획 대회'],'cup':['배틀 대회'],'ladder':['레이팅 배틀'],'pageant':['포켓몬 콘테스트'],'ask':['물어보기']}
 assert set(NAMES)==set(IC),set(NAMES)^set(IC)
 CMD={n:9101+i for i,n in enumerate(NAMES)}

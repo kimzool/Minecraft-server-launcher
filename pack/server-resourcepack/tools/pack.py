@@ -30,7 +30,7 @@ def frame(rows,t):
     d.line((PX+3,PT+15,PX+W-4,PT+15),fill=H(TH[t][7]))
     # 가방
     yb+=2;rr(d,PX,yb,PX+W-1,PT+Ht-2,ln,3);rr(d,PX+1,yb+1,PX+W-2,PT+Ht-3,H('#3A3F4E'),3)
-    rr(d,PX+5,PT+rows*18+18,PX+53,PT+rows*18+29,ln,2);rr(d,PX+6,PT+rows*18+19,PX+52,PT+rows*18+29,H('#F4F7FB'),1)
+    rr(d,PX+5,PT+rows*18+18,PX+53,PT+rows*18+33,ln,2);rr(d,PX+6,PT+rows*18+19,PX+52,PT+rows*18+33,H('#F4F7FB'),1);d.rectangle((PX+5,PT+rows*18+30,PX+53,PT+rows*18+33),fill=H('#3A3F4E'));d.line((PX+5,PT+rows*18+30,PX+53,PT+rows*18+30),fill=ln)
     for x,y in [(PX+8+c*18,PT+rows*18+32+r*18) for r in range(3) for c in range(9)]+[(PX+8+c*18,PT+rows*18+90) for c in range(9)]:
         rr(d,x-1,y-1,x+16,y+16,H('#20232D'),1);d.rectangle((x,y,x+15,y+15),fill=H('#565D70'));d.line((x,y+15,x+15,y+15),fill=H('#69718A'))
     # 렌즈
@@ -39,7 +39,8 @@ def frame(rows,t):
     d.rectangle((cx-3,cy-3,cx-1,cy-2),fill=H('#D8F1FF'));d.arc((cx-4,cy-4,cx+4,cy+4),20,80,fill=H('#8FD3FF'))
     return im
 def cell(t):
-    im=new(20,20);d=ImageDraw.Draw(im);rr(d,0,0,19,19,H(TH[t][7]),2);rr(d,1,1,18,18,H('#FFFFFF'),2);grad(im,(2,2,17,17),(255,255,255),H(TH[t][4])[:3],1);return im
+    """18x18: 테두리 1칸 + 물건 자리 16칸. 옆 칸과 딱 맞물려요."""
+    im=new(18,18);d=ImageDraw.Draw(im);rr(d,0,0,17,17,H(TH[t][7]),1);grad(im,(1,1,16,16),(255,255,255),H(TH[t][4])[:3],0);d.line((1,1,16,1),fill=H('#FFFFFF'));return im
 prov=[];cp=0xE100;codes={}
 for t in TH:
     codes[t]={'frame':[], 'cell':[]}
@@ -48,7 +49,7 @@ for t in TH:
         f=frame(r,t);save(f,f'assets/cbv/textures/font/{t}_{r}.png')
         prov.append({'type':'bitmap','file':f'cbv:font/{t}_{r}.png','height':f.height,'ascent':13+TOP,'chars':[chr(cp)]});codes[t]['frame'].append(cp);cp+=1
     for r in range(6):
-        prov.append({'type':'bitmap','file':f'cbv:font/cell_{t}.png','height':20,'ascent':13-(16+18*r),'chars':[chr(cp)]});codes[t]['cell'].append(cp);cp+=1
+        prov.append({'type':'bitmap','file':f'cbv:font/cell_{t}.png','height':18,'ascent':13-(17+18*r),'chars':[chr(cp)]});codes[t]['cell'].append(cp);cp+=1
 adv={};
 for i in range(9): adv[chr(0xE000+i)]=-(1<<i);adv[chr(0xE010+i)]=1<<i
 js({'providers':[{'type':'space','advances':adv}]+prov},'assets/cbv/font/gui.json')
@@ -146,7 +147,7 @@ SC={'blue':['Ladder','Cup','Contest','Raid','RaidLoot','Train','BtCap','BtDraft'
  'pink':['Pageant','Starter','Combo','Swap']}
 TT={'생활':'green','포켓몬 이벤트':'blue','매일 할 일':'green','내 기록':'purple','쪽빛':'blue','이름 없는 별':'purple','버스':'gold','불씨섬':'blue','뱃고동항':'blue','바위골':'blue'}
 out={'_설명':'김줄몬 리소스팩. url 과 sha1 을 적으면 접속할 때 이 팩을 보내요(비우면 server.properties 의 팩). 팩을 받은 사람에게만 새 화면을 보여요. screens 는 화면 종류별 색, titles 는 제목 앞글자로 고르는 색, icons 는 물건 이름에 붙일 그림. 고친 뒤 /cbvcore reload',
- 'enabled':True,'url':'','sha1':'','prompt':'김줄몬 화면 꾸미기 팩이에요. 받으면 메뉴가 예뻐져요!','width':176+PX*2,'left':PX,'default':'red',
+ 'enabled':True,'url':'','sha1':'','prompt':'김줄몬 화면 꾸미기 팩이에요. 받으면 메뉴가 예뻐져요!','width':frame(3,'red').getbbox()[2],'left':PX,'default':'red',
  'themes':{t:{'frame':[f'{c:04X}' for c in v['frame']],'cell':[f'{c:04X}' for c in v['cell']],'color':TH[t][0]} for t,v in codes.items()},
  'screens':{c:t for t,l in SC.items() for c in l},'titles':TT,
  'icons':{nm:icons.CMD[n] for n,l in icons.NAMES.items() for nm in l},'_icons':'#lock 은 잠긴 칸(회색 염료), #coin 은 가진 돈'}
