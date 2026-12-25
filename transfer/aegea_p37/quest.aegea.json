@@ -5191,6 +5191,457 @@
      "not_tag": "cbv.q.tp_end"
     }
    }
+  ],
+  "lq_rr_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.rr_0",
+     "not_tag": "cbv.q.rr_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.rr_0",
+     "not_tag": "cbv.q.rr_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:rr",
+    "text": "모래바위 유적의 벽과 바닥에 점으로 쓴 글자가 남아 있어요.",
+    "when": {
+     "tag": "cbv.q.rr_0",
+     "not_tag": "cbv.q.rr_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_rr_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.rr_0",
+     "not_tag": "cbv.q.rr_1"
+    }
+   }
+  ],
+  "lq_ri_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.ri_0",
+     "not_tag": "cbv.q.ri_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.ri_0",
+     "not_tag": "cbv.q.ri_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:ri",
+    "text": "세 밤 동안 눈을 돌려주자 샘물 신전의 샘이 얼었어요.",
+    "when": {
+     "tag": "cbv.q.ri_0",
+     "not_tag": "cbv.q.ri_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_ri_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.ri_0",
+     "not_tag": "cbv.q.ri_1"
+    }
+   }
+  ],
+  "lq_rs_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.rs_0",
+     "not_tag": "cbv.q.rs_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.rs_0",
+     "not_tag": "cbv.q.rs_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:rs",
+    "text": "낡은 저울이 찾아낸 쇳덩이 속에 이상한 문양이 숨어 있었어요.",
+    "when": {
+     "tag": "cbv.q.rs_0",
+     "not_tag": "cbv.q.rs_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_rs_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.rs_0",
+     "not_tag": "cbv.q.rs_1"
+    }
+   }
+  ],
+  "lq_re_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.re_0",
+     "not_tag": "cbv.q.re_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.re_0",
+     "not_tag": "cbv.q.re_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:re",
+    "text": "맑은 밤, 곶의 누런 돌을 문지르자 불꽃이 한쪽으로 흘러갔어요.",
+    "when": {
+     "tag": "cbv.q.re_0",
+     "not_tag": "cbv.q.re_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_re_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.re_0",
+     "not_tag": "cbv.q.re_1"
+    }
+   }
+  ],
+  "lq_rd_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.rd_0",
+     "not_tag": "cbv.q.rd_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.rd_0",
+     "not_tag": "cbv.q.rd_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:rd",
+    "text": "턱처럼 생긴 바위 그림자가 맞물린 자리에서 용의 울음을 들었어요.",
+    "when": {
+     "tag": "cbv.q.rd_0",
+     "not_tag": "cbv.q.rd_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_rd_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.rd_0",
+     "not_tag": "cbv.q.rd_1"
+    }
+   }
+  ],
+  "lq_rg_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.rg_0",
+     "not_tag": "cbv.q.rg_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.rg_0",
+     "not_tag": "cbv.q.rg_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:rg",
+    "text": "세 거인이 깨어난 뒤, 거인의 섬 신전 바닥이 낮게 울렸어요.",
+    "when": {
+     "tag": "cbv.q.rg_0",
+     "not_tag": "cbv.q.rg_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_rg_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.rg_0",
+     "not_tag": "cbv.q.rg_1"
+    }
+   }
+  ],
+  "lq_kk_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.kk_0",
+     "not_tag": "cbv.q.kk_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.kk_0",
+     "not_tag": "cbv.q.kk_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:kk",
+    "text": "케라우노스섬 제단을 만지자 마른천둥이 대답했어요.",
+    "when": {
+     "tag": "cbv.q.kk_0",
+     "not_tag": "cbv.q.kk_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_kk_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.kk_0",
+     "not_tag": "cbv.q.kk_1"
+    }
+   }
+  ],
+  "lq_kl_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.kl_0",
+     "not_tag": "cbv.q.kl_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.kl_0",
+     "not_tag": "cbv.q.kl_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:kl",
+    "text": "안테아섬 제단에서 꽃잎이 손바닥 위를 돌고 갔어요.",
+    "when": {
+     "tag": "cbv.q.kl_0",
+     "not_tag": "cbv.q.kl_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_kl_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.kl_0",
+     "not_tag": "cbv.q.kl_1"
+    }
+   }
+  ],
+  "lq_kb_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.kb_0",
+     "not_tag": "cbv.q.kb_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.kb_0",
+     "not_tag": "cbv.q.kb_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:kb",
+    "text": "드리아스섬 제단 아래에서 코 고는 소리가 들려요.",
+    "when": {
+     "tag": "cbv.q.kb_0",
+     "not_tag": "cbv.q.kb_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_kb_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.kb_0",
+     "not_tag": "cbv.q.kb_1"
+    }
+   }
+  ],
+  "lq_kf_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.kf_0",
+     "not_tag": "cbv.q.kf_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.kf_0",
+     "not_tag": "cbv.q.kf_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:kf",
+    "text": "네레이스섬 제단의 물방울이 네 갈래로 흘러내렸어요.",
+    "when": {
+     "tag": "cbv.q.kf_0",
+     "not_tag": "cbv.q.kf_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_kf_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.kf_0",
+     "not_tag": "cbv.q.kf_1"
+    }
+   }
+  ],
+  "lq_tp_begin": [
+   {
+    "do": "sound",
+    "id": "minecraft:block.amethyst_block.resonate",
+    "volume": 1,
+    "pitch": 0.7,
+    "when": {
+     "tag": "cbv.q.tp_0",
+     "not_tag": "cbv.q.tp_1"
+    }
+   },
+   {
+    "do": "sound",
+    "id": "minecraft:block.beacon.power_select",
+    "volume": 0.5,
+    "pitch": 0.8,
+    "when": {
+     "tag": "cbv.q.tp_0",
+     "not_tag": "cbv.q.tp_1"
+    }
+   },
+   {
+    "do": "journal",
+    "type": "story",
+    "key": "lqs:aegea:tp",
+    "text": "혼천의 한가운데에서 아홉 번째 고리가 돌았어요.",
+    "when": {
+     "tag": "cbv.q.tp_0",
+     "not_tag": "cbv.q.tp_1"
+    }
+   },
+   {
+    "do": "dialogue",
+    "id": "lq_tp_begin",
+    "delay": 10,
+    "when": {
+     "tag": "cbv.q.tp_0",
+     "not_tag": "cbv.q.tp_1"
+    }
+   }
   ]
  },
  "chapters": [
@@ -20918,6 +21369,244 @@
      "speaker": "xanthe",
      "lines": [
       "밤바다가 요즘 따라 잔잔해요. 업어 주는 이가 웃고 있나 봐요."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_rr_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "점 네 개의 불이 하나로 이어지더니, 석상 쪽에서 낮은 돌소리가 한 번 울렸다.",
+      "올리바의 아리스 할아버지가 하던 계단 이야기가 떠오른다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_ri_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "세 번째 눈이 가라앉자 샘 한가운데가 소리 없이 얼어붙었다.",
+      "샘물 신전의 무녀 히알레가 놀라 이쪽을 보고 있다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_rs_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "가장 무거운 쇳덩이가 손안에서 반으로 갈라졌다. 안쪽에 이상한 문양이 새겨져 있다.",
+      "이런 옛 문양이라면 델포스 문서관의 헤로도로스가 알지도 모른다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_re_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "세 돌의 불꽃이 한 줄로 흘러 곶 안쪽 무너진 문 앞에서 사라졌다. 손에는 따뜻한 호박 조각 하나가 남았다.",
+      "이 근처 바람의 탑에 사는 아이아코스가 비슷한 이야기를 했던 것 같다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_rd_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "두 바위의 그림자가 턱처럼 맞물리자, 발밑 깊은 곳에서 길고 낮은 울음이 올라왔다. 앞세운 용이 그쪽으로 고개를 돌렸다.",
+      "아스트라의 용지기 메가클레스가 하던 할아버지 이야기가 떠오른다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_rg_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "세 번째 홈이 들어가자 신전 바닥 전체가 낮게 울렸다. 섬이 아주 조금, 숨을 쉬듯 솟았다가 가라앉았다.",
+      "크산테 박사라면 이 울림이 무엇인지 알지도 모른다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_kk_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "아이올로스의 늙은 뱃사람 넬레우스가 섬 주인 이야기를 하던 것이 떠오른다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_kl_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "안테아섬의 꽃잎 이야기라면 미르토스의 시인 아리스티데스가 알 것 같다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_kb_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "흙이라면 테라의 도공 할머니 엘렉트라만큼 잘 아는 사람이 없다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_kf_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "네 방향... 바다를 오래 지켜본 사람이라면 알지도 모른다. 칼리포르토의 등대지기 할아버지가 떠오른다."
+     ],
+     "input": "q.dialogue.close();"
+    }
+   ]
+  },
+  "lq_tp_begin": {
+   "escapeAction": "q.dialogue.close();",
+   "speakers": {
+    "player": {
+     "name": {
+      "expression": "q.player.username",
+      "type": "expression"
+     }
+    }
+   },
+   "pages": [
+    {
+     "id": "p0",
+     "speaker": "player",
+     "lines": [
+      "아홉 번째 고리에서 떨어진 빛이 바다 쪽으로 길게 흘렀다.",
+      "전당 안의 우라니아 할머니가 부르던 별 노래가 떠오른다."
      ],
      "input": "q.dialogue.close();"
     }
