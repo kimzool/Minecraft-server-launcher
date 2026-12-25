@@ -1,0 +1,15 @@
+{
+ "_설명": "경매장(/경매장). 정한 값에 바로 팔거나 입찰을 받아요. tax: 팔린 값에서 빠지는 수수료(%). max_lots: 한 사람이 한 번에 올릴 수 있는 수. max_box: 받을 것이 이만큼 쌓이면 새로 못 올려요. hours: 고를 수 있는 시간. bid_step: 다음 입찰이 올라야 하는 비율(%). extend_seconds: 끝나기 직전에 입찰하면 남은 시간을 이만큼으로 늘려요. announce_bid: 입찰 경매가 올라오면 모두에게 알려요. allow_data: 특별한 표시(custom_data)가 있어도 올릴 수 있는 것. 다른 표시가 있는 물건(메뉴 책, 배지, 열쇠 등)은 못 올려요. deny: 못 올리는 아이템. 고친 뒤 /cbvcore reload",
+ "enabled": true,
+ "tax": 5,
+ "max_lots": 10,
+ "max_box": 27,
+ "min_price": 10,
+ "max_price": 100000000,
+ "hours": [12, 24, 48],
+ "bid_step": 5,
+ "extend_seconds": 60,
+ "announce_bid": true,
+ "allow_data": ["cbv_pb", "cbv_star", "cbv_bought", "cbv_cap", "cbv_fish", "cbv_dish"],
+ "deny": []
+}
