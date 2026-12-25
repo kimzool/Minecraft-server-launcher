@@ -1,0 +1,322 @@
+{
+ "_설명": "cbvcore 1.8.66 메뉴 책 정리. 적힌 것만 바꿔요.",
+ "menu.json items 바꾸기(같은 slot)": [
+  {
+   "slot": 29,
+   "item": "minecraft:grass_block",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"섬 관리\", \"color\": \"green\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"섬으로 가기, 넓히기, 농사, 일꾼,\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"납품을 한곳에서 해요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"섬이 없으면 여기서 받아요 (배지 1개부터)\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"▶ 클릭해서 열기\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+    ]
+   },
+   "action": {
+    "type": "island_manage"
+   }
+  },
+  {
+   "slot": 33,
+   "item": "minecraft:firework_rocket",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"포켓몬 이벤트\", \"color\": \"light_purple\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"레이드, 노력치 마을, 배틀 대회,\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"포획 대회, 서버 목표, 탐험대\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"▶ 클릭해서 보기\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+    ]
+   },
+   "action": {
+    "type": "choice",
+    "id": "pokemon_event"
+   }
+  },
+  {
+   "slot": 34,
+   "item": "minecraft:compass",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"기타 기능\", \"color\": \"aqua\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"출석, 모험, 목표, 연속 포획,\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"보물 지도, 낚시, 요리, 랜덤 교환\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"▶ 클릭해서 보기\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+    ]
+   },
+   "action": {
+    "type": "choice",
+    "id": "etc"
+   }
+  }
+ ],
+ "choices.json choices 바꾸거나 더하기": {
+  "pokemon_event": {
+   "title": "§6§l포켓몬 이벤트 §r§8· §0가고 싶은 곳",
+   "rows": 4,
+   "info": {
+    "slot": 4,
+    "item": "minecraft:firework_rocket",
+    "name": "포켓몬 이벤트",
+    "color": "light_purple",
+    "lore": [
+     "하고 싶은 것을 클릭하세요"
+    ]
+   },
+   "options": [
+    {
+     "slot": 10,
+     "item": "cobblemon:master_ball",
+     "name": "레이드 스폿",
+     "color": "light_purple",
+     "lore": [
+      "매일 밤 8시부터 9시까지 굴이 열려요",
+      "셋이서 강한 포켓몬에 도전해요"
+     ],
+     "hint": "▶ 클릭해서 이동",
+     "action": {
+      "type": "raid"
+     }
+    },
+    {
+     "slot": 12,
+     "item": "minecraft:experience_bottle",
+     "name": "노력치 마을",
+     "color": "green",
+     "lore": [
+      "훈련장 여섯 곳에서 노력치를 올려요",
+      "배지 1개부터, 들어갈 때 티켓 한 장을 넣어요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "train"
+     }
+    },
+    {
+     "slot": 14,
+     "item": "minecraft:diamond_sword",
+     "name": "배틀 대회",
+     "color": "red",
+     "lore": [
+      "플레이어끼리 대진표로 겨뤄요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "cup"
+     }
+    },
+    {
+     "slot": 16,
+     "item": "cobblemon:sport_ball",
+     "name": "포획 대회",
+     "color": "yellow",
+     "lore": [
+      "토요일과 일요일 밤 9시 30분에 열려요",
+      "끝나면 잡은 포켓몬 중 한 마리만 데려가요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "contest"
+     }
+    },
+    {
+     "slot": 19,
+     "item": "minecraft:bell",
+     "name": "이번 주 서버 목표",
+     "color": "gold",
+     "lore": [
+      "다 같이 채우는 목표예요",
+      "도운 사람 모두가 보상을 받아요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "goal"
+     }
+    },
+    {
+     "slot": 21,
+     "item": "minecraft:spyglass",
+     "name": "포켓몬 탐험대",
+     "color": "aqua",
+     "lore": [
+      "포켓몬을 보내면 재료를 가지고 돌아와요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "trek"
+     }
+    },
+    {
+     "slot": 27,
+     "item": "minecraft:arrow",
+     "name": "뒤로",
+     "color": "white",
+     "lore": [
+      "여행 메뉴로 돌아가요"
+     ],
+     "hint": "▶ 클릭해서 돌아가기",
+     "action": {
+      "type": "menu"
+     }
+    }
+   ],
+   "close_slot": 31
+  },
+  "etc": {
+   "title": "§6§l기타 기능 §r§8· §0하고 싶은 것",
+   "rows": 4,
+   "info": {
+    "slot": 4,
+    "item": "minecraft:compass",
+    "name": "기타 기능",
+    "color": "aqua",
+    "lore": [
+     "하고 싶은 것을 클릭하세요"
+    ]
+   },
+   "options": [
+    {
+     "slot": 10,
+     "item": "minecraft:chest",
+     "name": "출석",
+     "color": "yellow",
+     "lore": [
+      "하루에 한 번 출석 보상을 받아요",
+      "이어서 나올수록 보상이 좋아져요"
+     ],
+     "hint": "▶ 클릭해서 출석하기",
+     "action": {
+      "type": "attend"
+     }
+    },
+    {
+     "slot": 12,
+     "item": "minecraft:sunflower",
+     "name": "오늘의 모험",
+     "color": "gold",
+     "lore": [
+      "매일 바뀌는 할 일 세 가지예요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "daily"
+     }
+    },
+    {
+     "slot": 14,
+     "item": "minecraft:bell",
+     "name": "이번 주 서버 목표",
+     "color": "gold",
+     "lore": [
+      "다 같이 채우는 목표예요",
+      "도운 사람 모두가 보상을 받아요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "goal"
+     }
+    },
+    {
+     "slot": 16,
+     "item": "cobblemon:poke_ball",
+     "name": "연속 포획",
+     "color": "red",
+     "lore": [
+      "같은 포켓몬을 이어서 잡으면",
+      "개체값과 색이 다를 확률이 올라가요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "combo"
+     }
+    },
+    {
+     "slot": 19,
+     "item": "minecraft:map",
+     "name": "보물 지도",
+     "color": "gold",
+     "lore": [
+      "지도 조각 4개로 지도를 만들어요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "treasure"
+     }
+    },
+    {
+     "slot": 21,
+     "item": "minecraft:fishing_rod",
+     "name": "낚시",
+     "color": "aqua",
+     "lore": [
+      "물고기 도감과 기록을 봐요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "fish"
+     }
+    },
+    {
+     "slot": 23,
+     "item": "minecraft:smoker",
+     "name": "요리",
+     "color": "green",
+     "lore": [
+      "물고기와 작물로 요리를 만들어요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "cook"
+     }
+    },
+    {
+     "slot": 25,
+     "item": "minecraft:ender_pearl",
+     "name": "랜덤 교환",
+     "color": "light_purple",
+     "lore": [
+      "다른 사람이 맡긴 포켓몬과 바뀌어요"
+     ],
+     "hint": "▶ 클릭해서 열기",
+     "action": {
+      "type": "swap"
+     }
+    },
+    {
+     "slot": 27,
+     "item": "minecraft:arrow",
+     "name": "뒤로",
+     "color": "white",
+     "lore": [
+      "여행 메뉴로 돌아가요"
+     ],
+     "hint": "▶ 클릭해서 돌아가기",
+     "action": {
+      "type": "menu"
+     }
+    }
+   ],
+   "close_slot": 31
+  }
+ },
+ "daily.json": {
+  "menu_slot": -1
+ },
+ "cup.json": {
+  "menu_slot": -1
+ },
+ "itembox.json": {
+  "_설명": "포켓몬 도구 상자(캡슐 뽑기 화면, /도구상자). 빛조각으로 사서 들고 우클릭하면 룰렛이 돌고 하나가 나와요. 웅크리고 우클릭하면 10개까지 한 번에 열어요. shard_price 값(빛조각), price 값(돈, shard_price 가 없을 때만), hub_slot 통합 상점 칸(-1=안 보임), daily_limit 하루에 살 수 있는 수(0=제한 없음), pool: item, count(숫자 또는 [최소,최대]), weight 확률의 무게, rare(★), announce(나오면 모두에게 알림). 관리자: /cbvitembox give <플레이어> <상자> [개수]. 고친 뒤 /cbvcore reload",
+  "hub_slot": -1,
+  "boxes 마다 shard_price": {
+   "ball": 1,
+   "evo": 1,
+   "grow": 2,
+   "battle": 2
+  }
+ },
+ "guide.json qa 바꾸기 (k 에 '노력치 마을' 이 있는 질문의 a)": "메뉴 책의 [포켓몬 이벤트]에서(또는 /노력치마을) 가는 마을에 여섯 훈련장이 있어요. 배지를 1개 모으면 갈 수 있고, 들어갈 때마다 10,000돈짜리 티켓 한 장을 넣어요. 훈련장의 포켓몬에게 이기면 그 능력치 노력치가 10씩 올라요."
+}
