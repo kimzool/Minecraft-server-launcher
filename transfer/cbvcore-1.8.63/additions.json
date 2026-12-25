@@ -1,0 +1,143 @@
+{
+ "shops.json": {
+  "_설명": "통합 상점(/시장, 태그 cbv.market 이 붙은 NPC). hub.slots: 첫 화면의 칸. type 은 sell(농작물 팔기) / prices(시세 보기) / orders(오늘의 납품 의뢰) / farm(농사 레벨) / gacha(캡슐 뽑기) / fishing(낚시) / cooking(요리) / swap(랜덤 교환) / contest(포획 대회) / trek(탐험대) / combo(연속 포획) / treasure(보물 지도) / shop(shops 의 가게) / soon(준비 중). shops: 가게 한 묶음. tabs 에 가게 이름들을 적으면 물건 대신 그 가게를 고르는 갈래 화면이 열려요. enabled 켜기·끄기, name, icon, color, currency(won=돈, shard=빛조각, 그 밖에는 점수판 이름), currency_name(점수판일 때 보이는 이름), need_badges 필요한 배지 수, daily_limit 가게 전체 하루 구매 횟수(0=없음), items: item, count, price, components, label, daily_limit(품목 하루 구매 횟수), effect(쓰면 고른 포켓몬이 바뀌는 물건의 효과 이름. 모드에 효과가 만들어지기 전에는 준비 중으로만 보여요). 돈으로 파는 물건은 되팔아 이득이 나지 않게 값이 자동으로 정가의 1.5배보다 높아져요. 고친 뒤 /cbvcore reload.",
+  "hub.slots 에 더하기": [
+   {
+    "slot": 19,
+    "type": "trek",
+    "icon": "minecraft:spyglass",
+    "name": "포켓몬 탐험대",
+    "color": "green",
+    "lore": [
+     "안 쓰는 포켓몬을 보내 두면",
+     "재료를 가지고 돌아와요"
+    ]
+   },
+   {
+    "slot": 21,
+    "type": "combo",
+    "icon": "cobblemon:poke_ball",
+    "name": "연속 포획",
+    "color": "yellow",
+    "lore": [
+     "같은 포켓몬을 이어서 잡을수록",
+     "좋은 포켓몬이 나와요"
+    ]
+   },
+   {
+    "slot": 23,
+    "type": "treasure",
+    "icon": "minecraft:filled_map",
+    "name": "보물 지도",
+    "color": "gold",
+    "lore": [
+     "지도 조각을 모아",
+     "야생에 묻힌 보물을 찾아요"
+    ]
+   }
+  ]
+ },
+ "auction.json": {
+  "allow_data 에 더하기": [
+   "cbv_map_piece",
+   "cbv_map"
+  ]
+ },
+ "titles.json": {
+  "칭호 목록 끝에 더하기": [
+   {
+    "id": "trek_begin",
+    "name": "탐험대장",
+    "grade": "common",
+    "desc": "탐험대가 처음으로 돌아왔다.",
+    "condition": {
+     "type": "key",
+     "key": "trek:1"
+    }
+   },
+   {
+    "id": "trek_many",
+    "name": "먼 길의 길잡이",
+    "grade": "rare",
+    "desc": "탐험대가 30번 돌아왔다.",
+    "condition": {
+     "type": "key",
+     "key": "trek:30"
+    }
+   },
+   {
+    "id": "combo_ten",
+    "name": "한 우물",
+    "grade": "common",
+    "desc": "같은 포켓몬을 10마리 이어서 잡았다.",
+    "condition": {
+     "type": "key",
+     "key": "combo:10"
+    }
+   },
+   {
+    "id": "combo_fifty",
+    "name": "끈기의 화신",
+    "grade": "legend",
+    "desc": "같은 포켓몬을 50마리 이어서 잡았다.",
+    "condition": {
+     "type": "key",
+     "key": "combo:50"
+    }
+   },
+   {
+    "id": "treasure_first",
+    "name": "보물 사냥꾼",
+    "grade": "rare",
+    "desc": "묻힌 보물을 처음 파냈다.",
+    "condition": {
+     "type": "key",
+     "key": "treasure:1"
+    }
+   },
+   {
+    "id": "treasure_ten",
+    "name": "황금의 발자취",
+    "grade": "legend",
+    "desc": "묻힌 보물을 10번 파냈다.",
+    "condition": {
+     "type": "key",
+     "key": "treasure:10"
+    }
+   }
+  ]
+ },
+ "guide.json": {
+  "qa 끝에 더하기": [
+   {
+    "k": [
+     "탐험대",
+     "탐험",
+     "보내기"
+    ],
+    "a": "/탐험대 에서 포켓몬을 세 마리까지 보내 두면 몇 시간 뒤 재료를 가지고 돌아와요. 타입이 맞고 레벨이 높을수록 많이 가져와요.",
+    "topic": "catch"
+   },
+   {
+    "k": [
+     "연속 포획",
+     "연속포획",
+     "연속",
+     "이로치 확률"
+    ],
+    "a": "같은 포켓몬을 이어서 잡으면 개체값이 좋아지고 색이 다른 포켓몬이 나올 확률이 올라가요. /연속포획 에서 지금 몇 마리째인지 볼 수 있어요.",
+    "topic": "catch"
+   },
+   {
+    "k": [
+     "보물 지도",
+     "보물지도",
+     "보물",
+     "지도 조각"
+    ],
+    "a": "낚시, 레이드, 포획 대회, 탐험대에서 지도 조각이 나와요. 4개를 모아 /보물지도 에서 지도를 만들고, 야생에서 화살표를 따라가 파내요.",
+    "topic": "wild"
+   }
+  ]
+ }
+}
