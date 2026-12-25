@@ -1,0 +1,50 @@
+{
+ "_설명": "cbvcore 1.8.65 노력치 마을. 더하기만 해요.",
+ "menu.json items": [
+  {
+   "slot": 34,
+   "item": "minecraft:experience_bottle",
+   "components": {
+    "minecraft:custom_name": "{\"text\": \"노력치 마을\", \"color\": \"green\", \"bold\": true, \"italic\": false}",
+    "minecraft:lore": [
+     "{\"text\": \"훈련장 여섯 곳에서 노력치를 올려요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"배지 1개부터 갈 수 있어요\", \"color\": \"gray\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"명령어: /노력치마을\", \"color\": \"yellow\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"\", \"color\": \"white\", \"bold\": false, \"italic\": false}",
+     "{\"text\": \"▶ 클릭해서 이동\", \"color\": \"green\", \"bold\": false, \"italic\": false}"
+    ]
+   },
+   "action": {
+    "type": "train"
+   }
+  }
+ ],
+ "protect.json worlds": [
+  {
+   "dim": "cbv:train",
+   "profile": "region",
+   "build_permission": "cbv.build.train"
+  }
+ ],
+ "guide.json qa": [
+  {
+   "k": [
+    "노력치",
+    "노력치 마을",
+    "훈련소",
+    "훈련장"
+   ],
+   "a": "메뉴 책의 노력치 마을(또는 /노력치마을)에 여섯 훈련장이 있어요. 배지를 1개 모으면 갈 수 있고, 훈련장의 포켓몬에게 이기면 그 능력치 노력치가 10씩 올라요.",
+   "topic": "battle"
+  },
+  {
+   "k": [
+    "노력치 되돌리기",
+    "노력치 초기화",
+    "노력치 확인"
+   ],
+   "a": "노력치 마을 북쪽 훈련소의 관장에게 말을 걸면 노력치를 볼 수 있고, 돈을 내고 0으로 되돌릴 수 있어요.",
+   "topic": "battle"
+  }
+ ]
+}
