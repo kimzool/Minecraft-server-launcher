@@ -1,0 +1,226 @@
+{
+ "overrides_에_더할_항목": {
+  "flint.json": {
+   "predicate": {
+    "custom_model_data": 8001
+   },
+   "model": "cbv:item/key_dot_pebble"
+  },
+  "quartz.json": {
+   "predicate": {
+    "custom_model_data": 8002
+   },
+   "model": "cbv:item/key_unmelting_ice"
+  },
+  "iron_nugget.json": {
+   "predicate": {
+    "custom_model_data": 8003
+   },
+   "model": "cbv:item/key_joined_mold"
+  },
+  "raw_gold.json": {
+   "predicate": {
+    "custom_model_data": 8004
+   },
+   "model": "cbv:item/key_spark_amber"
+  },
+  "bone.json": {
+   "predicate": {
+    "custom_model_data": 8005
+   },
+   "model": "cbv:item/key_cry_horn"
+  },
+  "paper.json": {
+   "predicate": {
+    "custom_model_data": 8006
+   },
+   "model": "cbv:item/key_triple_rubbing"
+  },
+  "yellow_dye.json": {
+   "predicate": {
+    "custom_model_data": 8007
+   },
+   "model": "cbv:item/key_yellow_reel"
+  },
+  "pink_dye.json": {
+   "predicate": {
+    "custom_model_data": 8008
+   },
+   "model": "cbv:item/key_myrtle_crown"
+  },
+  "brick.json": {
+   "predicate": {
+    "custom_model_data": 8009
+   },
+   "model": "cbv:item/key_sprout_pot"
+  },
+  "nautilus_shell.json": {
+   "predicate": {
+    "custom_model_data": 8010
+   },
+   "model": "cbv:item/key_wave_shell"
+  },
+  "turtle_scute.json": {
+   "predicate": {
+    "custom_model_data": 8011
+   },
+   "model": "cbv:item/key_eight_shell"
+  }
+ },
+ "파일이_없을_때_내용": {
+  "flint.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/flint"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8001
+     },
+     "model": "cbv:item/key_dot_pebble"
+    }
+   ]
+  },
+  "quartz.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/quartz"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8002
+     },
+     "model": "cbv:item/key_unmelting_ice"
+    }
+   ]
+  },
+  "iron_nugget.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/iron_nugget"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8003
+     },
+     "model": "cbv:item/key_joined_mold"
+    }
+   ]
+  },
+  "raw_gold.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/raw_gold"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8004
+     },
+     "model": "cbv:item/key_spark_amber"
+    }
+   ]
+  },
+  "bone.json": {
+   "parent": "minecraft:item/handheld",
+   "textures": {
+    "layer0": "minecraft:item/bone"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8005
+     },
+     "model": "cbv:item/key_cry_horn"
+    }
+   ]
+  },
+  "paper.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/paper"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8006
+     },
+     "model": "cbv:item/key_triple_rubbing"
+    }
+   ]
+  },
+  "yellow_dye.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/yellow_dye"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8007
+     },
+     "model": "cbv:item/key_yellow_reel"
+    }
+   ]
+  },
+  "pink_dye.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/pink_dye"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8008
+     },
+     "model": "cbv:item/key_myrtle_crown"
+    }
+   ]
+  },
+  "brick.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/brick"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8009
+     },
+     "model": "cbv:item/key_sprout_pot"
+    }
+   ]
+  },
+  "nautilus_shell.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/nautilus_shell"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8010
+     },
+     "model": "cbv:item/key_wave_shell"
+    }
+   ]
+  },
+  "turtle_scute.json": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "minecraft:item/turtle_scute"
+   },
+   "overrides": [
+    {
+     "predicate": {
+      "custom_model_data": 8011
+     },
+     "model": "cbv:item/key_eight_shell"
+    }
+   ]
+  }
+ }
+}

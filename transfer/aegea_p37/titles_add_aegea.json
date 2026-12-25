@@ -1,0 +1,214 @@
+{
+ "_설명": "titles.json 의 titles 에 더할 14개",
+ "titles": [
+  {
+   "id": "lgd_regirock",
+   "name": "⛰ 모래바위 유적의 바위 거인",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "모래바위 유적에서 이름을 잃은 바위 거인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#92400E",
+    "#E0A458",
+    "#FDE68A"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_regice",
+   "name": "❄ 빙하 유적의 얼음 거인",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "빙하 유적에서 밤에만 숨 쉬는 얼음 거인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#1E40AF",
+    "#A5E8FF",
+    "#FFFFFF"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_registeel",
+   "name": "⚒ 강철 유적의 무쇠 거인",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "강철 유적에서 두 대장장이의 스승이 본 강철 거인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#475569",
+    "#E2E8F0",
+    "#F97316"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_regieleki",
+   "name": "◈ 번개 유적의 묶인 섬광",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "번개 유적에서 고리에 묶여 잠든 번개 거인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#A16207",
+    "#FFC93C",
+    "#67E8F9"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_regidrago",
+   "name": "☄ 불의 산에 잠든 용",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "용의 유적에서 턱만 남은 용의 거인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#7F1D1D",
+    "#F43F5E",
+    "#C084FC"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_regigigas",
+   "name": "⬢ 섬을 끌던 거인들의 왕",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "거인의 신전에서 섬들을 끌어 옮긴 거인을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#78716C",
+    "#F5F5F4",
+    "#4ADE80"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_tapukoko",
+   "name": "☇ 케라우노스섬의 수호신",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "케라우노스섬에서 천둥의 수호신을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#EA580C",
+    "#FACC15",
+    "#FEF9C3"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_tapulele",
+   "name": "✿ 안테아섬의 수호신",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "안테아섬에서 꽃잎의 수호신을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#BE185D",
+    "#F9A8D4",
+    "#FDF2F8"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_tapubulu",
+   "name": "❧ 드리아스섬의 수호신",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "드리아스섬에서 흙과 나무의 수호신을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#991B1B",
+    "#F87171",
+    "#86EFAC"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_tapufini",
+   "name": "♒ 네레이스섬의 수호신",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "네레이스섬에서 안개와 물의 수호신을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#6D28D9",
+    "#7DD3FC",
+    "#ECFEFF"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "lgd_terapagos",
+   "name": "✹ 에게아를 업은 별의 거북",
+   "grade": "transcend",
+   "hidden": true,
+   "desc": "여행이 시작된 바닷가에서 에게아를 업은 거북을 맞이했다. 서버에 단 한 명만 가질 수 있다.",
+   "hint": "초월 칭호. 서버에 단 한 명만 가질 수 있어요.",
+   "gradient": [
+    "#0F766E",
+    "#5EEAD4",
+    "#F0ABFC"
+   ],
+   "condition": {
+    "type": "manual"
+   }
+  },
+  {
+   "id": "aegea_dot_witness",
+   "name": "❖ 점 글자의 증인",
+   "grade": "legend",
+   "hidden": true,
+   "desc": "세 유적의 탁본을 겹쳐 점 글자를 모두 읽었다.",
+   "condition": {
+    "type": "key",
+    "key": "key:aegea:dotletter"
+   }
+  },
+  {
+   "id": "aegea_isle_witness",
+   "name": "❖ 네 섬의 증인",
+   "grade": "legend",
+   "hidden": true,
+   "desc": "카푸 섬 네 곳의 섬지기에게 모두 인정받았다.",
+   "condition": {
+    "type": "key",
+    "key": "key:aegea:fourisles"
+   }
+  },
+  {
+   "id": "aegea_ninth_witness",
+   "name": "❖ 아홉 번째 별자리의 증인",
+   "grade": "legend",
+   "hidden": true,
+   "desc": "등껍질을 맞추고 챔피언 아스테리아와의 재대결에서 이겼다.",
+   "condition": {
+    "type": "key",
+    "key": "key:aegea:ninth"
+   }
+  }
+ ]
+}
