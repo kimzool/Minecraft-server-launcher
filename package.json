@@ -1,6 +1,7 @@
 {
   "name": "kimzoolmon-launcher",
-  "version": "0.2.4",
+  "productName": "김줄몬",
+  "version": "0.2.5",
   "private": true,
   "description": "김줄몬 서버 전용 런처",
   "main": "dist/main/index.js",

@@ -94,8 +94,12 @@ export async function activeSession(p: Paths): Promise<McSession> {
   const cached = sessions.get(acc.uuid);
   if (cached && cached.expiresAt - Date.now() > 10 * 60_000) return cached;
 
+  // [변경] 저장된 로그인 정보를 풀지 못하면(Windows 계정이 바뀌었거나 런처 데이터 폴더가 바뀐 경우) 다시 로그인하도록 안내
+  let refresh: string;
+  try { refresh = dec(acc.refresh); }
+  catch { throw new AuthError('저장된 로그인 정보를 열 수 없어요. 계정 메뉴에서 이 계정을 로그아웃한 뒤 다시 로그인해 주세요.', 'relogin'); }
   let ms: MsTokens;
-  try { ms = await refreshMs(dec(acc.refresh)); }
+  try { ms = await refreshMs(refresh); }
   catch (e) {
     if ((e as AuthError).code === 'invalid_grant') throw new AuthError('로그인이 만료됐어요. 계정 메뉴에서 다시 로그인해 주세요.', 'relogin');
     throw e;
