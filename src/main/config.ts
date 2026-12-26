@@ -17,7 +17,9 @@ export const LAUNCHER = {
   /** 디스코드 초대 링크 (화면의 [디스코드] 버튼) */
   discordUrl: '',
   /** 서버 주소. manifest 의 server.address 가 있으면 그쪽이 우선 */
-  serverAddress: 'kimzool.r-e.kr:50440',
+  serverAddress: 'hyeophap.com',
+  /** [변경] 예전 접속 주소. 런처가 넣어 둔 목록 항목을 새 주소로 옮길 때 씀 */
+  legacyServerAddresses: ['kimzool.r-e.kr', 'kimzool.r-e.kr:50440'],
 };
 
 /** 런처 루트 폴더: Windows %APPDATA%\Cobbleverse, macOS ~/Library/Application Support/Cobbleverse, Linux ~/.local/share/cobbleverse */

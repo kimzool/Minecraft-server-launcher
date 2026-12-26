@@ -1,6 +1,6 @@
 # 김줄몬 런처
 
-김줄몬 서버(kimzool.r-e.kr) 전용 마인크래프트 런처입니다. [여행 떠나기] 버튼 하나로 Java 21, Minecraft 1.21.1, Fabric 0.20.1, 서버 모드를 자동으로 설치·업데이트합니다.
+김줄몬 서버(hyeophap.com) 전용 마인크래프트 런처입니다. [여행 떠나기] 버튼 하나로 Java 21, Minecraft 1.21.1, Fabric 0.20.1, 서버 모드를 자동으로 설치·업데이트합니다.
 
 ## 받기 (플레이어)
 
@@ -23,7 +23,7 @@
 ## 관리자: 모드팩 갱신
 
 ```
-npm run manifest -- --src pack-src --out dist --version 2026.12.20-1 --server-name 김줄몬 --server-address kimzool.r-e.kr
+npm run manifest -- --src pack-src --out dist --version 2026.12.20-1 --server-name 김줄몬 --server-address hyeophap.com
 ```
 만든 `dist/manifest.json` 을 이 저장소의 `pack/manifest.json` 에 덮어쓰고 커밋·푸시하면 플레이어 런처가 다음 실행 때 반영합니다.
 모드는 Modrinth 공식 주소에서 받으므로 이 저장소에 jar 파일을 올리지 않습니다.

@@ -80,7 +80,7 @@ const norm = (ip: string) => ip.trim().toLowerCase().replace(/:25565$/, '');
  * 김줄몬 서버를 목록 맨 위에 둡니다. 이미 있으면(주소가 같으면) 맨 위로 옮기고 이름만 맞춥니다.
  * 플레이어가 추가한 다른 서버와 아이콘, 리소스팩 선택은 그대로 둡니다.
  */
-export async function ensureServerListed(gameDir: string, name: string, address: string): Promise<'added' | 'moved' | 'kept'> {
+export async function ensureServerListed(gameDir: string, name: string, address: string, legacy: string[] = []): Promise<'added' | 'moved' | 'kept'> {
   const file = path.join(gameDir, 'servers.dat');
   let root = new Map<string, Tag>();
   try { root = readRoot(await fs.readFile(file)); }
@@ -94,6 +94,12 @@ export async function ensureServerListed(gameDir: string, name: string, address:
   // 같은 주소가 여러 개면(예: 빠른 접속이 만든 숨김 항목) 하나로 합침
   const isOurs = (s: Map<string, Tag>) => norm(strOf(s, 'ip')) === norm(address);
   const isHidden = (s: Map<string, Tag>) => { const h = s.get('hidden'); return !!h && h.t === 1 && h.v !== 0; };
+  // [변경] 예전 주소로 런처가 넣었던 항목(이름이 김줄몬이거나 빠른 접속이 만든 숨김 항목)은 새 주소로 옮김
+  // 플레이어가 다른 이름으로 직접 추가한 예전 주소(예: 테스트 서버)는 그대로 둠
+  const legacySet = new Set(legacy.map(norm).filter(a => a && a !== norm(address)));
+  for (const s of servers) {
+    if (legacySet.has(norm(strOf(s, 'ip'))) && (strOf(s, 'name') === name || isHidden(s))) s.set('ip', { t: 8, v: address });
+  }
   const ours = servers.filter(isOurs);
   let result: 'added' | 'moved' | 'kept';
   if (ours.length === 1 && servers[0] === ours[0] && strOf(ours[0], 'name') === name && !isHidden(ours[0])) result = 'kept';

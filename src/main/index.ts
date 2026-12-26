@@ -146,7 +146,7 @@ async function runInstall(fullCheck: boolean) {
       manifest, enabledGroups: groups, fullCheck,
       onProgress: p => { const now = Date.now(); if (now - last > 120 || p.done === p.total) { last = now; send({ ...p, step: 'download' }); } },
     });
-    await ensureServerListed(paths.game, manifest.server.name || LAUNCHER.displayName, manifest.server.address || LAUNCHER.serverAddress).catch(() => {});
+    await ensureServerListed(paths.game, manifest.server.name || LAUNCHER.displayName, manifest.server.address || LAUNCHER.serverAddress, LAUNCHER.legacyServerAddresses).catch(() => {});
     log('INFO', `설치 완료: ${r.version.id}, 모드 새로 받음 ${r.modpack.downloaded}, 삭제 ${r.modpack.removed.length}`);
     if (r.modpack.unknownMods.length) log('WARN', `확인 안 된 모드: ${r.modpack.unknownMods.join(', ')}`);
     send({ phase: '준비 완료', step: 'done' });
@@ -201,7 +201,7 @@ function registerIpc() {
     const settings = await loadSettings(paths);
     const serverAddress = r.manifest.server.address || LAUNCHER.serverAddress;
     // 게임 안 [멀티플레이] 목록 맨 위에 김줄몬 서버를 넣어 둠 (실패해도 게임은 실행)
-    await ensureServerListed(paths.game, r.manifest.server.name || LAUNCHER.displayName, serverAddress)
+    await ensureServerListed(paths.game, r.manifest.server.name || LAUNCHER.displayName, serverAddress, LAUNCHER.legacyServerAddresses)
       .then(x => { if (x !== 'kept') log('INFO', `멀티플레이 목록: 김줄몬 서버 ${x === 'added' ? '추가' : '맨 위로 이동'}`); })
       .catch(e => log('WARN', `멀티플레이 목록 저장 실패: ${(e as Error).message}`));
     try {
