@@ -50,6 +50,46 @@ for t in TH:
         prov.append({'type':'bitmap','file':f'cbv:font/{t}_{r}.png','height':f.height,'ascent':13+TOP,'chars':[chr(cp)]});codes[t]['frame'].append(cp);cp+=1
     for r in range(6):
         prov.append({'type':'bitmap','file':f'cbv:font/cell_{t}.png','height':18,'ascent':13-(17+18*r),'chars':[chr(cp)]});codes[t]['cell'].append(cp);cp+=1
+# ---------- 위쪽 도감 띠 (보스 막대 제목으로 그려요) ----------
+from logo import syl,bigball
+CELLS=[(64,102),(170,114)];BW=289;BH=21
+def band():
+    im=new(BW,BH);d=ImageDraw.Draw(im);L=H('#4A0A12')
+    rr(d,8,1,BW-1,BH-2,L,5);rr(d,9,2,BW-2,BH-3,H('#F2656B'),5);rr(d,10,4,BW-2,BH-3,H('#D92E3A'),4);d.line((14,BH-3,BW-7,BH-3),fill=H('#A51C28'))
+    for x,w in CELLS: rr(d,x-1,3,x+w,BH-4,L,2);rr(d,x,4,x+w-1,BH-5,H('#14202B'),1);d.line((x+1,4,x+w-2,4),fill=H('#24384A'))
+    im.alpha_composite(bigball(9,'#2B2E3B','ultra'),(0,0));x=23
+    for ch in '김줄몬':
+        m=syl(ch,'#FFFFFF',ol='#4A0A12',w=1);m=m.crop(m.getbbox());im.alpha_composite(half(ch),(x,5));x+=12
+    return im
+def half(ch):
+    """10x10 글자: 테두리를 두른 작은 한글"""
+    r=GL[ch];im=new(12,12);p=im.load()
+    for y in range(12):
+        for x in range(12):
+            q=lambda a,b:0<=a<10 and 0<=b<10 and r[b][a]=='#'
+            if q(x-1,y-1): p[x,y]=(255,255,255,255)
+            elif any(q(x-1+a,y-1+b) for a in(-1,0,1) for b in(-1,0,1)): p[x,y]=H('#4A0A12')
+    return im
+GL={'김':['#####...#.','....#...#.','...#....#.','..#.....#.','##......#.','..........','.#######..','.#.....#..','.#.....#..','.#######..'],
+'줄':['.#######..','....#.....','..##.##...','#########.','....#.....','.#######..','.......#..','.#######..','.#........','.#######..'],
+'몬':['.#######..','.#.....#..','.#######..','....#.....','....#.....','#########.','..........','.#........','.#........','.#######..']}
+b=band();BC=[]
+for i,(x0,x1) in enumerate(((0,145),(145,BW))):
+    save(b.crop((x0,0,x1,BH)),f'assets/cbv/textures/font/band_{i}.png');prov.append({'type':'bitmap','file':f'cbv:font/band_{i}.png','height':BH,'ascent':10,'chars':[chr(0xE180+i)]});BC.append((0xE180+i,x1-x0))
+han=[bytes((h,l)).decode('euc-kr') for h in range(0xB0,0xC9) for l in range(0xA1,0xFF)]
+F16=ImageFont.truetype(UF.path,16);rows=[''.join(han[i:i+64]).ljust(64,'\0') for i in range(0,len(han),64)]
+sh=new(1024,16*len(rows));m=Image.new('L',sh.size,0);dd=ImageDraw.Draw(m);dd.fontmode='1'
+for r,l in enumerate(rows):
+    for c,ch in enumerate(l):
+        if ch!='\0': dd.text((c*16,r*16),ch,font=F16,fill=255)
+sh.paste((255,255,255,255),(0,0),m)
+for r,l in enumerate(rows):
+    for c,ch in enumerate(l):
+        if ch!='\0': sh.putpixel((c*16+15,r*16+15),(255,255,255,1))      # 모든 한글이 9칸을 차지하게
+save(sh,'assets/cbv/textures/font/hangul.png')
+js({'providers':[{'type':'space','advances':{' ':4}},{'type':'bitmap','file':'cbv:font/hangul.png','height':8,'ascent':4,'chars':rows},
+ {'type':'bitmap','file':'minecraft:font/ascii.png','height':8,'ascent':4,'chars':['\0'*16]*3+['0123456789'+'\0'*6]+['\0'*16]*12}]},'assets/cbv/font/board.json')
+for n in('background','progress'): save(new(182,5),f'assets/minecraft/textures/gui/sprites/boss_bar/yellow_{n}.png')
 adv={};
 for i in range(9): adv[chr(0xE000+i)]=-(1<<i);adv[chr(0xE010+i)]=1<<i
 js({'providers':[{'type':'space','advances':adv}]+prov},'assets/cbv/font/gui.json')
@@ -151,6 +191,7 @@ out={'_설명':'김줄몬 리소스팩. url 과 sha1 을 적으면 접속할 때
  'themes':{t:{'frame':[f'{c:04X}' for c in v['frame']],'cell':[f'{c:04X}' for c in v['cell']],'color':TH[t][0]} for t,v in codes.items()},
  'screens':{c:t for t,l in SC.items() for c in l},'titles':TT,
  'icons':{nm:icons.CMD[n] for n,l in icons.NAMES.items() for nm in l},'_icons':'#lock 은 잠긴 칸(회색 염료), #coin 은 가진 돈'}
-json.dump(out,open('/tmp/w70/src/main/resources/cbvcore/pack.json','w'),ensure_ascii=False,indent=1)
+out['board']={'enabled':True,'glyphs':[[f'{c:X}',w] for c,w in BC],'cells':[list(c) for c in CELLS],'contest_hours':3,'cup_hours':24,'soon_minutes':10}
+json.dump(out,open('/tmp/w73/src/main/resources/cbvcore/pack.json','w'),ensure_ascii=False,indent=1)
 js({'pack':{'pack_format':34,'description':'§c김줄몬 §7서버 리소스팩'}},'pack.mcmeta')
 print(sum(len(f) for _,_,f in os.walk(O)))
