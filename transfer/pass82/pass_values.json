@@ -1,0 +1,53 @@
+{
+ "old_sha1": "44125a246851c8a3204b6f751c55e6c0cec8f711",
+ "url": "https://raw.githubusercontent.com/kimzool/minecraft-server-launcher/da3e14bce646f5c5864864a1a119a938bc9947bc/transfer/pass82/kimzoolmon_server_5.zip",
+ "sha1": "fb5b7825164d7b3b5bac940cb396e6ab42ad54a1",
+ "theme": {
+  "frame": [
+   "E300",
+   "E301",
+   "E302",
+   "E303",
+   "E304",
+   "E305"
+  ],
+  "cell": [
+   "E306",
+   "E307",
+   "E308",
+   "E309",
+   "E30A",
+   "E30B"
+  ],
+  "color": "#FFE08A",
+  "bar": [
+   "E310",
+   "E311",
+   "E312",
+   "E313",
+   "E314",
+   "E315",
+   "E316",
+   "E317"
+  ],
+  "bar_width": 160,
+  "bare": [
+   2
+  ]
+ },
+ "option": {
+  "slot": 4,
+  "item": "minecraft:nether_star",
+  "name": "배틀패스",
+  "color": "gold",
+  "lore": [
+   "임무를 하고 레벨을 올려 보상을 받아요",
+   "월요일 아침마다 새로 시작해요",
+   "명령어: /배틀패스"
+  ],
+  "hint": "▶ 클릭해서 열기",
+  "action": {
+   "type": "pass"
+  }
+ }
+}
