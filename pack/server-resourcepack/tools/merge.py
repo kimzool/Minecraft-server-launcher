@@ -2,6 +2,7 @@
 예전 팩에 있던 파일은 하나도 빠지면 안 되고, 겹치는 모델은 overrides 를 번호 순서로 합쳐요."""
 import sys,os,json,zipfile
 base,dst=sys.argv[1:3];OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'out')
+MINE=set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'mine.json'))))   # 지난 팩에서 우리가 그린 파일: 새로 그린 것으로 바꿔도 돼요
 z=zipfile.ZipFile(base);f={n:z.read(n) for n in z.namelist() if not n.endswith('/')};old=dict(f)
 for d,_,l in os.walk(OUT):
     for n in l:
@@ -10,8 +11,9 @@ for d,_,l in os.walk(OUT):
             if k=='pack.mcmeta': pass
             elif k.startswith('assets/minecraft/models/item/'):
                 o=json.loads(f[k]);w=json.loads(b);m={json.dumps(x['predicate'],sort_keys=True):x for x in o.get('overrides',[])+w.get('overrides',[])}
-                assert len(m)==len(o.get('overrides',[]))+len(w.get('overrides',[])),('번호가 겹침',k)
+                assert all(m[json.dumps(x['predicate'],sort_keys=True)]==x for x in o.get('overrides',[])),('번호가 겹침',k)
                 o['overrides']=sorted(m.values(),key=lambda x:x['predicate'].get('custom_model_data',0));b=json.dumps(o,ensure_ascii=False).encode()
+            elif k in MINE: pass
             else: raise SystemExit('겹치는 파일: '+k)
         f[k]=b
 with zipfile.ZipFile(dst,'w',zipfile.ZIP_DEFLATED) as o:

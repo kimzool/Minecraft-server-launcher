@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "2026.12.23-1",
-  "generatedAt": "2026-12-23T01:50:00.000Z",
+  "packVersion": "2026.12.26-1",
+  "generatedAt": "2026-12-26T02:40:00.000Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "fabric",
@@ -20,6 +20,12 @@
       "name": "P키 PC (LumyMon)",
       "description": "P키로 포켓몬 PC를 엽니다",
       "default": true
+    },
+    {
+      "id": "shader",
+      "name": "셰이더 (Iris)",
+      "description": "빛과 그림자, 물결을 멋지게 바꿉니다. 그래픽카드가 좋은 컴퓨터에서만 켜세요. 게임 안에서 K 키로 켜고 끕니다",
+      "default": false
     }
   ],
   "files": [
@@ -436,6 +442,94 @@
       },
       "downloads": [
         "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
+      ]
+    },
+    {
+      "path": "mods/iris-fabric-1.8.8+mc1.21.1.jar",
+      "size": 2690177,
+      "hashes": {
+        "sha1": "4e0df4011503b4b36ba69877ea7247c1a47fea00",
+        "sha512": "2e6ba2ffa1e1a6799288245a7e0ac68ee8df1d41b98362189df58f535cae34fa9277801e4136633467341b7dae5be0e5c698011b480b3d91b66d3dd4f7567aa6"
+      },
+      "type": "mod",
+      "required": false,
+      "optionalGroup": "shader",
+      "source": {
+        "type": "modrinth",
+        "projectId": "YL57xq9U",
+        "versionId": "zsoi0dso"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/zsoi0dso/iris-fabric-1.8.8%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/sodium-fabric-0.6.13+mc1.21.1.jar",
+      "size": 1297761,
+      "hashes": {
+        "sha1": "928a2598178c3a58b0638bab842f467d2e49251a",
+        "sha512": "13032e064c554fc8671573dadb07bc70e6ea2f68706c65c086c4feb1d2f664346a3414cbf9d1367b42b8d063a35e40f2f967ef9af31642e1f0093b852161fe91"
+      },
+      "type": "mod",
+      "required": false,
+      "optionalGroup": "shader",
+      "source": {
+        "type": "modrinth",
+        "projectId": "AANobbMI",
+        "versionId": "u1OEbNKx"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/u1OEbNKx/sodium-fabric-0.6.13%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "size": 567666,
+      "hashes": {
+        "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+        "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e"
+      },
+      "type": "shaderpack",
+      "required": false,
+      "source": {
+        "type": "modrinth",
+        "projectId": "HVnmMxH1",
+        "versionId": "fokAwHpM"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "size": 406863,
+      "hashes": {
+        "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+        "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4"
+      },
+      "type": "shaderpack",
+      "required": false,
+      "source": {
+        "type": "modrinth",
+        "projectId": "izsIPI7a",
+        "versionId": "lmC9ppNR"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip"
+      ]
+    },
+    {
+      "path": "config/iris.properties",
+      "size": 222,
+      "hashes": {
+        "sha1": "b5ea2b4831427a077c9687f054d78a9a156dc21a",
+        "sha512": "7baf15a46b00f5528e47717fa15c953ac1ad0e9d6325d14e2cfd6044ff3e990b2514a44d4da610c1719ab4a820c7d354f59ef073e0caac44cd3a5a7eb55c650c"
+      },
+      "type": "config",
+      "required": false,
+      "policy": "once",
+      "downloads": [
+        "https://raw.githubusercontent.com/kimzool/minecraft-server-launcher/main/pack/config/iris.properties"
       ]
     }
   ]
