@@ -1,0 +1,23 @@
+{
+  "type": "node:starts_with",
+  "paths": "pc",
+  "execution_modifiers": [
+    {
+      "type": "predicate:add",
+      "predicate": {
+        "type": "negate",
+        "value": {
+          "type": "entity",
+          "value": {
+            "location": {
+              "dimension": "cbv:aegea_gym"
+            }
+          }
+        }
+      },
+      "failure": [
+        "tellraw ${player:name} [{\"text\":\"[PC] \",\"color\":\"gold\"},{\"text\":\"체육관 안에서는 PC를 열 수 없어요.\",\"color\":\"red\"}]"
+      ]
+    }
+  ]
+}
