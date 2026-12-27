@@ -15,6 +15,7 @@ import { activeSession, addAccount, listAccounts, logout, switchAccount } from '
 import { AuthError, loginWithBrowser, loginWithDeviceCode } from './auth/microsoft';
 import { GameProcess, launchGame } from './launch';
 import { ensureServerListed } from './servers';
+import { ensureKeybinds } from './options';
 import { redact, redactHome } from './util/logsafe';
 import { initLogger, log, tailLog } from './util/logger';
 
@@ -201,6 +202,10 @@ function registerIpc() {
     const settings = await loadSettings(paths);
     const serverAddress = r.manifest.server.address || LAUNCHER.serverAddress;
     // 게임 안 [멀티플레이] 목록 맨 위에 김줄몬 서버를 넣어 둠 (실패해도 게임은 실행)
+    // [변경] 셰이더 새로고침 키를 R → F9 로 한 번만 옮김 (코블몬 R 과 겹침)
+    await ensureKeybinds(paths.game)
+      .then(x => { if (x.length) log('INFO', '단축키: 셰이더 새로고침을 F9 로 옮김'); })
+      .catch(e => log('WARN', `단축키 설정 실패: ${(e as Error).message}`));
     await ensureServerListed(paths.game, r.manifest.server.name || LAUNCHER.displayName, serverAddress, LAUNCHER.legacyServerAddresses)
       .then(x => { if (x !== 'kept') log('INFO', `멀티플레이 목록: 김줄몬 서버 ${x === 'added' ? '추가' : '맨 위로 이동'}`); })
       .catch(e => log('WARN', `멀티플레이 목록 저장 실패: ${(e as Error).message}`));
