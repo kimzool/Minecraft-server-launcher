@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "2026.12.30-2",
-  "generatedAt": "2026-12-30T06:30:00.000Z",
+  "packVersion": "2026.12.30-3",
+  "generatedAt": "2026-12-30T09:10:00.000Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "fabric",
@@ -548,6 +548,42 @@
       },
       "downloads": [
         "https://cdn.modrinth.com/data/M4vJe1FJ/versions/DThCgWlO/caramelChat-mc1.21.1-fabric-1.2.2.jar"
+      ]
+    },
+    {
+      "path": "mods/Cobbreeding-fabric-2.4.1.jar",
+      "size": 477771,
+      "hashes": {
+        "sha1": "4de6e86541ab2d94b1327ce68a26771e8f33f030",
+        "sha512": "5c1d192d82d61b47233625a4780600c81eb7d807103bf40954ea2d55fca4e1e71d9d45168d2cb1e55fe96d0cb92b6f5d702bfc7090702907bc51412dc1e4e468"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "ItmVb4zY",
+        "versionId": "QEX1BKMf"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar"
+      ]
+    },
+    {
+      "path": "mods/cloth-config-15.0.166-fabric.jar",
+      "size": 1157952,
+      "hashes": {
+        "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
+        "sha512": "f6f45ffb35a534d86cffd04131109c5011843ce910a17599485a9658e0697528e2735e8f2253fd7fc3ec8f46d7e0404275ff1bac2327644ed7219961aeaf9551"
+      },
+      "type": "mod",
+      "required": true,
+      "source": {
+        "type": "modrinth",
+        "projectId": "9s6osm5g",
+        "versionId": "cJ3qekXn"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
       ]
     }
   ]
