@@ -7,7 +7,7 @@ import path from 'node:path';
 import { LAUNCHER, makePaths } from './config';
 import { Progress, setAbortSignal } from './install/download';
 import { installAll } from './install/index';
-import { defaultEnabledGroups, loadManifest, Manifest, validateManifest } from './install/modpack';
+import { resolveEnabledGroups, loadManifest, Manifest, validateManifest } from './install/modpack';
 import { loadNews } from './news';
 import { loadSettings, maxRamMB, recommendedRamMB, saveSettings, totalMemoryMB } from './settings';
 import { pingServer } from './status';
@@ -141,7 +141,7 @@ async function runInstall(fullCheck: boolean) {
     send({ phase: '업데이트 확인 중', step: 'check' });
     const manifest = await getManifest();
     const settings = await loadSettings(paths);
-    const groups = settings.enabledGroups ?? defaultEnabledGroups(manifest);
+    const groups = resolveEnabledGroups(manifest, settings.enabledGroups, settings.seenGroups);
     log('INFO', `설치 시작: 팩 ${manifest.packVersion}, 전체 검사 ${fullCheck}`);
     const r = await installAll(paths, {
       manifest, enabledGroups: groups, fullCheck,
@@ -172,7 +172,15 @@ function registerIpc() {
     };
   });
   ipcMain.handle('settings:get', () => loadSettings(paths));
-  ipcMain.handle('settings:save', (_e, s) => saveSettings(paths, s ?? {}));
+  ipcMain.handle('settings:save', async (_e, s) => {
+    // [변경] 선택 묶음을 저장하면, 이때 화면에 있던 묶음을 함께 기록
+    const next = { ...(s ?? {}) };
+    if (Array.isArray(next.enabledGroups)) {
+      const m = await cachedManifest().catch(() => null);
+      if (m) next.seenGroups = m.optionalGroups.map(g => g.id);
+    }
+    return saveSettings(paths, next);
+  });
   ipcMain.handle('server:status', async () => {
     const m = await cachedManifest();
     const devOverride = !app.isPackaged ? process.env.CBV_SERVER_ADDRESS : undefined; // 개발 테스트용
@@ -183,7 +191,7 @@ function registerIpc() {
     const m = await cachedManifest();
     const s = await loadSettings(paths);
     if (!m) return [];
-    const on = new Set(s.enabledGroups ?? defaultEnabledGroups(m));
+    const on = new Set(resolveEnabledGroups(m, s.enabledGroups, s.seenGroups));
     return m.optionalGroups.map(g => ({ ...g, enabled: on.has(g.id) }));
   });
   ipcMain.handle('journey:start', async () => {

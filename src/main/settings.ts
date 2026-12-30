@@ -12,6 +12,8 @@ export interface Settings {
   jvmArgs: string;
   /** 켠 선택 모드 묶음. null 이면 manifest 기본값 사용 */
   enabledGroups: string[] | null;
+  /** [변경] 설정을 저장할 때 화면에 보였던 묶음. 그 뒤 새로 생긴 기본 켜짐 묶음은 자동으로 켬 */
+  seenGroups: string[] | null;
   /** 게임이 켜지면 런처 창 숨기기 */
   hideOnLaunch: boolean;
 }
@@ -31,7 +33,7 @@ export function maxRamMB(total = totalMemoryMB()): number {
 }
 
 export function defaults(): Settings {
-  return { ramMB: recommendedRamMB(), width: 1280, height: 720, fullscreen: false, jvmArgs: '', enabledGroups: null, hideOnLaunch: true };
+  return { ramMB: recommendedRamMB(), width: 1280, height: 720, fullscreen: false, jvmArgs: '', enabledGroups: null, seenGroups: null, hideOnLaunch: true };
 }
 
 const file = (p: Paths) => path.join(p.launcherData, 'settings.json');
@@ -58,6 +60,7 @@ function sanitize(s: Settings): Settings {
     // 위험한 인자는 막음: 다른 jar 실행, 에이전트 주입 등
     jvmArgs: cleanJvmArgs(String(s.jvmArgs || '')),
     enabledGroups: Array.isArray(s.enabledGroups) ? s.enabledGroups.map(String) : null,
+    seenGroups: Array.isArray(s.seenGroups) ? s.seenGroups.map(String) : null,
     hideOnLaunch: s.hideOnLaunch !== false,
   };
 }

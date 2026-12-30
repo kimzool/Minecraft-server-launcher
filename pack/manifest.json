@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "2026.12.26-1",
-  "generatedAt": "2026-12-26T02:40:00.000Z",
+  "packVersion": "2026.12.30-1",
+  "generatedAt": "2026-12-30T06:30:00.000Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "fabric",
@@ -26,6 +26,12 @@
       "name": "셰이더 (Iris)",
       "description": "빛과 그림자, 물결을 멋지게 바꿉니다. 그래픽카드가 좋은 컴퓨터에서만 켜세요. 게임 안에서 K 키로 켜고 끕니다",
       "default": false
+    },
+    {
+      "id": "korean",
+      "name": "한글 채팅 (caramelChat)",
+      "description": "한글을 칠 때 조합 중인 글자가 바로 보여요. 문제가 생기면 끄세요",
+      "default": true
     }
   ],
   "files": [
@@ -530,6 +536,25 @@
       "policy": "once",
       "downloads": [
         "https://raw.githubusercontent.com/kimzool/minecraft-server-launcher/main/pack/config/iris.properties"
+      ]
+    },
+    {
+      "path": "mods/caramelChat-mc1.21.1-fabric-1.2.2.jar",
+      "size": 163711,
+      "hashes": {
+        "sha1": "6611ee9015bd60945213a7c3b9870cddfccecc8d",
+        "sha512": "796a5fb6dace2458f72495ceb9f22c7d7fcdffb294cd5058b0f5623e8dbb0ec27f4f14d72e62443d0aefeb93c19e2f35e239559cc36212f0db3eb14550c0449d"
+      },
+      "type": "mod",
+      "required": false,
+      "optionalGroup": "korean",
+      "source": {
+        "type": "modrinth",
+        "projectId": "M4vJe1FJ",
+        "versionId": "DThCgWlO"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/M4vJe1FJ/versions/DThCgWlO/caramelChat-mc1.21.1-fabric-1.2.2.jar"
       ]
     }
   ]
