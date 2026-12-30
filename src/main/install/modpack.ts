@@ -99,6 +99,20 @@ export function defaultEnabledGroups(m: Manifest): string[] {
   return m.optionalGroups.filter(g => g.default).map(g => g.id);
 }
 
+/** 0.2.6 까지 설정 화면에 있던 묶음. seenGroups 가 없는 예전 설정은 이것만 본 것으로 침 */
+const LEGACY_SEEN_GROUPS = ['pkey', 'shader'];
+/**
+ * [변경] 켤 선택 묶음을 정함. 설정을 저장한 적이 없으면 기본값.
+ * 저장한 적이 있으면 그 선택을 지키되, 그 뒤 새로 생긴 "기본 켜짐" 묶음은 켬.
+ */
+export function resolveEnabledGroups(m: Manifest, enabled: string[] | null, seen: string[] | null): string[] {
+  if (!enabled) return defaultEnabledGroups(m);
+  const seenSet = new Set(seen ?? LEGACY_SEEN_GROUPS);
+  const out = new Set(enabled);
+  for (const g of m.optionalGroups) if (g.default && !seenSet.has(g.id)) out.add(g.id);
+  return [...out];
+}
+
 export async function syncModpack(gameDir: string, manifest: Manifest, enabledGroups: string[], onProgress?: ProgressFn): Promise<SyncResult> {
   await fs.mkdir(gameDir, { recursive: true });
   const state = await readState(gameDir);
