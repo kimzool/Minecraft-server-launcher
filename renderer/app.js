@@ -38,6 +38,8 @@ let info = null;
 async function loadInfo() {
   info = await api.getInfo();
   $('#pack-version').textContent = info.packVersion ? `모드팩 ${info.packVersion}` : '';
+  // [변경] 디스코드 버튼: 주소가 있을 때만 보임
+  for (const id of ['#discord-btn', '#discord-fix']) $(id).classList.toggle('hidden', !info.discordUrl);
 }
 async function refreshStatus() {
   const pill = $('#server-status');
@@ -291,3 +293,6 @@ loadInfo().then(refreshStatus);
 refreshAccounts();
 loadNews();
 setInterval(refreshStatus, 60_000);
+
+// [변경] 디스코드 초대 링크를 기본 브라우저로 엶
+for (const id of ['#discord-btn', '#discord-fix']) $(id).addEventListener('click', () => { if (info && info.discordUrl) api.openExternal(info.discordUrl); });
