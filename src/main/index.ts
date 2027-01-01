@@ -161,12 +161,17 @@ async function runInstall(fullCheck: boolean) {
   }
 }
 
+/** [변경] 디스코드 초대 주소는 discord.gg / discord.com 의 https 주소만 씀 */
+function safeDiscord(u: unknown): string {
+  return typeof u === 'string' && /^https:\/\/(discord\.gg|discord\.com)\/[A-Za-z0-9/_-]+$/.test(u) ? u : '';
+}
+
 function registerIpc() {
   ipcMain.handle('app:info', async () => {
     const m = await cachedManifest();
     return {
       name: LAUNCHER.displayName, version: app.getVersion(), serverAddress: m?.server.address || LAUNCHER.serverAddress,
-      packVersion: m?.packVersion ?? null, minecraft: LAUNCHER.minecraft, discordUrl: LAUNCHER.discordUrl,
+      packVersion: m?.packVersion ?? null, minecraft: LAUNCHER.minecraft, discordUrl: safeDiscord(m?.server.discord) || LAUNCHER.discordUrl,
       memory: { totalMB: totalMemoryMB(), recommendedMB: recommendedRamMB(), maxMB: maxRamMB() },
       loginReady: true,
     };

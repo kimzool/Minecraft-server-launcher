@@ -24,7 +24,7 @@ export interface Manifest {
   minecraft: string;
   loader: { type: 'fabric'; version: string };
   java: { major: number };
-  server: { name: string; address: string | null };
+  server: { name: string; address: string | null; /** [변경] 디스코드 초대 주소 (없으면 런처 기본값) */ discord?: string };
   optionalGroups: { id: string; name: string; description: string; default: boolean }[];
   files: ManifestFile[];
 }

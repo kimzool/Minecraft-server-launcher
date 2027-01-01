@@ -16,6 +16,7 @@
       <button class="tab" data-page="settings">설정</button>
       <button class="tab" data-page="fix">문제 해결</button>
     </nav>
+    <button id="discord-btn" class="btn small discord hidden" title="김줄몬 디스코드">디스코드</button>
     <div class="account-wrap">
       <button id="account-btn" class="account"><span id="avatar" class="avatar">?</span><span id="account-name" class="account-name">로그인</span><span class="caret">▾</span></button>
       <div id="account-menu" class="account-menu hidden">
@@ -124,7 +125,7 @@
           <button id="clear-cache" class="btn">캐시 삭제</button>
         </div>
         <div class="card wide">
-          <div class="section-head"><h3>최근 로그</h3><div><button id="refresh-log" class="btn small">새로고침</button> <button id="copy-report" class="btn small primary">오류 보고서 복사</button></div></div>
+          <div class="section-head"><h3>최근 로그</h3><div><button id="refresh-log" class="btn small">새로고침</button> <button id="copy-report" class="btn small primary">오류 보고서 복사</button> <button id="discord-fix" class="btn small hidden">디스코드 열기</button></div></div>
           <p class="hint">오류 보고서에는 로그인 정보와 이메일, 윈도우 사용자 이름이 자동으로 가려져요. 복사한 뒤 디스코드 문의 채널에 붙여 넣어 주세요.</p>
           <pre id="log" class="log"></pre>
         </div>

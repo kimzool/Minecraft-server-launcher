@@ -15,7 +15,7 @@ export const LAUNCHER = {
   /** 공지 파일 (GitHub 저장소의 news.json raw 주소, 저장소가 정해지면 입력) */
   newsUrl: process.env.CBV_NEWS_URL || 'https://raw.githubusercontent.com/kimzool/Minecraft-server-launcher/main/news.json',
   /** 디스코드 초대 링크 (화면의 [디스코드] 버튼) */
-  discordUrl: '',
+  discordUrl: 'https://discord.gg/Heg7TjZtzd',
   /** 서버 주소. manifest 의 server.address 가 있으면 그쪽이 우선 */
   serverAddress: 'hyeophap.com',
   /** [변경] 예전 접속 주소. 런처가 넣어 둔 목록 항목을 새 주소로 옮길 때 씀 */
