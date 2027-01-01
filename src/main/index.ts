@@ -215,9 +215,9 @@ function registerIpc() {
     const settings = await loadSettings(paths);
     const serverAddress = r.manifest.server.address || LAUNCHER.serverAddress;
     // 게임 안 [멀티플레이] 목록 맨 위에 김줄몬 서버를 넣어 둠 (실패해도 게임은 실행)
-    // [변경] 셰이더 새로고침 키를 R → F9 로 한 번만 옮김 (코블몬 R 과 겹침)
+    // 게임 설정 한 번만 맞춤: 셰이더 새로고침 F9, 한국어, 처음 실행 때 소리·자동 점프·밝기
     await ensureKeybinds(paths.game)
-      .then(x => { if (x.length) log('INFO', '단축키: 셰이더 새로고침을 F9 로 옮김'); })
+      .then(x => { if (x.length) log('INFO', `게임 설정 맞춤: ${x.join(', ')}`); })
       .catch(e => log('WARN', `단축키 설정 실패: ${(e as Error).message}`));
     await ensureServerListed(paths.game, r.manifest.server.name || LAUNCHER.displayName, serverAddress, LAUNCHER.legacyServerAddresses)
       .then(x => { if (x !== 'kept') log('INFO', `멀티플레이 목록: 김줄몬 서버 ${x === 'added' ? '추가' : '맨 위로 이동'}`); })
